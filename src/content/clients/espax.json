@@ -1,0 +1,9 @@
+{
+  "key": "espax",
+  "name": "Espax",
+  "logo": "/images/logos/clientes/cliente-logo-espax.jpg",
+  "href": "http://www.frutasespax.com/",
+  "order": 25,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

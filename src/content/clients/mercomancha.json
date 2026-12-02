@@ -1,0 +1,9 @@
+{
+  "key": "mercomancha",
+  "name": "Mercomancha",
+  "logo": "/images/logos/clientes/cliente-logo-mercomancha-01.png",
+  "href": "https://mercomancha.es/",
+  "order": 50,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

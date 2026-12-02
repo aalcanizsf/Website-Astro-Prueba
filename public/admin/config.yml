@@ -1,0 +1,475 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+# Panel de edición de Serfruit (Sveltia CMS v5).
+# El backend ya apunta a Gitea para que la pantalla de acceso sea idéntica a
+# producción: botón de Gitea y sin opción de token.
+# Gitea todavía no está instalado: ese botón no funcionará hasta el go-live.
+# Demo local: http://127.0.0.1:4323/admin/ -> "Work with Local Repository" y
+# seleccionar la raíz del proyecto. Ese modo no contacta con el remoto.
+
+site_url: https://www.serfruit.com
+display_url: https://www.serfruit.com/es/
+logout_redirect_url: https://www.serfruit.com/es/
+app_title: Serfruit · Panel de contenido
+
+# Marca corporativa en login, cabecera, favicon e icono de app instalable.
+logo:
+  src: /images/logos/serfruit/marca-logo-35-anos.png
+  show_in_header: true
+
+backend:
+  name: gitea
+  repo: serfruit/web-serfruit
+  base_url: https://gitea.serfruit.com
+  api_root: https://gitea.serfruit.com/api/v1
+  # Client ID de la app OAuth de Gitea. Hasta crearla, queda este marcador.
+  app_id: EL_CLIENT_ID
+  branch: main
+  # Solo OAuth: ocultar "Sign in with token" para los editores.
+  auth_methods: [oauth]
+
+media_folder: public/images
+public_folder: /images
+
+output:
+  # Los schemas de Astro usan .optional(): los campos vacíos deben omitirse.
+  omit_empty_optional_fields: true
+
+i18n:
+  structure: multiple_folders
+  locales: [es, en, fr]
+  default_locale: es
+  # src/i18n/slug-map.ts empareja traducciones por `groupId` (slug en español).
+  canonical_slug:
+    key: groupId
+    value: '{{slug}}'
+
+collections:
+  - name: news
+    label: Noticias
+    label_singular: Noticia
+    folder: src/content/news
+    create: true
+    i18n: true
+    icon: newspaper
+    slug:
+      editable: true
+      i18n: true
+    preview_path: '/{{locale}}/news/{{slug}}/'
+    summary: '{{title}} · {{locales}}'
+    # Utilidades de lista: orden por fecha reciente, agrupación por año,
+    # filtros rápidos y edición masiva de los campos simples.
+    table_columns:
+      - _summary
+      - date
+      - { field: '{{filename}}.{{extension}}', label: Archivo }
+    sortable_fields:
+      - title
+      - { field: date, label: Fecha, default_sort: desc }
+    view_groups:
+      groups:
+        - { name: year, label: Año, field: date, pattern: '\d{4}' }
+      default: year
+    view_filters:
+      - { label: Este año, field: date, pattern: '^{{year}}' }
+      - { label: Sin imagen, field: image, empty: true }
+    bulk_edit:
+      fields: [date, title]
+    fields:
+      - { label: 'Grupo de contenido', name: groupId, widget: string, i18n: duplicate, required: true, hint: 'Igual en los tres idiomas. Empareja traducciones y enlaces internos.' }
+      - { label: Título, name: title, widget: string, i18n: true, required: true }
+      - { label: Descripción, name: description, widget: text, i18n: true, required: true }
+      - { label: Imagen, name: image, widget: image, i18n: duplicate, required: false }
+      - { label: Fecha, name: date, widget: datetime, type: date, i18n: duplicate, required: true }
+      # OJO: el cuerpo se guarda tal cual. No cambiar la estructura de Markdown
+      # en entradas con enlaces/galerías sin revisar el render antes.
+      - { label: Contenido, name: body, widget: markdown, i18n: true }
+
+  - name: projects
+    label: Proyectos
+    label_singular: Proyecto
+    folder: src/content/projects
+    create: true
+    i18n: true
+    icon: construction
+    slug:
+      editable: true
+      i18n: true
+    preview_path: '/{{locale}}/project/{{slug}}/'
+    summary: '{{title}} · {{locales}}'
+    table_columns:
+      - _summary
+      - '{{locales}}'
+    sortable_fields: [title]
+    view_filters:
+      - { label: Sin imagen, field: image, empty: true }
+    bulk_edit:
+      fields: [title]
+    fields:
+      - { label: 'Grupo de contenido', name: groupId, widget: string, i18n: duplicate, required: true, hint: 'Igual en los tres idiomas. Empareja traducciones y enlaces internos.' }
+      - { label: Título, name: title, widget: string, i18n: true, required: true }
+      - { label: Descripción, name: description, widget: text, i18n: true, required: true }
+      - { label: Imagen, name: image, widget: image, i18n: duplicate, required: false }
+      - { label: Contenido, name: body, widget: markdown, i18n: true }
+
+  - name: sectors
+    label: Sectores
+    label_singular: Sector
+    folder: src/content/sectors
+    create: true
+    i18n: true
+    icon: grid_view
+    slug:
+      editable: true
+      i18n: true
+    # Fase 1: las fichas de sector siguen publicándose bajo /project/.
+    preview_path: '/{{locale}}/project/{{slug}}/'
+    summary: '{{title}} · {{sectorGroup}}'
+    table_columns:
+      - _summary
+      - sectorGroup
+      - order
+      - '{{locales}}'
+    sortable_fields: [title, order, sectorGroup]
+    view_filters:
+      - { label: Sin miniatura, field: cardImage, empty: true }
+    bulk_edit:
+      fields: [order, sectorGroup]
+    fields:
+      - { label: 'Grupo de contenido', name: groupId, widget: string, i18n: duplicate, required: true, hint: 'Igual en los tres idiomas. Empareja traducciones y enlaces internos.' }
+      - { label: Título, name: title, widget: string, i18n: true, required: true }
+      - { label: Descripción, name: description, widget: text, i18n: true, required: true }
+      - { label: 'Imagen de cabecera', name: image, widget: image, i18n: duplicate, required: true }
+      - { label: 'Miniatura de la rejilla', name: cardImage, widget: image, i18n: duplicate, required: true }
+      - label: 'Grupo de sector'
+        name: sectorGroup
+        widget: select
+        i18n: true
+        required: true
+        options:
+          - { label: Hortofrutícola, value: 'Hortofrutícola' }
+          - { label: Alimentario, value: 'Alimentario' }
+          - { label: 'No alimentario', value: 'No alimentario' }
+      - { label: Orden, name: order, widget: number, value_type: int, i18n: duplicate, required: true }
+      - { label: Contenido, name: body, widget: markdown, i18n: true }
+
+  - name: clients
+    label: Clientes
+    label_singular: Cliente
+    folder: src/content/clients
+    create: true
+    # Sveltia busca .md por defecto: sin esto la colección aparece vacía.
+    format: json
+    # Sin pestañas ES/EN/FR: nombre, logo y web no cambian según idioma.
+    i18n: false
+    icon: groups
+    # Nombre, logo y web: la vista previa no aporta nada aquí.
+    editor:
+      preview: false
+    slug:
+      editable: true
+    summary: '{{name}}'
+    table_columns:
+      - { field: name, label: Nombre }
+      - { field: logo, label: Logo }
+      - { field: href, label: Web }
+      - { field: order, label: Orden }
+      - { field: showOnClientsPage, label: En página }
+      - { field: showInCarousel, label: En carrusel }
+    sortable_fields: [name, order]
+    view_filters:
+      - { label: En carrusel, field: showInCarousel, pattern: 'true' }
+      - { label: Ocultos del carrusel, field: showInCarousel, pattern: 'false' }
+      - { label: Sin web, field: href, empty: true }
+    bulk_edit:
+      fields: [showOnClientsPage, showInCarousel, order]
+    fields:
+      - { label: Nombre, name: name, widget: string, required: true }
+      - { label: Clave, name: key, widget: string, required: true, hint: 'Identificador estable. No lo cambies si otro contenido lo referencia.' }
+      - { label: Logo, name: logo, widget: image, required: true, hint: 'Guárdalo en /images/logos/clientes con nombre cliente-logo-...' }
+      - { label: Web, name: href, widget: string, required: false, hint: 'URL externa de la web del cliente. Déjalo vacío si no tiene.' }
+      - { label: Orden, name: order, widget: number, value_type: int, default: 100, required: true }
+      - { label: 'Mostrar en la página de clientes', name: showOnClientsPage, widget: boolean, default: true, required: false }
+      - { label: 'Mostrar en el carrusel de la portada', name: showInCarousel, widget: boolean, default: true, required: false }
+
+  # Páginas del menú y páginas legales son dos vistas sobre la MISMA carpeta.
+  # El filter evita mover archivos o cambiar rutas públicas al separarlas.
+  - name: pages
+    label: Páginas del menú
+    label_singular: Página del menú
+    folder: src/content/pages
+    create: true
+    i18n: true
+    icon: article
+    filter:
+      field: groupId
+      value: [empresa, soluciones, clientes, idi, post-venta, sectores, aweta, turatti]
+    slug:
+      editable: true
+      i18n: true
+    preview_path: '/{{locale}}/{{slug}}/'
+    # Lo que se ve en la lista es el texto de la navegación, no el título SEO.
+    summary: '{{navLabel}}'
+    table_columns:
+      - _summary
+      - groupId
+      - '{{locales}}'
+    sortable_fields: [navLabel, groupId]
+    fields:
+      - { label: 'Grupo de contenido', name: groupId, widget: string, i18n: duplicate, required: true, hint: 'Igual en los tres idiomas. Empareja traducciones y enlaces internos.' }
+      # Copia de nav.* en src/i18n/ui.ts. El menú público sigue leyendo ui.ts:
+      # para cambiar un texto del menú, avisa al responsable de código.
+      - { label: 'Nombre en el menú', name: navLabel, widget: string, i18n: true, readonly: true, hint: 'Solo lectura. Se tomó de src/i18n/ui.ts; el menú de la web usa ese archivo.' }
+      - { label: Título, name: title, widget: string, i18n: true, required: true }
+      - { label: Descripción, name: description, widget: text, i18n: true, required: true }
+      - { label: Imagen, name: image, widget: image, i18n: duplicate, required: false }
+      # OJO: los groupIds empresa, idi y clientes se parsean línea a línea en
+      # src/pages/[lang]/[page].astro. Sectores ya se edita como colección propia.
+      - label: Contenido
+        name: body
+        widget: markdown
+        i18n: true
+        hint: 'Zona sensible: en empresa, idi y clientes el maquetado depende del orden de las líneas. Cambia texto, pero no reordenes bloques sin revisar la web.'
+
+  - name: legal
+    label: Páginas legales
+    label_singular: Página legal
+    folder: src/content/pages
+    create: false
+    i18n: true
+    icon: gavel
+    filter:
+      field: groupId
+      value: [aviso-legal, politica-de-cookies, politica-de-privacidad, sistema-interno-informacion]
+    slug:
+      editable: false
+      i18n: true
+    preview_path: '/{{locale}}/{{slug}}/'
+    summary: '{{title}} · {{locales}}'
+    # Textos legales largos: la vista previa estorba más de lo que ayuda.
+    editor:
+      preview: false
+    table_columns:
+      - _summary
+      - '{{locales}}'
+    fields:
+      - { label: 'Grupo de contenido', name: groupId, widget: string, i18n: duplicate, required: true, readonly: true, hint: 'Clave estable de la URL. No se cambia.' }
+      - { label: Título, name: title, widget: string, i18n: true, required: true }
+      - { label: Descripción, name: description, widget: text, i18n: true, required: true }
+      - { label: Imagen, name: image, widget: image, i18n: duplicate, required: false }
+      - { label: Contenido, name: body, widget: markdown, i18n: true }
+
+  - name: home
+    label: Portada
+    i18n: true
+    icon: home
+    files:
+      - name: home
+        label: Contenido de la portada
+        file: src/content/home/{{locale}}.json
+        i18n: true
+        fields:
+          - { label: 'Título SEO', name: metaTitle, widget: string, i18n: true, required: true }
+          - { label: 'Descripción SEO', name: metaDescription, widget: text, i18n: true, required: true }
+
+          - label: Diapositivas del hero
+            name: heroSlides
+            widget: list
+            label_singular: Diapositiva
+            i18n: true
+            fields:
+              - { label: Imagen, name: image, widget: image, i18n: duplicate }
+              - { label: 'Texto alternativo', name: alt, widget: string, i18n: true, required: true }
+              - { label: Título, name: title, widget: string, i18n: true, required: true }
+              - { label: Texto, name: text, widget: text, i18n: true, required: false }
+              # Catálogo cerrado de groupId válidos. Nunca URLs: navPath/swapLocale
+              # y hreflang se construyen a partir de estas claves.
+              - label: 'Grupo de contenido'
+                name: hrefGroup
+                widget: select
+                i18n: duplicate
+                required: false
+                hint: 'Elige una página del sitio. No pegues una URL: se guarda su groupId.'
+                options:
+                  - { label: Empresa, value: empresa }
+                  - { label: Soluciones, value: soluciones }
+                  - { label: Clientes, value: clientes }
+                  - { label: 'I+D+i', value: idi }
+                  - { label: 'Post-venta', value: post-venta }
+                  - { label: Sectores, value: sectores }
+                  - { label: Aweta, value: aweta }
+                  - { label: Turatti, value: turatti }
+                  - { label: 'Aviso legal', value: aviso-legal }
+                  - { label: 'Política de cookies', value: politica-de-cookies }
+                  - { label: 'Política de privacidad', value: politica-de-privacidad }
+                  - { label: 'Sistema interno de información', value: sistema-interno-informacion }
+                  - { label: Noticias, value: noticias }
+                  - { label: Contacto, value: contacto }
+
+          - label: Logo / cabecera
+            name: hero
+            widget: object
+            i18n: true
+            fields:
+              - { label: Imagen, name: image, widget: image, i18n: duplicate }
+              - { label: 'Texto alternativo', name: alt, widget: string, i18n: true, required: true }
+              - { label: Subtítulo, name: subtitle, widget: string, i18n: true, required: false }
+              - label: 'Grupo de contenido'
+                name: hrefGroup
+                widget: select
+                i18n: duplicate
+                required: true
+                hint: 'Elige una página del sitio. No pegues una URL: se guarda su groupId.'
+                options:
+                  - { label: Empresa, value: empresa }
+                  - { label: Soluciones, value: soluciones }
+                  - { label: Clientes, value: clientes }
+                  - { label: 'I+D+i', value: idi }
+                  - { label: 'Post-venta', value: post-venta }
+                  - { label: Sectores, value: sectores }
+                  - { label: Aweta, value: aweta }
+                  - { label: Turatti, value: turatti }
+                  - { label: 'Aviso legal', value: aviso-legal }
+                  - { label: 'Política de cookies', value: politica-de-cookies }
+                  - { label: 'Política de privacidad', value: politica-de-privacidad }
+                  - { label: 'Sistema interno de información', value: sistema-interno-informacion }
+                  - { label: Noticias, value: noticias }
+                  - { label: Contacto, value: contacto }
+              - { label: 'Invertir colores', name: invert, widget: boolean, i18n: duplicate, required: false }
+
+          - { label: 'Título de soluciones', name: columnsTitle, widget: string, i18n: true, required: false }
+          - label: Tarjetas de soluciones
+            name: columns
+            widget: list
+            label_singular: Tarjeta
+            i18n: true
+            fields:
+              - { label: Título, name: title, widget: string, i18n: true, required: true }
+              - { label: Texto, name: text, widget: text, i18n: true, required: false }
+              - { label: Imagen, name: image, widget: image, i18n: duplicate, required: false }
+              - label: 'Grupo de contenido'
+                name: hrefGroup
+                widget: select
+                i18n: duplicate
+                required: false
+                hint: 'Elige una página del sitio. No pegues una URL: se guarda su groupId.'
+                options:
+                  - { label: Empresa, value: empresa }
+                  - { label: Soluciones, value: soluciones }
+                  - { label: Clientes, value: clientes }
+                  - { label: 'I+D+i', value: idi }
+                  - { label: 'Post-venta', value: post-venta }
+                  - { label: Sectores, value: sectores }
+                  - { label: Aweta, value: aweta }
+                  - { label: Turatti, value: turatti }
+                  - { label: 'Aviso legal', value: aviso-legal }
+                  - { label: 'Política de cookies', value: politica-de-cookies }
+                  - { label: 'Política de privacidad', value: politica-de-privacidad }
+                  - { label: 'Sistema interno de información', value: sistema-interno-informacion }
+                  - { label: Noticias, value: noticias }
+                  - { label: Contacto, value: contacto }
+              - { label: 'URL externa', name: href, widget: string, i18n: duplicate, required: false }
+
+          - { label: 'Título de compromisos', name: commitmentsTitle, widget: string, i18n: true }
+          - { label: 'Texto de compromisos', name: commitmentsText, widget: text, i18n: true, required: false }
+          - label: Tarjetas de compromisos
+            name: commitments
+            widget: list
+            label_singular: Compromiso
+            i18n: true
+            fields:
+              - { label: Título, name: title, widget: string, i18n: true, required: true }
+              - { label: Texto, name: text, widget: text, i18n: true, required: false }
+              - { label: Imagen, name: image, widget: image, i18n: duplicate, required: false }
+              - label: 'Grupo de contenido'
+                name: hrefGroup
+                widget: select
+                i18n: duplicate
+                required: false
+                hint: 'Elige una página del sitio. No pegues una URL: se guarda su groupId.'
+                options:
+                  - { label: Empresa, value: empresa }
+                  - { label: Soluciones, value: soluciones }
+                  - { label: Clientes, value: clientes }
+                  - { label: 'I+D+i', value: idi }
+                  - { label: 'Post-venta', value: post-venta }
+                  - { label: Sectores, value: sectores }
+                  - { label: Aweta, value: aweta }
+                  - { label: Turatti, value: turatti }
+                  - { label: 'Aviso legal', value: aviso-legal }
+                  - { label: 'Política de cookies', value: politica-de-cookies }
+                  - { label: 'Política de privacidad', value: politica-de-privacidad }
+                  - { label: 'Sistema interno de información', value: sistema-interno-informacion }
+                  - { label: Noticias, value: noticias }
+                  - { label: Contacto, value: contacto }
+              - { label: 'URL externa', name: href, widget: string, i18n: duplicate, required: false }
+
+          - { label: 'Título de valores', name: valuesTitle, widget: string, i18n: true }
+          - { label: 'Texto de valores', name: valuesText, widget: text, i18n: true, required: false }
+          - label: Tarjetas de valores
+            name: values
+            widget: list
+            label_singular: Valor
+            i18n: true
+            fields:
+              - { label: Título, name: title, widget: string, i18n: true, required: true }
+              - { label: Texto, name: text, widget: text, i18n: true, required: false }
+              - { label: Imagen, name: image, widget: image, i18n: duplicate, required: false }
+              - label: 'Grupo de contenido'
+                name: hrefGroup
+                widget: select
+                i18n: duplicate
+                required: false
+                hint: 'Elige una página del sitio. No pegues una URL: se guarda su groupId.'
+                options:
+                  - { label: Empresa, value: empresa }
+                  - { label: Soluciones, value: soluciones }
+                  - { label: Clientes, value: clientes }
+                  - { label: 'I+D+i', value: idi }
+                  - { label: 'Post-venta', value: post-venta }
+                  - { label: Sectores, value: sectores }
+                  - { label: Aweta, value: aweta }
+                  - { label: Turatti, value: turatti }
+                  - { label: 'Aviso legal', value: aviso-legal }
+                  - { label: 'Política de cookies', value: politica-de-cookies }
+                  - { label: 'Política de privacidad', value: politica-de-privacidad }
+                  - { label: 'Sistema interno de información', value: sistema-interno-informacion }
+                  - { label: Noticias, value: noticias }
+                  - { label: Contacto, value: contacto }
+              - { label: 'URL externa', name: href, widget: string, i18n: duplicate, required: false }
+
+          - { label: 'Título de clientes', name: clientsTitle, widget: string, i18n: true }
+          - { label: 'Título del CTA', name: ctaTitle, widget: string, i18n: true }
+          - { label: 'Texto del CTA', name: ctaText, widget: text, i18n: true }
+
+  - name: settings
+    label: Ajustes del sitio
+    label_singular: Ajuste del sitio
+    icon: settings
+    i18n: true
+    # Son datos de contacto: la vista previa no añade información.
+    editor:
+      preview: false
+    files:
+      - name: site
+        label: Datos de contacto
+        file: src/content/settings/{{locale}}.json
+        # Sin esto, Sveltia quitaría el locale del archivo por defecto y
+        # escribiría .json en vez de es.json.
+        i18n:
+          locales: [es, en, fr]
+          default_locale: es
+          omit_default_locale_from_file_path: false
+        summary: 'Datos de contacto · {{locales}}'
+        fields:
+          # Teléfono, fax, LinkedIn y dirección son los mismos en los tres
+          # idiomas: duplicate evita pedirlos tres veces y mantiene los
+          # archivos alineados con la estructura es/en/fr.
+          - { label: Teléfono, name: phone, widget: string, i18n: duplicate, required: true, hint: 'Tal como se muestra en la web, por ejemplo (+34) 96 390 13 14.' }
+          - { label: Fax, name: fax, widget: string, i18n: duplicate, required: true }
+          - { label: LinkedIn, name: linkedin, widget: string, i18n: duplicate, required: false, hint: 'URL completa de la empresa. Si se deja vacío, el enlace se oculta.' }
+          - label: Dirección
+            name: address
+            widget: list
+            i18n: duplicate
+            label_singular: Línea
+            hint: 'Una línea por fila, en el orden en que debe aparecer en la web.'

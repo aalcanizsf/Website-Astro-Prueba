@@ -1,0 +1,9 @@
+{
+  "key": "ejidomar",
+  "name": "Ejidomar",
+  "logo": "/images/logos/clientes/cliente-logo-ejidomar.jpg",
+  "href": "http://www.ejidomar.es/",
+  "order": 20,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

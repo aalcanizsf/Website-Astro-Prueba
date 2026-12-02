@@ -1,0 +1,9 @@
+{
+  "key": "carnes-selectas",
+  "name": "Carnes selectas",
+  "logo": "/images/logos/clientes/cliente-logo-carnes-selectas.jpg",
+  "href": "http://www.campofrio.es/",
+  "order": 12,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

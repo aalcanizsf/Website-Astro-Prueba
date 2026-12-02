@@ -1,0 +1,29 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NotFoundContent from '../../components/NotFoundContent.astro';
+import { langs } from '../../i18n/ui';
+import { useTranslations } from '../../i18n/utils';
+
+// El sitio es estático: generamos una 404 por idioma para que el cabecero y el
+// pie también estén traducidos. /404.html redirige aquí desde el navegador.
+export function getStaticPaths() {
+  return langs
+    .filter((lang) => lang !== 'es')
+    .map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<!--
+  QUÉ PINTES: versión localizada de la 404 para /en/404/ y /fr/404/.
+  CONFIG CLAVE: NotFoundContent.astro y textos notfound.* en ui.ts.
+  DÓNDE SE USA: rutas /en/404/ y /fr/404/.
+-->
+
+<BaseLayout lang={lang} title={t('notfound.title')} noindex flushFooter>
+  <NotFoundContent lang={lang} />
+</BaseLayout>

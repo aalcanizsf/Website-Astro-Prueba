@@ -1,0 +1,9 @@
+{
+  "key": "verdifresh",
+  "name": "Verdifresh",
+  "logo": "/images/logos/clientes/cliente-logo-verdifresh-01.jpg",
+  "href": "http://www.verdifresh.info/",
+  "order": 80,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

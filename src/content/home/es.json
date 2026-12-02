@@ -1,0 +1,125 @@
+{
+  "metaTitle": "Serfruit - Automatización de procesos",
+  "metaDescription": "Más de 35 años aportando soluciones integrales y personalizadas de automatización de la producción en los cinco continentes.",
+  "heroSlides": [
+    {
+      "image": "/images/hero/portada-hero-linea-industrial-02.png",
+      "alt": "Instalación de automatización industrial Serfruit",
+      "title": "Más de 35 años presentes en los 5 continentes",
+      "text": "En Serfruit llevamos más de 35 años aportando soluciones integrales y personalizadas de automatización de la producción.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-linea-fresas-02.jpg",
+      "alt": "Línea de confección de fresas",
+      "title": "Expertos en el sector agroalimentario",
+      "text": "Líderes en soluciones para agroalimentación, los procesos productivos más complejos por la heterogeneidad y estacionalidad del producto.",
+      "hrefGroup": "sectores"
+    },
+    {
+      "image": "/images/hero/portada-hero-robot-paletizado.jpg",
+      "alt": "Robot de paletizado en una línea de producción",
+      "title": "Proyectos llave en mano",
+      "text": "Aumentamos tu producción, reducimos tus costes y hacemos nuestros tus objetivos, automáticamente.",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "image": "/images/hero/portada-hero-linea-melocoton.jpg",
+      "alt": "Selección automatizada de melocotón",
+      "title": "Soluciones para todos los sectores productivos",
+      "text": "El know-how adquirido con los productos más exigentes nos permite abordar proyectos en cualquier sector productivo.",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-seguro.jpg",
+      "alt": "Banner Serfruit: hazlo seguro",
+      "title": "Calidad y fiabilidad en cada proceso",
+      "text": "Diseñamos instalaciones robustas y fiables para que tu producción no se detenga.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-rapido.jpg",
+      "alt": "Banner Serfruit: hazlo rápido",
+      "title": "Respuesta rápida, producción continua",
+      "text": "Automatizamos tus procesos para reducir tiempos y ganar agilidad.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-rentable.jpg",
+      "alt": "Banner Serfruit: hazlo rentable",
+      "title": "Rentabilidad desde el primer día",
+      "text": "Aprovechamos mejor los recursos para aumentar la producción y reducir costes.",
+      "hrefGroup": "empresa"
+    }
+  ],
+  "hero": {
+    "image": "/images/logos/serfruit/marca-logo-35-anos.png",
+    "alt": "Serfruit, más de 35 años en los cinco continentes",
+    "subtitle": "Más de 35 años presentes en los 5 continentes",
+    "hrefGroup": "empresa",
+    "invert": true
+  },
+  "columnsTitle": "Soluciones para todos los sectores productivos",
+  "columns": [
+    {
+      "title": "Más de 35 años presentes en los 5 continentes",
+      "text": "En Serfruit llevamos más de 35 años aportando soluciones integrales y personalizadas de automatización de la producción.",
+      "image": "/images/portada/portada-tarjeta-mundo.jpg",
+      "hrefGroup": "empresa"
+    },
+    {
+      "title": "Soluciones para todos los sectores productivos",
+      "text": "El know-how adquirido con los productos más exigentes nos permite abordar proyectos en cualquier sector productivo.",
+      "image": "/images/portada/portada-tarjeta-sectores.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Expertos en el sector agroalimentario",
+      "text": "Líderes en soluciones para agroalimentación, los procesos productivos más complejos por la heterogeneidad y estacionalidad del producto.",
+      "image": "/images/portada/portada-tarjeta-simiente.jpg",
+      "hrefGroup": "sectores"
+    }
+  ],
+  "commitmentsTitle": "Nuestros compromisos",
+  "commitmentsText": "Estamos firmemente comprometidos con el éxito de nuestros clientes y hacemos nuestros sus objetivos. Diseñamos ad hoc cada proyecto en función de sus requerimientos específicos, buscando la máxima rentabilidad de la inversión. Con nuestras soluciones de alta tecnología, garantizamos un óptimo aprovechamiento de los recursos, aumentando la producción y reduciendo los costes.",
+  "commitments": [
+    {
+      "title": "Proyectos llave en mano",
+      "text": "Aumentamos tu producción, reducimos tus costes",
+      "image": "/images/portada/portada-tarjeta-ruedas.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Aumentamos tu producción, reducimos tus costes",
+      "image": "/images/portada/portada-tarjeta-grafica.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Hacemos nuestros tus objetivos, automáticamente",
+      "image": "/images/portada/portada-tarjeta-puzle.jpg",
+      "hrefGroup": "soluciones"
+    }
+  ],
+  "valuesTitle": "Valores",
+  "valuesText": "Calidad, innovación y atención al cliente son nuestras principales señas de identidad, filosofía que se traduce en clientes satisfechos. En Serfruit disponemos de un equipo de profesionales altamente cualificados focalizado en la búsqueda de soluciones de automatización de procesos industriales innovadoras, eficientes y rentables. Además, contamos con un eficaz servicio post-venta para asegurar la tranquilidad de nuestros clientes en todo momento.",
+  "values": [
+    {
+      "title": "Nunca estarás solo, servicio Post Venta",
+      "image": "/images/portada/portada-tarjeta-telefonos.jpg",
+      "hrefGroup": "post-venta"
+    },
+    {
+      "title": "Calidad y fiabilidad en todos los procesos",
+      "image": "/images/portada/portada-tarjeta-teclas.jpg",
+      "hrefGroup": "empresa"
+    },
+    {
+      "title": "Serfruit, un gran equipo, una gran empresa",
+      "image": "/images/portada/portada-tarjeta-manos.jpg",
+      "hrefGroup": "empresa"
+    }
+  ],
+  "clientsTitle": "Algunos de nuestros clientes",
+  "ctaTitle": "Automatizamos eficazmente cualquier proceso productivo",
+  "ctaText": "¡No lo dudes! Cuéntanos qué necesitas y nuestro equipo te responderá lo antes posible."
+}

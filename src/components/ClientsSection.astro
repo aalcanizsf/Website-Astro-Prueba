@@ -1,0 +1,71 @@
+---
+import type { Client } from '../lib/clients';
+
+interface Props {
+  /** Párrafos de introducción extraídos del contenido traducido de la página. */
+  intro: string[];
+  /** Foto principal del bloque superior. */
+  image: string;
+  /** Texto del eyebrow del bloque superior. */
+  eyebrow: string;
+  /** Título de la rejilla de logos. */
+  title: string;
+  /** Eyebrow de la rejilla de logos. */
+  gridEyebrow: string;
+  logos: Client[];
+}
+
+const { intro, image, eyebrow, title, gridEyebrow, logos } = Astro.props;
+---
+<!--
+  QUÉ PINTES: bloque «Clientes» con foto principal, intro y rejilla de logos.
+  CONFIG CLAVE: props intro/image/title/logos; se alimentan desde [page].astro.
+  DÓNDE SE USA: solo en la página de Clientes (groupId=clientes).
+-->
+
+<section class="reveal grid items-center gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]" aria-label={eyebrow}>
+  <a
+    href={image}
+    data-lightbox
+    class="image-zoom group relative block aspect-4/3 overflow-hidden bg-ink-800 shadow-lg"
+  >
+    <img src={image} alt="" loading="lazy" class="h-full w-full object-cover" />
+    <span class="absolute inset-x-0 bottom-0 h-1 bg-brand-600" aria-hidden="true"></span>
+  </a>
+
+  <div>
+    <p class="eyebrow">{eyebrow}</p>
+    <div class="prose prose-slate mt-6 max-w-none prose-p:leading-8 prose-p:text-ink-600">
+      {intro.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  </div>
+</section>
+
+<section class="mt-16 border-t border-slate-200 pt-12" aria-labelledby="clients-logo-title">
+  <p class="eyebrow">{gridEyebrow}</p>
+  <h2 id="clients-logo-title" class="section-heading mt-4">{title}</h2>
+
+  <ul class="client-grid">
+    {
+      logos.map((client) => (
+        <li>
+          {client.href ? (
+            <a
+              href={client.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="client-logo block w-full"
+              title={client.name}
+            >
+              <img src={client.logo} alt={client.name} loading="lazy" />
+            </a>
+          ) : (
+            <span class="client-logo block w-full" title={client.name}>
+              <img src={client.logo} alt={client.name} loading="lazy" />
+            </span>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</section>

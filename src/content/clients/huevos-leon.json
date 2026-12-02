@@ -1,0 +1,9 @@
+{
+  "key": "huevos-leon",
+  "name": "Huevos León",
+  "logo": "/images/logos/clientes/cliente-logo-huevos-leon.png",
+  "href": "http://www.huevosleon.es/",
+  "order": 44,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

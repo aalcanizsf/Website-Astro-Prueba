@@ -1,0 +1,91 @@
+---
+interface SectorItem {
+  title: string;
+  image: string;
+  href: string;
+}
+
+interface SectorGroup {
+  name: string;
+  items: SectorItem[];
+}
+
+interface Props {
+  groups: SectorGroup[];
+  eyebrow: string;
+}
+
+const { groups, eyebrow } = Astro.props;
+---
+<!--
+  QUÉ PINTES: convierte el markdown de Sectores en grupos y tarjetas.
+  CONFIG CLAVE: títulos de grupo con .section-heading; datos desde [page].astro.
+  DÓNDE SE USA: página de Sectores (groupId=sectores).
+-->
+
+{
+  groups.length > 1 && (
+    <nav class="mb-14 flex flex-wrap gap-3" aria-label={eyebrow}>
+      {groups.map((group, index) => (
+        <a
+          href={`#sector-${index}`}
+          class="rounded-full border border-slate-200 px-4 py-2 font-display text-xs font-semibold uppercase tracking-[0.12em] text-ink-600 transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
+        >
+          {group.name}
+        </a>
+      ))}
+    </nav>
+  )
+}
+
+{
+  groups.map((group, groupIndex) => (
+    <section
+      id={`sector-${groupIndex}`}
+      class="scroll-mt-24 border-t border-slate-200 pt-14 first:border-t-0 first:pt-0"
+      aria-labelledby={`sector-title-${groupIndex}`}
+    >
+      <div class="flex flex-wrap items-end justify-between gap-4 border-b border-slate-200 pb-6">
+        <div>
+          <p class="eyebrow">{String(groupIndex + 1).padStart(2, '0')}</p>
+          <h2 id={`sector-title-${groupIndex}`} class="section-heading mt-3">
+            {group.name}
+          </h2>
+        </div>
+        <span class="font-display text-3xl font-semibold leading-none text-brand-600">
+          {String(group.items.length).padStart(2, '0')}
+        </span>
+      </div>
+
+      <ul class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        {group.items.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class="card-hover image-zoom group flex h-full flex-col overflow-hidden border border-slate-200 bg-white"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-mist-50">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  class="h-full w-full object-cover"
+                />
+                <span
+                  class="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-brand-600 transition duration-300 group-hover:scale-x-100"
+                  aria-hidden="true"
+                ></span>
+              </div>
+              <div class="flex flex-1 items-center justify-between gap-3 p-5">
+                <h3 class="font-display text-base font-semibold uppercase leading-snug tracking-wide text-heading transition group-hover:text-brand-700">
+                  {item.title}
+                </h3>
+                <span class="shrink-0 text-brand-600" aria-hidden="true">→</span>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))
+}

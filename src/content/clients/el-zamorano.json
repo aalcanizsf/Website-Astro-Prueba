@@ -1,0 +1,9 @@
+{
+  "key": "el-zamorano",
+  "name": "El Zamorano",
+  "logo": "/images/logos/clientes/cliente-logo-zamorano.png",
+  "href": "https://gvelzamorano.com/empresa/",
+  "order": 23,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

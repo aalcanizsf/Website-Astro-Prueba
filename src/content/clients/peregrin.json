@@ -1,0 +1,9 @@
+{
+  "key": "peregrin",
+  "name": "Peregrin",
+  "logo": "/images/logos/clientes/cliente-logo-peregrin.jpg",
+  "href": "http://www.peregrin.es/",
+  "order": 59,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

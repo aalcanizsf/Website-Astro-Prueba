@@ -1,0 +1,30 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ContactForm from '../../components/ContactForm.astro';
+import MapEmbed from '../../components/MapEmbed.astro';
+import { langs } from '../../i18n/ui';
+import { useTranslations } from '../../i18n/utils';
+
+export function getStaticPaths() {
+  return langs.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+<!--
+  QUÉ PINTES: página de Contacto: cabecera, formulario y mapa.
+  CONFIG CLAVE: etiquetas en ui.ts (contact.*) y endpoint en .env.
+  DÓNDE SE USA: ruta /<idioma>/contact/.
+-->
+
+<BaseLayout lang={lang} title={t('contact.title')} description={t('contact.description')}>
+  <PageHeader title={t('contact.title')} description={t('contact.description')} eyebrow={t('site.tagline')} />
+  <div class="mx-auto max-w-[1200px] px-4 py-12 sm:px-6 sm:py-16">
+    <ContactForm lang={lang} />
+    <MapEmbed lang={lang} />
+  </div>
+</BaseLayout>

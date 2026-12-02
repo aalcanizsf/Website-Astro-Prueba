@@ -1,0 +1,9 @@
+{
+  "key": "iber-snacks",
+  "name": "Iber Snacks",
+  "logo": "/images/logos/clientes/cliente-logo-ibersnacks.png",
+  "href": "https://www.europesnacks.com/",
+  "order": 45,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

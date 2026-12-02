@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NotFoundContent from '../components/NotFoundContent.astro';
+import { defaultLang } from '../i18n/ui';
+import { useTranslations } from '../i18n/utils';
+
+const lang = defaultLang;
+const t = useTranslations(lang);
+---
+
+<!--
+  QUÉ PINTES: 404 en español para /404.html. Si la ruta pedida empieza por /en/ o /fr/,
+  un script la lleva a la 404 traducida: al ser un sitio estático, Astro.url siempre es
+  /404.html en el build y no puede detectar el idioma en servidor.
+  CONFIG CLAVE: NotFoundContent.astro y textos notfound.* en ui.ts.
+  DÓNDE SE USA: ruta /404.html.
+-->
+
+<BaseLayout lang={lang} title={t('notfound.title')} noindex flushFooter>
+  <script is:inline>
+    (() => {
+      const parts = location.pathname.split('/').filter(Boolean);
+      const requestedLang = parts[0];
+      const localized404 = `/${requestedLang}/404`;
+      if (
+        (requestedLang === 'en' || requestedLang === 'fr') &&
+        location.pathname.replace(/\/+$/, '') !== localized404
+      ) {
+        location.replace(`${localized404}/`);
+      }
+    })();
+  </script>
+  <NotFoundContent lang={lang} />
+</BaseLayout>

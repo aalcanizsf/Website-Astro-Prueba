@@ -1,0 +1,124 @@
+{
+  "metaTitle": "Serfruit - Process automation",
+  "metaDescription": "More than 35 years providing integral and personalised production process automation solutions on five continents.",
+  "heroSlides": [
+    {
+      "image": "/images/hero/portada-hero-linea-industrial-02.png",
+      "alt": "Serfruit industrial automation installation",
+      "title": "Present in the 5 continents for more than 35 years",
+      "text": "At SERFRUIT, we have been providing integral and personalised solutions for production process automation for more than 35 years.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-linea-fresas-02.jpg",
+      "alt": "Strawberry packing line",
+      "title": "Experts in the agrifood sector",
+      "text": "Leaders in solutions for agrifood, the most complex production processes due to the heterogeneity and the seasonal nature of the product.",
+      "hrefGroup": "sectores"
+    },
+    {
+      "image": "/images/hero/portada-hero-robot-paletizado.jpg",
+      "alt": "Palletising robot on a production line",
+      "title": "Turnkey projects",
+      "text": "We increase your production, reduce your costs and make your goals our own, automatically.",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "image": "/images/hero/portada-hero-linea-melocoton.jpg",
+      "alt": "Automated peach sorting",
+      "title": "Solutions for all production sectors",
+      "text": "The know-how acquired from the most demanding products allows us to tackle projects in any production sector.",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-seguro-ingles.jpg",
+      "alt": "Serfruit banner: make it safe",
+      "title": "Quality and reliability in every process",
+      "text": "We design robust, reliable installations so your production never stops.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-rapido-ingles.jpg",
+      "alt": "Serfruit banner: make it fast",
+      "title": "Fast response, continuous production",
+      "text": "We automate your processes to cut lead times and gain agility.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-rentable-ingles.jpg",
+      "alt": "Serfruit banner: make it profitable",
+      "title": "Profitable from day one",
+      "text": "We make better use of resources to increase output and reduce costs.",
+      "hrefGroup": "empresa"
+    }
+  ],
+  "hero": {
+    "image": "/images/logos/serfruit/marca-logo-35-anos-ingles.png",
+    "alt": "Serfruit, more than 35 years on five continents",
+    "subtitle": "Present in the 5 continents for more than 35 years",
+    "hrefGroup": "empresa"
+  },
+  "columnsTitle": "Solutions for all production sectors",
+  "columns": [
+    {
+      "title": "Present in the 5 continents for more than 35 years",
+      "text": "At SERFRUIT, we have been providing integral and personalised solutions for production process automation for more than 35 years.",
+      "image": "/images/portada/portada-tarjeta-mundo.jpg",
+      "hrefGroup": "empresa"
+    },
+    {
+      "title": "Solutions for all production sectors",
+      "text": "The know-how acquired from the most demanding products allows us to tackle projects in any production sector.",
+      "image": "/images/portada/portada-tarjeta-sectores.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Experts in the agrifood sector",
+      "text": "Leaders in solutions for agrifood, the most complex production processes due to the heterogeneity and the seasonal nature of the product.",
+      "image": "/images/portada/portada-tarjeta-simiente.jpg",
+      "hrefGroup": "sectores"
+    }
+  ],
+  "commitmentsTitle": "Our commitment",
+  "commitmentsText": "We are firmly committed to the success of our clients and we make their objectives our own. We design each project ad hoc depending on its specific requirements, aiming for maximum returns on investment. With our high-tech solutions, we guarantee optimum use of resources, increasing production and reducing costs.",
+  "commitments": [
+    {
+      "title": "Turnkey projects",
+      "text": "Increase your production, reduce your costs",
+      "image": "/images/portada/portada-tarjeta-ruedas.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Increase your production, reduce your costs",
+      "image": "/images/portada/portada-tarjeta-grafica.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Helping you reach your goals, automatically",
+      "image": "/images/portada/portada-tarjeta-puzle.jpg",
+      "hrefGroup": "soluciones"
+    }
+  ],
+  "valuesTitle": "Our values",
+  "valuesText": "Quality, innovation and customer service are our principal hallmarks and this philosophy makes for satisfied clients. At Serfruit, we have a team of highly qualified professionals dedicated to finding innovative, efficient and profitable industrial process automation solutions. Additionally, we have an effective aftersales service in order to ensure that our clients have peace of mind at all times.",
+  "values": [
+    {
+      "title": "You will never be alone, After sales Service",
+      "image": "/images/portada/portada-tarjeta-telefonos.jpg",
+      "hrefGroup": "post-venta"
+    },
+    {
+      "title": "Quality and reliability in all processes",
+      "image": "/images/portada/portada-tarjeta-teclas.jpg",
+      "hrefGroup": "empresa"
+    },
+    {
+      "title": "Serfruit, a great team, a great company",
+      "image": "/images/portada/portada-tarjeta-manos.jpg",
+      "hrefGroup": "empresa"
+    }
+  ],
+  "clientsTitle": "Some of our customers",
+  "ctaTitle": "We automate any production process efficiently",
+  "ctaText": "Do not hesitate! Tell us what you need and our team will get back to you as soon as possible."
+}

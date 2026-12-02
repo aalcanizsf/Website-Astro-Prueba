@@ -1,0 +1,9 @@
+{
+  "key": "el-pinar",
+  "name": "El Pinar",
+  "logo": "/images/logos/clientes/cliente-logo-el-pinar.png",
+  "href": "https://elpinar.eu/",
+  "order": 22,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

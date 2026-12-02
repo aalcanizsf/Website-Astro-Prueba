@@ -1,0 +1,90 @@
+---
+import { getCollection, render } from 'astro:content';
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { formatDate, isLang, localePath, useTranslations } from '../../../i18n/utils';
+
+// Una página por cada archivo de src/content/news/<idioma>/<slug>.md
+export async function getStaticPaths() {
+  const posts = await getCollection('news');
+  return posts.flatMap((post) => {
+    const [lang, slug] = post.id.split('/');
+    return isLang(lang) ? [{ params: { lang, slug }, props: { post, lang } }] : [];
+  });
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { post, lang } = Astro.props;
+const t = useTranslations(lang);
+const { Content } = await render(post);
+const related = (await getCollection('news', ({ id }) => id.startsWith(`${lang}/`) && id !== post.id))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+  .slice(0, 3);
+---
+<!--
+  QUÉ PINTES: detalle de una noticia con fecha, imagen y contenido markdown.
+  CONFIG CLAVE: entradas en content/news/<idioma>/<slug>.md.
+  DÓNDE SE USA: ruta /<idioma>/news/<slug>/.
+-->
+
+<BaseLayout
+  lang={lang}
+  title={post.data.title}
+  description={post.data.description}
+  image={post.data.image}
+>
+  <section class="page-header relative isolate overflow-hidden text-white">
+    <div class="relative mx-auto w-full max-w-[1000px] px-4 py-8 sm:px-6">
+      <a href={localePath(lang, 'news')} class="inline-flex items-center gap-2 font-display text-xs font-semibold uppercase tracking-[0.16em] text-brand-200 hover:text-white">
+        <span aria-hidden="true">←</span> {t('news.back')}
+      </a>
+      <time class="mt-8 block font-display text-xs font-semibold uppercase tracking-[0.18em] text-brand-200" datetime={post.data.date.toISOString()}>
+        {formatDate(post.data.date, lang)}
+      </time>
+      <h1 class="mt-4 max-w-3xl font-display text-4xl font-semibold uppercase leading-[1.02] text-white sm:text-6xl">
+        {post.data.title}
+      </h1>
+      {post.data.description && <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">{post.data.description}</p>}
+    </div>
+  </section>
+
+  {
+    post.data.image && (
+      <div class="relative mx-auto -mt-1 max-w-[1100px] px-4 sm:px-6">
+        <a href={post.data.image} data-lightbox class="block overflow-hidden bg-mist-50 shadow-xl">
+          <img src={post.data.image} alt={post.data.title} class="aspect-[21/9] w-full object-cover" />
+        </a>
+      </div>
+    )
+  }
+
+  <div class="mx-auto max-w-[1000px] px-4 py-14 sm:px-6 sm:py-20">
+    <article class="prose prose-slate reveal max-w-none prose-headings:tracking-tight prose-a:text-brand-700">
+      <Content />
+    </article>
+
+    {
+      related.length > 0 && (
+        <nav class="mt-16 border-t border-slate-200 pt-10" aria-label={t('news.title')}>
+          <p class="eyebrow mb-6">{t('news.title')}</p>
+          <ul class="grid gap-6 sm:grid-cols-3">
+            {related.map((item) => (
+              <li>
+                <a href={localePath(lang, `news/${item.id.split('/')[1]}`)} class="card-hover image-zoom group block border border-slate-200 bg-white">
+                  <div class="aspect-[16/10] overflow-hidden bg-mist-50">
+                    {item.data.image && <img src={item.data.image} alt={item.data.title} loading="lazy" class="h-full w-full object-cover" />}
+                  </div>
+                  <div class="border-b-4 border-brand-600 p-5">
+                    <h2 class="font-display text-lg font-semibold uppercase leading-tight text-heading group-hover:text-brand-700">
+                      {item.data.title}
+                    </h2>
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+  </div>
+</BaseLayout>

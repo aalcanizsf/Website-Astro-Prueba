@@ -1,0 +1,9 @@
+{
+  "key": "cuna-de-platero",
+  "name": "Cuna de Platero",
+  "logo": "/images/logos/clientes/cliente-logo-cuna-platero.jpg",
+  "href": "http://www.cunadeplatero.net/es/",
+  "order": 17,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

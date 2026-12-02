@@ -1,0 +1,9 @@
+{
+  "key": "cope-frut",
+  "name": "Cope Frut",
+  "logo": "/images/logos/clientes/cliente-logo-copefrut.png",
+  "href": "https://www.copefrut.com/",
+  "order": 15,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

@@ -1,0 +1,47 @@
+---
+import { useTranslations } from '../i18n/utils';
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+// Coordenadas del módulo de mapa de la web original (Divi).
+const lat = '39.59679212668217';
+const lng = '-0.3907031693115641';
+const embedUrl = `https://www.google.com/maps?q=${lat},${lng}&z=15&output=embed`;
+const openUrl = `https://www.google.com/maps/search/?api=1&query=${lat}%2C${lng}`;
+---
+<!--
+  QUÉ PINTES: mapa de Google Maps de Náquera y enlace para abrirlo.
+  CONFIG CLAVE: lat/lng al inicio del frontmatter; textos en ui.ts.
+  DÓNDE SE USA: página de Contacto.
+-->
+
+<section class="mt-12 border-t border-slate-200 pt-10" aria-labelledby="contact-map-title">
+  <div class="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+    <div>
+      <p class="eyebrow">{t('site.tagline')}</p>
+      <h2 id="contact-map-title" class="section-heading mt-3">{t('contact.map.title')}</h2>
+    </div>
+    <a href={openUrl} target="_blank" rel="noopener noreferrer" class="text-link">
+      {t('contact.map.open')} <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
+  <div class="overflow-hidden border border-slate-200 bg-mist-50 shadow-sm">
+    <iframe
+      src={embedUrl}
+      title={t('contact.map.title')}
+      width="100%"
+      height="420"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen
+      class="block h-[340px] w-full sm:h-[420px]"
+    ></iframe>
+  </div>
+</section>

@@ -1,0 +1,9 @@
+{
+  "key": "sat-canarisol",
+  "name": "SAT Canarisol",
+  "logo": "/images/logos/clientes/cliente-logo-canarisol.jpg",
+  "href": "http://satcanarisol.es/",
+  "order": 70,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

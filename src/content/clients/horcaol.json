@@ -1,0 +1,9 @@
+{
+  "key": "horcaol",
+  "name": "Horcaol",
+  "logo": "/images/logos/clientes/cliente-logo-horcaol.png",
+  "href": "https://www.horcaol.es/",
+  "order": 42,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

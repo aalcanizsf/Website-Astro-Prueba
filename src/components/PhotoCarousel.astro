@@ -1,0 +1,114 @@
+---
+import { useTranslations } from '../i18n/utils';
+import type { Lang } from '../i18n/ui';
+
+interface Photo {
+  image: string;
+  title: string;
+}
+
+interface Props {
+  lang: Lang;
+  photos: Photo[];
+  label: string;
+}
+
+const { lang, photos, label } = Astro.props;
+const t = useTranslations(lang);
+const pad = (value: number) => String(value).padStart(2, '0');
+---
+<!--
+  QUÉ PINTES: galería fotográfica de Compañía con flechas y contador 01/05.
+  CONFIG CLAVE: props photos/label; navegación con .photo-nav.
+  DÓNDE SE USA: bloque «Serfruit por dentro» en [page].astro.
+-->
+
+<section
+  class="photo-carousel reveal"
+  data-photo-carousel
+  aria-roledescription="carousel"
+  aria-label={label}
+>
+  <div class="relative overflow-hidden bg-ink-800">
+    <div class="relative aspect-[16/9] sm:aspect-[21/9] sm:max-h-[420px]">
+      {
+        photos.map((photo, index) => (
+          <a
+            href={photo.image}
+            data-lightbox
+            data-photo-slide={index}
+            data-title={photo.title}
+            class:list={['photo-slide absolute inset-0 block', index === 0 && 'is-active']}
+            aria-hidden={index !== 0}
+            tabindex={index === 0 ? 0 : -1}
+          >
+            <img
+              src={photo.image}
+              alt={photo.title}
+              loading={index === 0 ? 'eager' : 'lazy'}
+              class="h-full w-full object-cover"
+            />
+          </a>
+        ))
+      }
+    </div>
+
+    {
+      photos.length > 1 && (
+        <>
+          <button type="button" data-photo-prev class="photo-nav left-3 sm:left-5" aria-label={t('lightbox.prev')}>
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+          </button>
+          <button type="button" data-photo-next class="photo-nav right-3 sm:right-5" aria-label={t('lightbox.next')}>
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+          </button>
+        </>
+      )
+    }
+  </div>
+
+  <div class="mt-5 flex items-end justify-between gap-4">
+    <p data-photo-caption class="font-display text-lg font-semibold uppercase tracking-wide text-heading sm:text-xl">
+      {photos[0]?.title}
+    </p>
+    <p data-photo-count class="shrink-0 font-display text-sm font-semibold tracking-[0.14em] text-brand-600">
+      {pad(1)} / {pad(photos.length)}
+    </p>
+  </div>
+</section>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-photo-carousel]');
+
+  if (root) {
+    const slides = Array.from(root.querySelectorAll<HTMLAnchorElement>('[data-photo-slide]'));
+    const caption = root.querySelector<HTMLElement>('[data-photo-caption]');
+    const count = root.querySelector<HTMLElement>('[data-photo-count]');
+    const prev = root.querySelector<HTMLButtonElement>('[data-photo-prev]');
+    const next = root.querySelector<HTMLButtonElement>('[data-photo-next]');
+    const pad = (value: number) => String(value).padStart(2, '0');
+    let current = 0;
+
+    const show = (position: number) => {
+      if (!slides.length) return;
+      current = (position + slides.length) % slides.length;
+      slides.forEach((slide, index) => {
+        const active = index === current;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+        slide.tabIndex = active ? 0 : -1;
+      });
+      if (caption) caption.textContent = slides[current].dataset.title ?? '';
+      if (count) count.textContent = `${pad(current + 1)} / ${pad(slides.length)}`;
+    };
+
+    prev?.addEventListener('click', () => show(current - 1));
+    next?.addEventListener('click', () => show(current + 1));
+    root.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') show(current - 1);
+      if (event.key === 'ArrowRight') show(current + 1);
+    });
+
+    show(0);
+  }
+</script>

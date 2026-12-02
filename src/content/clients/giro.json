@@ -1,0 +1,9 @@
+{
+  "key": "giro",
+  "name": "Giró",
+  "logo": "/images/logos/clientes/cliente-logo-giro.png",
+  "href": "https://giro.es/es",
+  "order": 36,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

@@ -1,0 +1,125 @@
+{
+  "metaTitle": "Serfruit - Automatisation des processus",
+  "metaDescription": "Depuis 35 ans, Serfruit fournit des solutions d’automatisation de processus de production complètes et personnalisées sur les cinq continents.",
+  "heroSlides": [
+    {
+      "image": "/images/hero/portada-hero-linea-industrial-02.png",
+      "alt": "Installation d’automatisation industrielle Serfruit",
+      "title": "35 ans de présence sur les cinq continents",
+      "text": "Depuis 35 ans, Serfruit fournit des solutions d’automatisation de processus de production complètes et personnalisées.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-linea-fresas-02.jpg",
+      "alt": "Ligne de conditionnement des fraises",
+      "title": "Experts du secteur agroalimentaire",
+      "text": "Nous sommes leaders dans le domaine des solutions destinées au secteur agroalimentaire, les processus de production rendus complexes par la diversité et l’aspect saisonnier des produits.",
+      "hrefGroup": "sectores"
+    },
+    {
+      "image": "/images/hero/portada-hero-robot-paletizado.jpg",
+      "alt": "Robot de palettisation sur une ligne de production",
+      "title": "Projets clé en main",
+      "text": "Nous augmentons votre production, réduisons vos coûts et faisons nôtres vos objectifs, automatiquement.",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "image": "/images/hero/portada-hero-linea-melocoton.jpg",
+      "alt": "Tri automatisé des pêches",
+      "title": "Des solutions pour tous les secteurs de production",
+      "text": "Le savoir-faire que nous avons acquis grâce aux produits les plus exigeants nous permet d’aborder des projets dans n’importe quel secteur de production.",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-seguro-frances.jpg",
+      "alt": "Bannière Serfruit : faites-le en toute sécurité",
+      "title": "Qualité et fiabilité à chaque étape",
+      "text": "Nous concevons des installations robustes et fiables pour que votre production ne s’arrête pas.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-rapido-frances.jpg",
+      "alt": "Bannière Serfruit : faites-le rapidement",
+      "title": "Réactivité et production continue",
+      "text": "Nous automatisons vos processus pour réduire les délais et gagner en agilité.",
+      "hrefGroup": "empresa"
+    },
+    {
+      "image": "/images/hero/portada-hero-hazlo-rentable-frances.jpg",
+      "alt": "Bannière Serfruit : faites-le rentable",
+      "title": "Rentabilité dès le premier jour",
+      "text": "Nous optimisons les ressources pour augmenter la production et réduire les coûts.",
+      "hrefGroup": "empresa"
+    }
+  ],
+  "hero": {
+    "image": "/images/logos/serfruit/marca-logo-35-anos-frances.png",
+    "alt": "Serfruit, 35 ans sur les cinq continents",
+    "subtitle": "35 ans de présence sur les cinq continents",
+    "hrefGroup": "empresa"
+  },
+  "columnsTitle": "Des solutions pour tous les secteurs de production",
+  "columns": [
+    {
+      "title": "35 ans de présence sur les cinq continents",
+      "text": "Depuis 35 ans, Serfruit fournit des solutions d’automatisation de processus de production complètes et personnalisées.",
+      "image": "/images/portada/portada-tarjeta-mundo.jpg",
+      "hrefGroup": "empresa"
+    },
+    {
+      "title": "Des solutions pour tous les secteurs de production",
+      "text": "Le savoir-faire que nous avons acquis grâce aux produits les plus exigeants nous permet d’aborder des projets dans n’importe quel secteur de production.",
+      "image": "/images/portada/portada-tarjeta-sectores.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Experts du secteur agroalimentaire",
+      "text": "Nous sommes leaders dans le domaine des solutions destinées au secteur agroalimentaire, les processus de production rendus complexes par la diversité et l’aspect saisonnier des produits.",
+      "image": "/images/portada/portada-tarjeta-simiente.jpg",
+      "hrefGroup": "secteurs"
+    }
+  ],
+  "commitmentsTitle": "Nos engagements",
+  "commitmentsText": "Nous sommes fermement engagés à assurer la réussite de nos clients, nous faisons nôtres leurs objectifs. Nous concevons chaque projet ad hoc en tenant compte de vos exigences spécifiques tout en cherchant à obtenir une rentabilité maximale des investissements. Avec nos solutions, nous garantissons une exploitation optimale des ressources grâce à une augmentation de la production et une réduction des coûts.",
+  "commitments": [
+    {
+      "title": "Projets clé en main",
+      "text": "Nous augmentons votre production",
+      "image": "/images/portada/portada-tarjeta-ruedas.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Nous augmentons votre production",
+      "text": "Nous réduisons vos coûts",
+      "image": "/images/portada/portada-tarjeta-grafica.jpg",
+      "hrefGroup": "soluciones"
+    },
+    {
+      "title": "Nous faisons nôtres vos objectifs, automatiquement",
+      "image": "/images/portada/portada-tarjeta-puzle.jpg",
+      "hrefGroup": "soluciones"
+    }
+  ],
+  "valuesTitle": "Nos valeurs",
+  "valuesText": "La qualité, l’innovation et le service client sont nos marques distinctives, et notre philosophie se traduit par la satisfaction des clients. Chez Serfruit, nous disposons d’une équipe de professionnels hautement qualifiés qui se consacrent à la recherche de solutions d’automatisation de processus industriels innovantes, efficaces et rentables. En outre, notre efficace service après-vente nous permet d’assurer à nos clients une parfaite tranquillité d’esprit, et ce, à tout moment.",
+  "values": [
+    {
+      "title": "Jamais vous ne serez seul, service après vente",
+      "image": "/images/portada/portada-tarjeta-telefonos.jpg",
+      "hrefGroup": "post-venta"
+    },
+    {
+      "title": "Qualité et fiabilité, dans tous les processus",
+      "image": "/images/portada/portada-tarjeta-teclas.jpg",
+      "hrefGroup": "empresa"
+    },
+    {
+      "title": "Serfruit est une grande équipe et une grande entreprise",
+      "image": "/images/portada/portada-tarjeta-manos.jpg",
+      "hrefGroup": "empresa"
+    }
+  ],
+  "clientsTitle": "Certains de nos clients",
+  "ctaTitle": "Nous automatisons efficacement tout processus de production",
+  "ctaText": "N’hésitez pas ! Dites-nous ce dont vous avez besoin et notre équipe vous répondra dès que possible."
+}

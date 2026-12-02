@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Panel de contenido · Serfruit</title>
+    <!-- Subir el parámetro ?v=N al cambiar estos archivos para forzar la recarga. -->
+    <link rel="stylesheet" href="/admin/guide.css?v=2" />
+  </head>
+  <body>
+    <!--
+      Panel de edición. Para la demostración local: npm run demo y abrir
+      http://127.0.0.1:4323/admin/ , elegir "Work with Local Repository" y
+      seleccionar la carpeta raíz del proyecto. En producción se servirá en
+      https://www.serfruit.com/admin/ con autenticación de Gitea.
+      No publicar este panel sin configurar antes la autenticación real.
+    -->
+    <script src="https://unpkg.com/@sveltia/cms@5/dist/sveltia-cms.js"></script>
+    <script src="/admin/admin.js?v=4"></script>
+  </body>
+</html>

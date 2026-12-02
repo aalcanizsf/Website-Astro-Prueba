@@ -1,0 +1,9 @@
+{
+  "key": "cacial",
+  "name": "Cacial",
+  "logo": "/images/logos/clientes/cliente-logo-cacial.png",
+  "href": "https://cacial.com/",
+  "order": 10,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

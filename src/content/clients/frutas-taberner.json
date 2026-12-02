@@ -1,0 +1,9 @@
+{
+  "key": "frutas-taberner",
+  "name": "Frutas Taberner",
+  "logo": "/images/logos/clientes/cliente-logo-frutas-taberner.jpg",
+  "href": "http://www.frutastaberner.com/",
+  "order": 34,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

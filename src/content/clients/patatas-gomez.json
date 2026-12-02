@@ -1,0 +1,9 @@
+{
+  "key": "patatas-gomez",
+  "name": "Patatas Gómez",
+  "logo": "/images/logos/clientes/cliente-logo-patatas-gomez.png",
+  "href": "https://www.patatasgomez.com/",
+  "order": 57,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

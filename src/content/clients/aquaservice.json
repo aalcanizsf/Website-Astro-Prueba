@@ -1,0 +1,9 @@
+{
+  "key": "aquaservice",
+  "name": "Aquaservice",
+  "logo": "/images/logos/clientes/cliente-logo-aquaservice.jpg",
+  "href": "http://www.aquaservice.com/",
+  "order": 5,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

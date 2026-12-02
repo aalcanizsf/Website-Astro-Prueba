@@ -1,0 +1,163 @@
+---
+import { navPath, useTranslations } from '../i18n/utils';
+import type { Lang } from '../i18n/ui';
+
+interface Slide {
+  image: string;
+  alt: string;
+  title: string;
+  text?: string;
+  hrefGroup?: string;
+}
+
+interface Props {
+  lang: Lang;
+  slides: Slide[];
+  badge: {
+    image: string;
+    alt: string;
+    href: string;
+  };
+}
+
+const { lang, slides, badge } = Astro.props;
+const t = useTranslations(lang);
+---
+<!--
+  QUÉ PINTES: hero de la portada con slides, velo, flechas, autoplay y pausa al interactuar.
+  CONFIG CLAVE: slides/badge llegan desde content/home/<idioma>.json; velo en .hero-shade.
+  DÓNDE SE USA: solo en la portada (index.astro).
+-->
+
+<section
+  class="relative isolate min-h-[400px] overflow-hidden bg-ink-900 text-white"
+  data-hero-carousel
+  aria-roledescription="carousel"
+  aria-label={t('site.tagline')}
+>
+  <div class="absolute inset-0" aria-hidden="true">
+    {
+      slides.map((slide, index) => (
+        <div class:list={['hero-slide absolute inset-0', index === 0 && 'is-active']} data-slide={index}>
+          <img
+            src={slide.image}
+            alt=""
+            loading={index === 0 ? 'eager' : 'lazy'}
+            fetchpriority={index === 0 ? 'high' : 'auto'}
+            class="h-full w-full object-cover"
+          />
+          <div class="hero-shade absolute inset-0"></div>
+        </div>
+      ))
+    }
+  </div>
+
+  <div class="diag-red absolute -right-24 top-0 hidden h-full w-40 opacity-90 lg:block" aria-hidden="true"></div>
+
+  {
+    slides.length > 1 && (
+      <>
+        <button type="button" data-hero-prev class="photo-nav left-3 top-1/2 sm:left-6" aria-label={t('hero.prev')}>
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+        </button>
+        <button type="button" data-hero-next class="photo-nav right-3 top-1/2 sm:right-6" aria-label={t('hero.next')}>
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+        </button>
+      </>
+    )
+  }
+
+  <div class="relative mx-auto flex min-h-[400px] max-w-[1200px] flex-col justify-center px-4 pb-20 pt-20 sm:px-6 sm:pb-24">
+    <div class="grid max-w-3xl">
+      {
+        slides.map((slide, index) => (
+          <div class:list={['hero-copy col-start-1 row-start-1', index === 0 && 'is-active']} data-copy={index}>
+            <p class="eyebrow eyebrow-light mb-6">Serfruit · {t('site.tagline')}</p>
+            <h1 class="max-w-2xl font-display text-5xl font-semibold uppercase leading-[0.95] tracking-tight text-white drop-shadow-lg sm:text-6xl lg:text-7xl">
+              {slide.title}
+            </h1>
+            {slide.text && <p class="mt-6 max-w-xl text-base leading-8 text-white/85 sm:text-lg">{slide.text}</p>}
+            <a
+              href={slide.hrefGroup ? navPath(lang, slide.hrefGroup) : badge.href}
+              class="btn-outline mt-9"
+            >
+              {t('hero.discover')}
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+
+  <a
+    href={badge.href}
+    class="absolute bottom-20 right-4 z-10 hidden w-40 opacity-90 transition hover:opacity-100 sm:block lg:right-10 lg:w-52"
+  >
+    <img src={badge.image} alt={badge.alt} class="h-auto w-full" />
+  </a>
+
+</section>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-hero-carousel]');
+
+  if (root) {
+    const slides = Array.from(root.querySelectorAll<HTMLElement>('[data-slide]'));
+    const copies = Array.from(root.querySelectorAll<HTMLElement>('[data-copy]'));
+    const prev = root.querySelector<HTMLButtonElement>('[data-hero-prev]');
+    const next = root.querySelector<HTMLButtonElement>('[data-hero-next]');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let current = 0;
+    let timer: number | undefined;
+
+    const activate = (index: number) => {
+      slides.forEach((slide, i) => slide.classList.toggle('is-active', i === index));
+      copies.forEach((copy, i) => copy.classList.toggle('is-active', i === index));
+    };
+
+    // direction > 0: entra por la derecha y sale por la izquierda; al retroceder, al revés.
+    const go = (position: number, direction = 1) => {
+      const target = (position + slides.length) % slides.length;
+      if (target === current) return;
+
+      root.dataset.heroDirection = direction > 0 ? 'next' : 'prev';
+      const outgoing = copies[current];
+      const incoming = copies[target];
+      outgoing?.classList.add('is-leaving');
+      incoming?.classList.remove('is-leaving');
+
+      current = target;
+      activate(current);
+    };
+
+    const stop = () => {
+      if (timer !== undefined) window.clearInterval(timer);
+      timer = undefined;
+    };
+
+    const start = () => {
+      if (reduceMotion || timer !== undefined || document.hidden) return;
+      timer = window.setInterval(() => go(current + 1), 6500);
+    };
+
+    prev?.addEventListener('click', () => { go(current - 1, -1); start(); });
+    next?.addEventListener('click', () => { go(current + 1, 1); start(); });
+
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', (event) => {
+      if (!root.contains((event as FocusEvent).relatedTarget as Node)) start();
+    });
+    root.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') go(current - 1, -1);
+      if (event.key === 'ArrowRight') go(current + 1, 1);
+    });
+    document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
+
+    root.dataset.heroDirection = 'next';
+    activate(0);
+    start();
+  }
+</script>

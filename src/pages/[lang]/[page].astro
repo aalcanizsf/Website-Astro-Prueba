@@ -1,0 +1,380 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ClientsSection from '../../components/ClientsSection.astro';
+import SectorsSection from '../../components/SectorsSection.astro';
+import SolutionsSection from '../../components/SolutionsSection.astro';
+import PhotoCarousel from '../../components/PhotoCarousel.astro';
+import CompanyIcon, { type CompanyIconName } from '../../components/CompanyIcon.astro';
+import { clientsForPage, getClients } from '../../lib/clients';
+import { companyBadgeImages, countryNames, DEFAULT_PAGE_BANNER, navGroups, pageBanners } from '../../site';
+import { isLang, localePath, navPath, useTranslations } from '../../i18n/utils';
+import { parseSolutions } from '../../lib/solutions';
+
+// Una página por cada archivo de src/content/pages/<idioma>/<slug>.md
+export async function getStaticPaths() {
+  const entries = await getCollection('pages');
+  return entries.flatMap((entry) => {
+    const [lang, page] = entry.id.split('/');
+    return isLang(lang) ? [{ params: { lang, page }, props: { entry, lang } }] : [];
+  });
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { entry, lang } = Astro.props;
+const { Content } = await render(entry);
+const t = useTranslations(lang);
+
+const pageGroup = entry.data.groupId;
+const isClients = pageGroup === 'clientes';
+const isSectors = pageGroup === 'sectores';
+const isSolutions = pageGroup === 'soluciones';
+const isCompany = pageGroup === 'empresa';
+const isIdi = pageGroup === 'idi';
+const isPostVenta = pageGroup === 'post-venta';
+const isRepresented = pageGroup === 'aweta';
+const headerSize: 'default' | 'tall' | 'short' =
+  isClients || isPostVenta ? 'tall' : isRepresented ? 'short' : 'default';
+
+// Cada sección usa su propio banner; el corporativo es el comodín.
+const headerImage = pageBanners[pageGroup ?? ''] ?? DEFAULT_PAGE_BANNER;
+const companyBanner = pageBanners.empresa;
+
+const bodyLines = (entry.body ?? '').split(/\r?\n/).map((line) => line.trim());
+const solutions = isSolutions ? parseSolutions(entry.body ?? '') : { intro: [], sections: [] };
+
+// Compañía: el markdown trae el contenido mezclado. Extraemos cada bloque para
+// poder maquetarlo (países resaltados, mapa, texto + gráfica, compromisos) y
+// ocultamos los originales en el article con CSS.
+const companyLines = isCompany ? bodyLines : [];
+const imageFromLine = (line?: string) => line?.match(/!\[[^\]]*\]\(([^)\s]+)/)?.[1] ?? '';
+let headingCount = 0;
+let countriesHeadingIndex = -1;
+companyLines.forEach((line, index) => {
+  if (/^###\s+/.test(line)) {
+    headingCount += 1;
+    if (headingCount === 2) countriesHeadingIndex = index;
+  }
+});
+const countriesHeading = countriesHeadingIndex >= 0
+  ? companyLines[countriesHeadingIndex].replace(/^###\s+/, '')
+  : '';
+const countriesText = countriesHeadingIndex >= 0
+  ? companyLines.slice(countriesHeadingIndex + 1).find((line) => line.length > 80 && !line.startsWith('![')) ?? ''
+  : '';
+const escapeRegExp = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const countryList = [...countryNames[lang]].sort((a, b) => b.length - a.length);
+const countryTokens = countryList.length
+  ? countriesText
+      .split(new RegExp(`(${countryList.map(escapeRegExp).join('|')})`, 'g'))
+      .filter(Boolean)
+      .map((text) => ({ text, highlight: countryList.includes(text) }))
+  : [];
+
+const nextNonEmptyLine = (from: number) =>
+  companyLines.findIndex((line, index) => index > from && line.length > 0);
+
+const mapLine = companyLines.find((line) => line.includes('Mapamunid'));
+const mapIndex = mapLine ? companyLines.indexOf(mapLine) : -1;
+const mapImage = imageFromLine(mapLine) || '/images/empresa/pagina-mapa-mundial-serfruit.png';
+const aboutLabelIndex = mapIndex >= 0 ? nextNonEmptyLine(mapIndex) : -1;
+const aboutLabel = aboutLabelIndex >= 0 ? companyLines[aboutLabelIndex] : '';
+
+const salesLine = companyLines.find((line) => line.includes('grafica-2026'));
+const salesIndex = salesLine ? companyLines.indexOf(salesLine) : -1;
+const salesImage = imageFromLine(salesLine) || '/images/empresa/pagina-grafica-datos-2026.png';
+const aboutText = aboutLabelIndex >= 0 && salesIndex >= 0
+  ? companyLines.slice(aboutLabelIndex + 1, salesIndex).filter(Boolean).join(' ')
+  : '';
+
+const salesCaptionIndex = salesIndex >= 0 ? nextNonEmptyLine(salesIndex) : -1;
+const salesCaption = salesCaptionIndex >= 0 ? companyLines[salesCaptionIndex] : '';
+const valuesLabelIndex = salesCaptionIndex >= 0 ? nextNonEmptyLine(salesCaptionIndex) : -1;
+const valuesLabel = valuesLabelIndex >= 0 ? companyLines[valuesLabelIndex] : '';
+const cardIcons: CompanyIconName[] = ['key', 'chart', 'target', 'headset', 'star', 'globe'];
+
+// I+D+i: los dos párrafos de apertura se maquetan aparte en dos columnas.
+const idiListIndex = bodyLines.findIndex((line) => /^-\s+/.test(line));
+const idiHeadingIndex = bodyLines.findIndex((line) => /^##\s+/.test(line));
+const idiStopIndex = idiListIndex >= 0 ? idiListIndex : idiHeadingIndex;
+const idiIntro = isIdi
+  ? bodyLines
+      .slice(0, idiStopIndex >= 0 ? idiStopIndex : bodyLines.length)
+      .filter((line) => line.length > 0 && !line.startsWith('#'))
+  : [];
+
+// Clientes: los dos párrafos de introducción ya viven traducidos en el .md.
+// Los extraemos del body para no duplicar textos ni tocar contenido generado.
+const firstLogoLine = bodyLines.findIndex((line) => line.includes('/images/logos/clientes/'));
+const introSource = firstLogoLine >= 0 ? bodyLines.slice(0, firstLogoLine) : bodyLines;
+const clientsIntro = isClients
+  ? introSource.filter(
+      (line) =>
+        // Solo párrafos de texto real; descarta la imagen y la etiqueta corta
+        // "Nuestros clientes" / "Our Clients" / "Clients" que precede a los logos.
+        line.length > 60 && !line.startsWith('![') && !line.startsWith('[!['),
+    )
+  : [];
+const clientsImage = entry.data.image || '/images/empresa/pagina-banner-clientes.jpg';
+const clients = clientsForPage(await getClients());
+
+// Compañía: los tres badges "hazlo seguro / rápido / rentable" van sobre el banner.
+const companyBadges = isCompany
+  ? companyBadgeImages[lang].map((image, index) => ({
+      image,
+      alt: t(`company.badge.${index + 1}` as Parameters<typeof t>[0]),
+    }))
+  : [];
+
+// Sectores: leemos la colección estructurada en vez de parsear el markdown.
+interface SectorItem {
+  title: string;
+  image: string;
+  href: string;
+}
+interface SectorGroup {
+  name: string;
+  items: SectorItem[];
+}
+const sectorEntries = isSectors
+  ? (await getCollection('sectors', ({ id }) => id.startsWith(`${lang}/`))).sort(
+      (a, b) => a.data.order - b.data.order,
+    )
+  : [];
+const sectorGroups: SectorGroup[] = [];
+if (isSectors) {
+  for (const sector of sectorEntries) {
+    const name = sector.data.sectorGroup;
+    let group = sectorGroups.find((candidate) => candidate.name === name);
+    if (!group) {
+      group = { name, items: [] };
+      sectorGroups.push(group);
+    }
+
+    const slug = sector.id.split('/')[1];
+    group.items.push({
+      title: sector.data.title,
+      image: sector.data.cardImage || sector.data.image || '',
+      href: navPath(lang, sector.data.groupId, localePath(lang, `project/${slug}`)),
+    });
+  }
+}
+
+// Datos de la portada: recuperamos los títulos de compromisos y valores para
+// la sección de la página de Compañía.
+const home = isCompany ? await getEntry('home', lang) : null;
+const companyCards = home ? [...home.data.commitments, ...home.data.values] : [];
+
+// "Serfruit por dentro" se queda con las cinco fotos de instalaciones.
+const gallery = isCompany
+  ? [2, 3, 4, 5, 6].map((n) => ({
+      image: [
+        companyBanner,
+        '/images/empresa/pagina-galeria-equipo.jpg',
+        '/images/empresa/pagina-galeria-instalaciones.jpg',
+        '/images/empresa/pagina-galeria-laboratorio.jpg',
+        '/images/empresa/pagina-galeria-simulacion.jpg',
+        '/images/empresa/pagina-galeria-taller.jpg',
+      ][n - 1],
+      title: t(`company.gallery.${n}` as Parameters<typeof t>[0]),
+    }))
+  : [];
+---
+<!--
+  QUÉ PINTES: plantilla genérica de páginas de contenido del site.
+  CONFIG CLAVE: el groupId decide el bloque; Soluciones usa .solutions-stage para la foto de fondo.
+  DÓNDE SE USA: Compañía, Soluciones, Clientes, Sectores, I+D+i, Post-venta, Representadas y legales.
+-->
+
+<BaseLayout
+  lang={lang}
+  title={entry.data.title}
+  description={entry.data.description}
+  image={headerImage}
+  flushFooter={isSolutions}
+>
+  <PageHeader
+    title={entry.data.title}
+    description={entry.data.description}
+    image={headerImage}
+    eyebrow={isRepresented ? t('nav.representadas') : t('site.tagline')}
+    badges={companyBadges}
+    textBelow={isCompany}
+    divider={isCompany}
+    size={headerSize}
+  />
+
+  <div
+    class:list={[
+      'mx-auto px-4 sm:px-6',
+      !isSolutions && 'pb-14 sm:pb-20',
+      isCompany ? 'pt-4 sm:pt-5' : isRepresented ? 'pt-4 sm:pt-8' : 'pt-14 sm:pt-20',
+      isClients || isSectors ? 'max-w-[1200px]' : 'max-w-[1000px]',
+    ]}
+  >
+    {
+      isClients ? (
+        <ClientsSection
+          intro={clientsIntro}
+          image={clientsImage}
+          eyebrow={t('site.tagline')}
+          title={t('clients.gridTitle')}
+          gridEyebrow={t('clients.gridEyebrow')}
+          logos={clients}
+        />
+      ) : isSectors ? (
+        <SectorsSection groups={sectorGroups} eyebrow={t('sectors.explore')} />
+      ) : isSolutions ? (
+        <>
+          <SolutionsSection
+            intro={solutions.intro}
+            sections={solutions.sections}
+            eyebrow={t('solutions.introTitle')}
+            showItems={false}
+          />
+          <div class="solutions-stage flow-root pb-14 sm:pb-20">
+            <SolutionsSection
+              intro={solutions.intro}
+              sections={solutions.sections}
+              eyebrow={t('solutions.introTitle')}
+              showIntro={false}
+            />
+            <nav class="mt-16 border-t border-brand-600 pt-8" aria-label={t('footer.explore')}>
+              <p class="eyebrow mb-5">{t('footer.explore')}</p>
+              <ul class="flex flex-wrap gap-2">
+                {
+                  navGroups.map((groupId) => (
+                    <li>
+                      <a
+                        href={navPath(lang, groupId)}
+                        class="rounded-full border border-slate-200 bg-white/90 px-4 py-2 font-display text-xs font-semibold uppercase tracking-[0.12em] text-ink-600 transition hover:border-brand-300 hover:bg-white hover:text-brand-700"
+                      >
+                        {groupId === 'aweta' ? t('nav.representadas') : t(`nav.${groupId}`)}
+                      </a>
+                    </li>
+                  ))
+                }
+              </ul>
+            </nav>
+          </div>
+        </>
+      ) : (
+        <>
+          {
+            isIdi && idiIntro.length > 0 && (
+              <section class="idi-intro mb-14 grid gap-8 border-b border-slate-200 pb-12 sm:grid-cols-2" aria-label={entry.data.title}>
+                {idiIntro.map((paragraph) => (
+                  <p class="font-display text-xl font-semibold leading-relaxed text-ink-800 sm:text-2xl">{paragraph}</p>
+                ))}
+              </section>
+            )
+          }
+          <article
+            class:list={[
+              'prose prose-slate reveal max-w-none prose-headings:tracking-tight prose-a:text-brand-700',
+              isCompany && 'prose-company',
+              isIdi && 'prose-idi',
+            ]}
+          >
+            <Content />
+          </article>
+
+          {
+            isCompany && home && (
+              <>
+                <section class="mt-16 border-t border-slate-200 pt-12" aria-labelledby="company-countries-title">
+                  <h2 id="company-countries-title" class="section-heading">{countriesHeading}</h2>
+                  <p class="mt-6 max-w-3xl leading-8 text-ink-600">
+                    {
+                      countryTokens.map((token) => (
+                        <span class:list={{ 'font-semibold text-brand-600': token.highlight }}>{token.text}</span>
+                      ))
+                    }
+                  </p>
+                  <img
+                    src={mapImage}
+                    alt="Mapa de presencia internacional de Serfruit"
+                    loading="lazy"
+                    class="world-map mx-auto mt-10 h-auto w-full max-w-[600px]"
+                  />
+                </section>
+
+                {
+                  isCompany && gallery.length > 0 && (
+                    <section class="mt-16 border-t border-slate-200 pt-12" aria-labelledby="company-gallery-title">
+                      <p class="eyebrow">{t('company.gallery.subtitle')}</p>
+                      <h2 id="company-gallery-title" class="section-heading mt-4">{t('company.gallery.title')}</h2>
+                      <div class="mt-10">
+                        <PhotoCarousel
+                          lang={lang}
+                          photos={gallery}
+                          label={t('company.gallery.title')}
+                        />
+                      </div>
+                    </section>
+                  )
+                }
+
+                <section class="mt-16 grid gap-10 lg:grid-cols-[1.35fr_1fr] lg:items-start" aria-label={aboutLabel}>
+                  <div>
+                    <p class="leading-8 text-ink-600">{aboutText}</p>
+                  </div>
+                  <figure class="border border-slate-200 bg-mist-50 p-4 sm:p-6">
+                    <img src={salesImage} alt={salesCaption} loading="lazy" class="h-auto w-full" />
+                    <figcaption class="mt-4 text-center font-display text-xs font-semibold uppercase tracking-[0.18em] text-ink-600">
+                      {salesCaption}
+                    </figcaption>
+                  </figure>
+                </section>
+
+                <section class="mt-16 border-t border-slate-200 pt-12" aria-labelledby="company-values-title">
+                  <h2 id="company-values-title" class="section-heading">{valuesLabel}</h2>
+                  <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    {
+                      companyCards.map((card, index) => (
+                        <a
+                          href={navPath(lang, card.hrefGroup ?? 'empresa')}
+                          class="group reveal flex items-center gap-5 border border-slate-200 bg-white p-5"
+                        >
+                          <span class="shrink-0 text-brand-600">
+                            <CompanyIcon name={cardIcons[index % cardIcons.length]} />
+                          </span>
+                          <span>
+                            <span class="block font-display text-lg font-semibold uppercase leading-tight text-heading transition group-hover:text-brand-700">
+                              {card.title}
+                            </span>
+                            {card.text && <span class="mt-1 block text-sm leading-6 text-ink-600 transition group-hover:text-brand-700">{card.text}</span>}
+                          </span>
+                        </a>
+                      ))
+                    }
+                  </div>
+                </section>
+              </>
+            )
+          }
+
+          <nav class="mt-16 border-t border-slate-200 pt-8" aria-label={t('footer.explore')}>
+            <p class="eyebrow mb-5">{t('footer.explore')}</p>
+            <ul class="flex flex-wrap gap-2">
+              {
+                navGroups.map((groupId) => (
+                  <li>
+                    <a
+                      href={navPath(lang, groupId)}
+                      class="rounded-full border border-slate-200 px-4 py-2 font-display text-xs font-semibold uppercase tracking-[0.12em] text-ink-600 transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
+                    >
+                      {groupId === 'aweta' ? t('nav.representadas') : t(`nav.${groupId}`)}
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </nav>
+        </>
+      )
+    }
+  </div>
+</BaseLayout>

@@ -1,0 +1,47 @@
+---
+import { langs, languages, type Lang } from '../i18n/ui';
+import { swapLocale, useTranslations } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+  dark?: boolean;
+}
+
+const { lang, dark = false } = Astro.props;
+const t = useTranslations(lang);
+const pathname = Astro.url.pathname;
+---
+<!--
+  QUÉ PINTES: selector de idiomas del top bar; solo banderas, con title/aria-label.
+  CONFIG CLAVE: idiomas en ui.ts; la URL equivalente se calcula con swapLocale().
+  DÓNDE SE USA: dentro de Header.astro (variante dark).
+-->
+
+<ul class="flex items-center gap-1 text-xs" aria-label={t('nav.language')}>
+  {
+    langs.map((code) => (
+      <li>
+        <a
+          href={swapLocale(pathname, code)}
+          hreflang={languages[code].locale}
+          lang={languages[code].locale}
+          title={languages[code].label}
+          aria-label={languages[code].label}
+          aria-current={code === lang ? 'true' : undefined}
+          class:list={[
+            'flex items-center gap-1.5 rounded-full border px-2 py-1 font-medium transition',
+            dark
+              ? code === lang
+                ? 'border-brand-500 bg-brand-600 text-white'
+                : 'border-white/20 text-mist-300 hover:border-white/60 hover:text-white'
+              : code === lang
+                ? 'border-brand-600 bg-brand-50 text-brand-700'
+                : 'border-transparent text-ink-600 hover:border-brand-200 hover:text-brand-700',
+          ]}
+        >
+          <img src={languages[code].flag} alt="" width="16" height="11" class="h-[11px] w-4 object-cover" />
+        </a>
+      </li>
+    ))
+  }
+</ul>

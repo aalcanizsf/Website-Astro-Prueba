@@ -1,0 +1,23 @@
+---
+import { site } from '../site';
+
+interface Props {
+  /** Reservado para variantes sobre fondos oscuros. */
+  light?: boolean;
+}
+
+const { light = false } = Astro.props;
+---
+<!--
+  QUÉ PINTES: logo PNG local de Serfruit.
+  CONFIG CLAVE: light=true lo invierte para fondos oscuros.
+  DÓNDE SE USA: Header y Footer.
+-->
+
+<img
+  src="/images/logos/serfruit/marca-logo-serfruit.png"
+  alt={site.name}
+  width="155"
+  height="67"
+  class:list={['h-auto w-[130px] shrink-0', light && 'brightness-0 invert']}
+/>

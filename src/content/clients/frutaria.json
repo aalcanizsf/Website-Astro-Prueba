@@ -1,0 +1,9 @@
+{
+  "key": "frutaria",
+  "name": "Frutaria",
+  "logo": "/images/logos/clientes/cliente-logo-frutaria.jpg",
+  "href": "http://www.frutaria.com/",
+  "order": 31,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

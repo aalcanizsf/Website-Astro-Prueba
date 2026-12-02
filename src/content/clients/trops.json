@@ -1,0 +1,9 @@
+{
+  "key": "trops",
+  "name": "TROPS",
+  "logo": "/images/logos/clientes/cliente-logo-trops-01.jpg",
+  "href": "http://www.trops.es/",
+  "order": 75,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

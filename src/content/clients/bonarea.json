@@ -1,0 +1,9 @@
+{
+  "key": "bonarea",
+  "name": "BonArea",
+  "logo": "/images/logos/clientes/cliente-logo-bonarea.jpg",
+  "href": "http://www.bonarea.com",
+  "order": 9,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

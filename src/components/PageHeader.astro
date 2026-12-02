@@ -1,0 +1,124 @@
+---
+import { DEFAULT_PAGE_BANNER } from '../site';
+
+interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+  eyebrow?: string;
+  /** Logos transparentes centrados sobre la imagen del banner. */
+  badges?: { image: string; alt: string }[];
+  /** Baja el texto a un bloque claro debajo de la imagen. */
+  textBelow?: boolean;
+  /** Añade una línea roja fina al final del bloque de texto (Compañía). */
+  divider?: boolean;
+  /** Enlace social pequeño bajo la descripción (Noticias). */
+  social?: { href: string; label: string };
+  /** Ajusta la altura de la cabecera según la sección. */
+  size?: 'default' | 'tall' | 'short';
+}
+
+const {
+  title,
+  description,
+  image,
+  eyebrow = 'Serfruit',
+  badges = [],
+  textBelow = false,
+  divider = false,
+  social,
+  size = 'default',
+} = Astro.props;
+const background = image || DEFAULT_PAGE_BANNER;
+---
+<!--
+  QUÉ PINTES: cabecera de páginas interiores con imagen, título y eyebrow.
+  CONFIG CLAVE: size (default/tall/short), textBelow, divider y social; alturas en global.css.
+  DÓNDE SE USA: [page].astro, noticias, proyectos y contacto.
+-->
+
+<section class="relative isolate overflow-hidden bg-white text-white">
+  <div class:list={['page-header', size !== 'default' && `page-header--${size}`]}>
+    <!-- Imagen de la sección (o banner corporativo por defecto). -->
+    <img
+      src={background}
+      alt=""
+      aria-hidden="true"
+      class:list={[
+        'absolute inset-0 h-full w-full object-cover object-center',
+        textBelow ? 'opacity-100' : 'opacity-90',
+      ]}
+    />
+    {
+      !textBelow && (
+        <div class="absolute inset-0 bg-gradient-to-r from-ink-900/85 via-ink-900/55 to-ink-900/15" aria-hidden="true"></div>
+      )
+    }
+
+    {
+      badges.length > 0 && (
+        <div class="company-badges absolute inset-0 z-10 flex items-center justify-center px-4 sm:px-6" role="group" aria-label={title}>
+          <div class="flex w-full max-w-[1120px] flex-wrap items-center justify-center gap-x-8 gap-y-4">
+            {badges.map((badge, index) => (
+              <img
+                src={badge.image}
+                alt={badge.alt}
+                class="h-20 w-auto object-contain sm:h-24"
+                style={`transition-delay: ${index * 120}ms`}
+              />
+            ))}
+          </div>
+        </div>
+      )
+    }
+
+    {
+      !textBelow && (
+        <div class="relative mx-auto w-full max-w-[1200px] px-4 py-8 sm:px-6">
+          <p class="eyebrow eyebrow-light mb-5">{eyebrow}</p>
+          <h1 class="max-w-4xl font-display text-5xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl lg:text-7xl">
+            {title}
+          </h1>
+          <div class="mt-7 h-1 w-20 bg-brand-500" aria-hidden="true"></div>
+          {description && <p class="mt-6 max-w-2xl text-base leading-8 text-white/85 sm:text-lg">{description}</p>}
+          {
+            social && (
+              <a
+                class="mt-6 inline-flex items-center gap-2 text-sm text-white/85 transition hover:text-white"
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.4 8.65 21 11 21 14v7h-4v-6.5c0-1.55-.03-3.54-2.16-3.54-2.17 0-2.5 1.69-2.5 3.43V21H9z"></path>
+                </svg>
+                {social.label}
+                <span aria-hidden="true">↗</span>
+              </a>
+            )
+          }
+        </div>
+      )
+    }
+  </div>
+
+  {
+    textBelow && (
+      <div class="bg-white">
+        <div class:list={['mx-auto max-w-[1000px] px-4 sm:px-6', divider ? 'pb-8 pt-10 sm:pb-10 sm:pt-12' : 'py-10 sm:py-12']}>
+          <p class="eyebrow">{eyebrow}</p>
+          <h1 class="mt-5 max-w-4xl font-display text-4xl font-semibold uppercase leading-[0.98] tracking-tight text-heading sm:text-5xl lg:text-6xl">
+            {title}
+          </h1>
+          <div class="mt-6 h-1 w-20 bg-brand-600" aria-hidden="true"></div>
+          {description && <p class="mt-6 max-w-2xl text-base leading-8 text-ink-600 sm:text-lg">{description}</p>}
+          {
+            divider && (
+              <div class="mt-8 h-px w-full bg-gradient-to-r from-brand-600 to-transparent" aria-hidden="true"></div>
+            )
+          }
+        </div>
+      </div>
+    )
+  }
+</section>

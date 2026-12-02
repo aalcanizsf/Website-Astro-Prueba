@@ -1,0 +1,9 @@
+{
+  "key": "rnb-cosmeticos",
+  "name": "RNB Cosméticos",
+  "logo": "/images/logos/clientes/cliente-logo-rnb.jpg",
+  "href": "http://www.rnbcosmeticos.com/",
+  "order": 64,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

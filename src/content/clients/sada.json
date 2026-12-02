@@ -1,0 +1,9 @@
+{
+  "key": "sada",
+  "name": "Sada",
+  "logo": "/images/logos/clientes/cliente-logo-sada.png",
+  "href": "https://sadagvc.com/",
+  "order": 69,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

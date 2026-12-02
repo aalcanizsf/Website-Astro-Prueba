@@ -1,0 +1,192 @@
+---
+import Logo from './Logo.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import { navGroups, representedGroups, site } from '../site';
+import { getSiteSettings } from '../lib/settings';
+import { localePath, navPath, useTranslations } from '../i18n/utils';
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const settings = await getSiteSettings(lang);
+const current = Astro.url.pathname;
+const represented: readonly string[] = representedGroups;
+
+const links = navGroups.map((groupId) => ({
+  href: navPath(lang, groupId),
+  label: groupId === 'aweta' ? t('nav.representadas') : t(`nav.${groupId}`),
+  children: represented.includes(groupId)
+    ? representedGroups.map((child) => ({
+        href: navPath(lang, child),
+        label: t(`nav.${child}`),
+      }))
+    : [],
+}));
+const contactHref = localePath(lang, 'contact');
+const isActive = (href: string) => current === href || current.startsWith(href);
+
+const navLinkClass =
+  'relative whitespace-nowrap py-2 font-display text-[15px] font-semibold uppercase tracking-[0.06em] transition after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:bg-brand-600 after:transition after:duration-200 hover:after:scale-x-100';
+---
+<!--
+  QUÉ PINTES: franja oscura (teléfono + idiomas), logo y menú principal sticky de 84px.
+  CONFIG CLAVE: navGroups en site.ts; altura en global.css (.page-header no aplica aquí).
+  DÓNDE SE USA: se incluye una vez en BaseLayout.
+-->
+
+<header class="sticky top-0 z-40 bg-white shadow-sm">
+  <div class="bg-ink-800 text-mist-300">
+    <div class="mx-auto flex h-9 max-w-[1200px] items-center justify-between gap-3 px-4 sm:px-6">
+      <a href={`tel:${settings.phone.replace(/[^\d+]/g, '')}`} class="font-display text-[11px] font-semibold uppercase tracking-[0.14em] transition hover:text-white">
+        T. {settings.phone}
+      </a>
+      <LanguageSwitcher lang={lang} dark />
+    </div>
+  </div>
+
+  <div class="mx-auto flex h-[84px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6">
+    <a href={navPath(lang, 'home')} aria-label={site.name} class="shrink-0">
+      <Logo />
+    </a>
+
+    <nav class="hidden items-center xl:flex" aria-label={t('nav.main')}>
+      <ul class="flex items-center gap-4">
+        {
+          links.map((link) => (
+            <li class="group relative">
+              <a
+                href={link.href}
+                aria-current={isActive(link.href) ? 'page' : undefined}
+                aria-haspopup={link.children.length ? 'true' : undefined}
+                class:list={[
+                  navLinkClass,
+                  isActive(link.href) ? 'text-brand-700 after:scale-x-100' : 'text-ink-700 hover:text-brand-700',
+                ]}
+              >
+                {link.label}
+                {link.children.length > 0 && <span class="ml-1 text-[9px] text-mist-500">▾</span>}
+              </a>
+              {
+                link.children.length > 0 && (
+                  <div class="invisible absolute left-0 top-full z-50 w-72 translate-y-1 pt-3 opacity-0 transition duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                    <div class="overflow-hidden rounded-sm border border-slate-200 border-t-[3px] border-t-brand-600 bg-white shadow-xl">
+                      <div class="flex items-center gap-3 border-b border-slate-100 px-4 py-4">
+                        <img src="/images/logos/representadas/cliente-logo-aweta.png" alt="Aweta" class="h-9 w-auto max-w-24 object-contain" />
+                        <div>
+                          <p class="font-display text-[10px] font-semibold uppercase tracking-[0.16em] text-brand-600">{t('nav.representadas')}</p>
+                          <p class="font-display text-lg font-semibold uppercase leading-tight text-heading">{link.children[0]?.label ?? t('nav.aweta')}</p>
+                        </div>
+                      </div>
+                      <p class="px-4 py-4 text-xs leading-6 text-ink-600">{t('nav.representadas.desc')}</p>
+                      <a
+                        href={link.children[0]?.href ?? link.href}
+                        class="flex items-center justify-between border-t border-slate-100 bg-mist-50 px-4 py-3 font-display text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-700 transition hover:bg-brand-50"
+                      >
+                        {t('hero.discover')} <span aria-hidden="true">→</span>
+                      </a>
+                    </div>
+                  </div>
+                )
+              }
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a
+        href={contactHref}
+        class:list={[
+          'hidden rounded-sm px-5 py-2.5 font-display text-[13px] font-semibold uppercase tracking-[0.12em] text-white shadow-brand transition hover:bg-brand-700 md:inline-flex',
+          isActive(contactHref) ? 'bg-brand-700' : 'bg-brand-600',
+        ]}
+      >
+        {t('nav.contact')}
+      </a>
+      <button
+        id="menu-toggle"
+        type="button"
+        class="flex h-10 w-10 items-center justify-center rounded-sm border border-slate-200 text-ink-700 transition hover:border-brand-600 hover:text-brand-700 xl:hidden"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label={t('nav.menu')}
+      >
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="fixed inset-0 z-50 xl:hidden" aria-label={t('nav.main')} hidden>
+    <div class="absolute inset-0 bg-ink-900/60 backdrop-blur-sm" data-menu-overlay></div>
+    <nav class="absolute right-0 top-0 flex h-full w-[min(88vw,360px)] flex-col overflow-y-auto bg-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-200 px-5 py-4">
+        <span class="font-display text-lg font-semibold uppercase tracking-wide text-heading">{t('nav.main')}</span>
+        <button type="button" data-menu-close class="flex h-9 w-9 items-center justify-center rounded-sm border border-slate-200 text-ink-700 hover:border-brand-600 hover:text-brand-700" aria-label={t('nav.menu')}>
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        </button>
+      </div>
+      <ul class="flex-1 divide-y divide-slate-100 px-5 py-3">
+        {
+          [...links, { href: contactHref, label: t('nav.contact'), children: [] }].map((link) => (
+            <li class="py-1">
+              <a
+                href={link.href}
+                aria-current={isActive(link.href) ? 'page' : undefined}
+                class:list={[
+                  'block py-3 font-display text-base font-semibold uppercase tracking-wide',
+                  isActive(link.href) ? 'text-brand-700' : 'text-ink-800 hover:text-brand-700',
+                ]}
+              >
+                {link.label}
+              </a>
+              {link.children.length > 0 && (
+                <ul class="mb-2 ml-3 border-l-2 border-brand-100 pl-3">
+                  {link.children.map((child) => (
+                    <li>
+                      <a href={child.href} class="block py-1.5 text-sm text-ink-600 hover:text-brand-700">{child.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+      <div class="border-t border-slate-200 bg-mist-50 px-5 py-5 text-sm text-ink-600">
+        <a href={`tel:${settings.phone.replace(/[^\d+]/g, '')}`} class="font-display text-base font-semibold text-brand-700">{settings.phone}</a>
+        <div class="mt-1">{settings.address[2]}</div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  const closeButton = menu?.querySelector<HTMLButtonElement>('[data-menu-close]');
+  const overlay = menu?.querySelector<HTMLElement>('[data-menu-overlay]');
+
+  const setMenu = (open: boolean) => {
+    toggle?.setAttribute('aria-expanded', String(open));
+    if (menu) menu.hidden = !open;
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+
+  toggle?.addEventListener('click', () => setMenu(true));
+  closeButton?.addEventListener('click', () => setMenu(false));
+  overlay?.addEventListener('click', () => setMenu(false));
+  menu?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu && !menu.hidden) setMenu(false);
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 1280 && menu && !menu.hidden) setMenu(false);
+  });
+</script>

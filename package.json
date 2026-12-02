@@ -1,0 +1,27 @@
+{
+  "name": "serfruit-web",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "demo": "npm run check && npm run build && npm run preview -- --host 127.0.0.1 --port 4323",
+    "clone:serfruit": "node scripts/clone-serfruit.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.12",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "cheerio": "^1.2.0",
+    "turndown": "^7.2.5",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,135 @@
+---
+import type { Client } from '../lib/clients';
+
+interface Props {
+  logos: Client[];
+  label: string;
+  prevLabel: string;
+  nextLabel: string;
+}
+
+const { logos, label, prevLabel, nextLabel } = Astro.props;
+const loop = [...logos, ...logos];
+---
+<!--
+  QUÉ PINTES: carrusel automático de logos de clientes con flechas de 1 en 1.
+  CONFIG CLAVE: props logos/label/prevLabel/nextLabel; estilos .marquee-* en global.css.
+  DÓNDE SE USA: portada (index.astro).
+-->
+
+<div class="marquee-shell relative mt-10" data-logo-marquee aria-label={label}>
+  <button type="button" data-marquee-prev class="marquee-nav left-0" aria-label={prevLabel}>
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M15 5l-7 7 7 7"></path>
+    </svg>
+  </button>
+
+  <div class="marquee" data-marquee-viewport>
+    <div class="marquee-track" data-marquee-track>
+      {
+        loop.map((client, index) => {
+          const duplicate = index >= logos.length;
+          const shared = {
+            class: 'client-logo w-60',
+            title: client.name,
+            'aria-hidden': duplicate ? true : undefined,
+            tabindex: duplicate ? -1 : undefined,
+          };
+          const image = (
+            <img src={client.logo} alt={duplicate ? '' : client.name} loading="lazy" />
+          );
+
+          return client.href ? (
+            <a {...shared} href={client.href} target="_blank" rel="noopener noreferrer">
+              {image}
+            </a>
+          ) : (
+            <span {...shared}>{image}</span>
+          );
+        })
+      }
+    </div>
+  </div>
+
+  <button type="button" data-marquee-next class="marquee-nav right-0" aria-label={nextLabel}>
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M9 5l7 7-7 7"></path>
+    </svg>
+  </button>
+</div>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-logo-marquee]');
+
+  if (root) {
+    const viewport = root.querySelector<HTMLElement>('[data-marquee-viewport]');
+    const track = root.querySelector<HTMLElement>('[data-marquee-track]');
+    const prev = root.querySelector<HTMLButtonElement>('[data-marquee-prev]');
+    const next = root.querySelector<HTMLButtonElement>('[data-marquee-next]');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let halfWidth = 0;
+    let offset = 0;
+    let lastTime = 0;
+    let hovered = false;
+    let focused = false;
+    let hidden = document.hidden;
+
+    const wrap = () => {
+      if (halfWidth <= 0) return;
+      while (offset >= halfWidth) offset -= halfWidth;
+      while (offset < 0) offset += halfWidth;
+    };
+
+    const apply = () => {
+      if (viewport) viewport.scrollLeft = offset;
+    };
+
+    const measure = () => {
+      halfWidth = track ? track.scrollWidth / 2 : 0;
+      wrap();
+      apply();
+    };
+
+    const stepWidth = () =>
+      track?.querySelector<HTMLElement>('.client-logo')?.getBoundingClientRect().width || 240;
+
+    const move = (direction: number) => {
+      offset += stepWidth() * direction;
+      wrap();
+      apply();
+    };
+
+    const paused = () => hovered || focused || hidden || reduceMotion;
+
+    const tick = (time: number) => {
+      if (!lastTime) lastTime = time;
+      const delta = time - lastTime;
+      lastTime = time;
+
+      if (!paused() && halfWidth > 0) {
+        offset += (delta / 1000) * 80;
+        wrap();
+        apply();
+      }
+
+      requestAnimationFrame(tick);
+    };
+
+    prev?.addEventListener('click', () => move(-1));
+    next?.addEventListener('click', () => move(1));
+
+    root.addEventListener('mouseenter', () => { hovered = true; });
+    root.addEventListener('mouseleave', () => { hovered = false; });
+    root.addEventListener('focusin', () => { focused = true; });
+    root.addEventListener('focusout', (event) => {
+      if (!root.contains((event as FocusEvent).relatedTarget as Node | null)) focused = false;
+    });
+    document.addEventListener('visibilitychange', () => { hidden = document.hidden; });
+    window.addEventListener('resize', measure);
+
+    measure();
+    requestAnimationFrame(measure);
+    requestAnimationFrame(tick);
+  }
+</script>

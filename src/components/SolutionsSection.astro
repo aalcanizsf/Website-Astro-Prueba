@@ -1,0 +1,152 @@
+---
+import type { SolutionSection } from '../lib/solutions';
+
+interface Props {
+  intro: string[];
+  sections: SolutionSection[];
+  eyebrow: string;
+  /** Permite separar la intro (sobre blanco) del bloque que lleva la foto de fondo. */
+  showIntro?: boolean;
+  /** Permite renderizar solo los acordeones dentro de .solutions-stage. */
+  showItems?: boolean;
+}
+
+const { intro, sections, eyebrow, showIntro = true, showItems = true } = Astro.props;
+---
+<!--
+  QUÉ PINTES: intro ancha de Soluciones y 5 acordeones <details> sobre la foto de fondo, con apertura suave.
+  CONFIG CLAVE: showIntro/showItems separan la intro del bloque con fondo; script WAAPI al final respeta reduced-motion.
+  DÓNDE SE USA: página de Soluciones (groupId=soluciones).
+-->
+
+{
+  showIntro && (
+    <section class="relative z-10 max-w-none bg-white pb-12" aria-label={eyebrow}>
+      <p class="eyebrow">{eyebrow}</p>
+      <div class="mt-6 space-y-5">
+        {
+          intro.map((paragraph, index) => (
+            <p
+              class:list={[
+                'leading-8 text-ink-600',
+                index === 0 && 'text-lg font-medium leading-9 text-heading',
+              ]}
+            >
+              {paragraph}
+            </p>
+          ))
+        }
+      </div>
+    </section>
+  )
+}
+
+{
+  showItems && (
+    <div class="space-y-3">
+      {
+        sections.map((section, index) => (
+          <details class="solution-item group">
+            <summary class="solution-summary">
+              <span class="flex items-center gap-4">
+                <span class="font-display text-xs font-semibold tracking-[0.18em] text-brand-600">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <span class="font-display text-lg font-semibold uppercase leading-tight text-heading transition group-hover:text-brand-700 sm:text-xl">
+                  {section.title}
+                </span>
+              </span>
+              <span class="solution-chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="solution-body">
+              {
+                section.blocks.map((block) => (
+                  <>
+                    {block.type === 'paragraph' && <p class="mb-5 leading-8 text-ink-600">{block.text}</p>}
+
+                    {block.type === 'items' && (
+                      <ul class="space-y-2">
+                        {block.items.map((item) => (
+                          <li>
+                            {item.href ? (
+                              <a class="solution-row is-link" href={item.href}>
+                                <span class="solution-arrow" aria-hidden="true">→</span>
+                                <span set:html={item.html} />
+                              </a>
+                            ) : (
+                              <span class="solution-row is-text">
+                                <span class="solution-arrow" aria-hidden="true">→</span>
+                                <span set:html={item.html} />
+                              </span>
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+
+                    {block.type === 'link' && (
+                      <a class="btn-primary mt-6" href={block.href}>
+                        {block.label}
+                        <span aria-hidden="true">→</span>
+                      </a>
+                    )}
+                  </>
+                ))
+              }
+            </div>
+          </details>
+        ))
+      }
+    </div>
+  )
+}
+
+<script>
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!reduceMotion) {
+    document.querySelectorAll<HTMLDetailsElement>('.solution-item').forEach((item) => {
+      if (item.dataset.smoothAccordion) return;
+      item.dataset.smoothAccordion = 'true';
+
+      const summary = item.querySelector<HTMLElement>('.solution-summary');
+      const body = item.querySelector<HTMLElement>('.solution-body');
+      if (!summary || !body) return;
+
+      let target = item.open;
+      let animation: Animation | undefined;
+
+      summary.addEventListener('click', (event) => {
+        event.preventDefault();
+        target = !target;
+        animation?.cancel();
+
+        const opening = target;
+        if (opening) item.open = true;
+
+        const fullHeight = body.scrollHeight;
+        const padding = getComputedStyle(body).paddingTop;
+        const closed = { height: '0px', paddingTop: '0px', paddingBottom: '0px', opacity: '0' };
+        const open = {
+          height: `${fullHeight}px`,
+          paddingTop: padding,
+          paddingBottom: padding,
+          opacity: '1',
+        };
+
+        body.style.overflow = 'hidden';
+        animation = body.animate(opening ? [closed, open] : [open, closed], {
+          duration: opening ? 280 : 220,
+          easing: opening ? 'ease-out' : 'ease-in',
+          fill: 'forwards',
+        });
+
+        animation.onfinish = () => {
+          if (!opening) item.open = false;
+          animation?.cancel();
+          body.style.overflow = '';
+        };
+      });
+    });
+  }
+</script>

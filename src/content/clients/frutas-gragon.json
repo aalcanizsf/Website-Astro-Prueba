@@ -1,0 +1,9 @@
+{
+  "key": "frutas-gragon",
+  "name": "Frutas Gragón",
+  "logo": "/images/logos/clientes/cliente-logo-frutas-gragon.png",
+  "href": "https://www.frutasgragon.com/es/",
+  "order": 32,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

@@ -1,0 +1,113 @@
+---
+import { useTranslations } from '../i18n/utils';
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+<!--
+  QUÉ PINTES: visor a pantalla completa de las imágenes con data-lightbox.
+  CONFIG CLAVE: estilos .lightbox-* en global.css; se cierra con click o ESC.
+  DÓNDE SE USA: se incluye una vez en BaseLayout.
+-->
+
+<div
+  id="serfruit-lightbox"
+  class="lightbox-backdrop"
+  role="dialog"
+  aria-modal="true"
+  aria-label={t('lightbox.close')}
+  hidden
+>
+  <button type="button" data-lightbox-close class="lightbox-button right-4 top-4" aria-label={t('lightbox.close')}>
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18"></path>
+    </svg>
+  </button>
+  <button type="button" data-lightbox-prev class="lightbox-button left-3 top-1/2 -translate-y-1/2 sm:left-6" aria-label={t('lightbox.prev')}>
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M15 5l-7 7 7 7"></path>
+    </svg>
+  </button>
+  <figure class="m-0 flex flex-col items-center gap-3">
+    <img id="lightbox-image" class="lightbox-image" src="" alt="" />
+    <figcaption id="lightbox-caption" class="max-w-2xl text-center font-display text-xs uppercase tracking-[0.18em] text-white/70"></figcaption>
+  </figure>
+  <button type="button" data-lightbox-next class="lightbox-button right-3 top-1/2 -translate-y-1/2 sm:right-6" aria-label={t('lightbox.next')}>
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M9 5l7 7-7 7"></path>
+    </svg>
+  </button>
+</div>
+
+<script>
+  const backdrop = document.getElementById('serfruit-lightbox') as HTMLDivElement | null;
+  const image = document.getElementById('lightbox-image') as HTMLImageElement | null;
+  const caption = document.getElementById('lightbox-caption') as HTMLElement | null;
+
+  if (backdrop && image && caption) {
+    let links: HTMLAnchorElement[] = [];
+    let index = 0;
+    let opener: HTMLAnchorElement | null = null;
+
+    const show = (position: number) => {
+      if (!links.length) return;
+      index = (position + links.length) % links.length;
+      const link = links[index];
+      const inner = link.querySelector('img');
+      image.src = link.getAttribute('href') || inner?.src || '';
+      image.alt = inner?.alt || link.getAttribute('title') || '';
+      caption.textContent = inner?.alt || link.getAttribute('title') || '';
+    };
+
+    const close = () => {
+      backdrop.classList.remove('is-open');
+      backdrop.hidden = true;
+      document.body.style.overflow = '';
+      opener?.focus();
+    };
+
+    const refreshLinks = () => {
+      links = Array.from(document.querySelectorAll<HTMLAnchorElement>('a[href]')).filter((link) => {
+        const href = link.getAttribute('href') || '';
+        if (link.hasAttribute('data-lightbox')) return true;
+        return href.startsWith('/images/') && Boolean(link.querySelector('img'));
+      });
+      links.forEach((link) => link.setAttribute('data-lightbox', ''));
+    };
+
+    refreshLinks();
+
+    document.addEventListener('click', (event) => {
+      const target = event.target as HTMLElement;
+      const link = target.closest<HTMLAnchorElement>('a[data-lightbox]');
+      if (!link) return;
+      event.preventDefault();
+      refreshLinks();
+      opener = link;
+      show(Math.max(0, links.indexOf(link)));
+      backdrop.hidden = false;
+      backdrop.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+      (backdrop.querySelector('[data-lightbox-close]') as HTMLButtonElement | null)?.focus();
+    });
+
+    backdrop.addEventListener('click', (event) => {
+      const target = event.target as HTMLElement;
+      if (target === backdrop || target.closest('[data-lightbox-close]')) close();
+      if (target.closest('[data-lightbox-prev]')) show(index - 1);
+      if (target.closest('[data-lightbox-next]')) show(index + 1);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (backdrop.hidden) return;
+      if (event.key === 'Escape') close();
+      if (event.key === 'ArrowLeft') show(index - 1);
+      if (event.key === 'ArrowRight') show(index + 1);
+    });
+  }
+</script>

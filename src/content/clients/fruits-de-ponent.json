@@ -1,0 +1,9 @@
+{
+  "key": "fruits-de-ponent",
+  "name": "Fruits de Ponent",
+  "logo": "/images/logos/clientes/cliente-logo-fruit-ponent.jpg",
+  "href": "http://www.fruitsponent.com/",
+  "order": 30,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

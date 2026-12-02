@@ -1,0 +1,9 @@
+{
+  "key": "costa-de-almeria",
+  "name": "Costa de Almería",
+  "logo": "/images/logos/clientes/cliente-logo-costa.jpg",
+  "href": "http://www.hcostadealmeria.com/",
+  "order": 16,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

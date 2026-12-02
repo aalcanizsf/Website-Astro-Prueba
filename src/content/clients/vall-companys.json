@@ -1,0 +1,9 @@
+{
+  "key": "vall-companys",
+  "name": "Vall Companys",
+  "logo": "/images/logos/clientes/cliente-logo-vall-companys-01.png",
+  "href": "https://vallcompanys.es/",
+  "order": 78,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

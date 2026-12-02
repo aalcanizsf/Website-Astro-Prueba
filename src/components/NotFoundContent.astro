@@ -1,0 +1,48 @@
+---
+import type { Lang } from '../i18n/ui';
+import { localePath, useTranslations } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section class="relative isolate flex min-h-[72vh] items-center overflow-hidden bg-ink-900">
+  <div
+    class="absolute inset-0 bg-cover bg-center"
+    style="background-image: url('/images/hero/portada-hero-linea-industrial-01.jpg')"
+    aria-hidden="true"
+  >
+  </div>
+  <div class="absolute inset-0 bg-ink-900/40" aria-hidden="true"></div>
+  <div class="absolute inset-0 hero-shade" aria-hidden="true"></div>
+  <div class="absolute inset-0 bg-grid opacity-30" aria-hidden="true"></div>
+
+  <div class="relative z-10 mx-auto w-full max-w-[1200px] px-4 py-24 text-center sm:px-6 sm:py-28">
+    <p
+      class="font-display text-[7rem] font-bold leading-[0.85] tracking-tight text-white/95 drop-shadow-lg sm:text-[10rem] lg:text-[12rem]"
+      aria-hidden="true"
+    >
+      404
+    </p>
+    <div class="mx-auto mt-6 h-1 w-20 bg-brand-500 sm:w-28" aria-hidden="true"></div>
+
+    <p class="eyebrow eyebrow-light mt-10 justify-center">{t('site.tagline')}</p>
+    <h1 class="mt-4 font-display text-4xl font-semibold uppercase leading-none tracking-tight text-white sm:text-5xl lg:text-6xl">
+      {t('notfound.title')}
+    </h1>
+    <p class="mx-auto mt-5 max-w-xl text-base leading-8 text-mist-300 sm:text-lg">
+      {t('notfound.text')}
+    </p>
+
+    <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+      <a class="btn-primary" href={localePath(lang)}>{t('notfound.home')}</a>
+      <a class="btn-outline" href={localePath(lang, 'contact')}>
+        {t('nav.contact')} <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</section>

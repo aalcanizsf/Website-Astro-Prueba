@@ -1,0 +1,9 @@
+{
+  "key": "fribasa",
+  "name": "Fribasa",
+  "logo": "/images/logos/clientes/cliente-logo-fribasa.png",
+  "href": "https://www.fribasa.com/",
+  "order": 29,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

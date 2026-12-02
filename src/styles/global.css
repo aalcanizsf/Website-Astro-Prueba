@@ -1,0 +1,535 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@theme {
+  --font-sans: 'Roboto', 'Open Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Barlow Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif;
+
+  /* Rojo corporativo Serfruit (#c61629) */
+  --color-brand-50: #fdf2f4;
+  --color-brand-100: #fbe3e7;
+  --color-brand-200: #f5c6ce;
+  --color-brand-300: #ec99a6;
+  --color-brand-400: #df6274;
+  --color-brand-500: #d13047;
+  --color-brand-600: #c61629;
+  --color-brand-700: #a41122;
+  --color-brand-800: #800e1b;
+  --color-brand-900: #5c0913;
+  --color-brand-950: #38060c;
+
+  /* Gris azulado del sitio original (#37424a / #96abba) */
+  --color-ink-600: #4c5a64;
+  --color-ink-700: #37424a;
+  --color-ink-800: #2a333a;
+  --color-ink-900: #1d2429;
+  /* Gris azulado usado en títulos: más oscuro que el corporativo, sin ser negro. */
+  --color-heading: #2b353d;
+  --color-mist-300: #bac8d2;
+  --color-mist-400: #96abba;
+  --color-mist-500: #718898;
+  --color-mist-50: #f3f6f8;
+
+  --color-accent-400: #bac8d2;
+  --color-accent-500: #96abba;
+  --color-accent-600: #718898;
+
+  --shadow-brand: 0 18px 40px -24px rgb(198 22 41 / 0.65);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-[15px] leading-relaxed text-ink-700 antialiased;
+  }
+  ::selection {
+    @apply bg-brand-200 text-brand-900;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 3px;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-semibold tracking-tight text-heading;
+  }
+}
+
+/* --- Piezas de identidad Serfruit --------------------------------------- */
+
+.eyebrow {
+  @apply inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.22em] text-brand-600;
+}
+.eyebrow::before {
+  content: '';
+  @apply block h-px w-8 bg-brand-600;
+}
+.eyebrow-light {
+  @apply text-brand-200;
+}
+.eyebrow-light::before {
+  @apply bg-brand-400;
+}
+
+.section-heading {
+  @apply font-display text-3xl font-semibold uppercase leading-none tracking-tight text-heading sm:text-4xl lg:text-[2.75rem];
+}
+.section-heading-light {
+  @apply text-white;
+}
+.section-copy {
+  @apply mx-auto mt-5 max-w-3xl text-base leading-8 text-ink-600 sm:text-lg;
+}
+
+/* Altura compartida por todas las cabeceras excepto el hero de la portada. */
+.page-header {
+  @apply relative flex items-center bg-ink-800;
+  height: 380px;
+}
+@media (min-width: 40rem) {
+  .page-header {
+    height: 390px;
+  }
+}
+@media (min-width: 64rem) {
+  .page-header {
+    height: 400px;
+  }
+}
+
+/* Clientes y Post-venta: cabeceras más altas, con la misma medida. */
+.page-header--tall {
+  height: 440px;
+}
+@media (min-width: 40rem) {
+  .page-header--tall {
+    height: 450px;
+  }
+}
+@media (min-width: 64rem) {
+  .page-header--tall {
+    height: 460px;
+  }
+}
+
+/* Noticias y Representadas: cabeceras más bajas, también iguales. */
+.page-header--short {
+  height: 340px;
+}
+@media (min-width: 40rem) {
+  .page-header--short {
+    height: 350px;
+  }
+}
+@media (min-width: 64rem) {
+  .page-header--short {
+    height: 360px;
+  }
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-sm bg-brand-600 px-7 py-3 font-display text-sm font-semibold uppercase tracking-[0.12em] text-white shadow-brand transition hover:bg-brand-700 hover:shadow-lg active:translate-y-px;
+}
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-sm border border-white/40 px-6 py-3 font-display text-sm font-semibold uppercase tracking-[0.12em] text-white transition duration-300 hover:border-white hover:bg-white hover:text-heading hover:shadow-lg;
+}
+.btn-outline > span {
+  @apply inline-block transition-transform duration-300;
+}
+.btn-outline:hover > span {
+  transform: translateX(4px);
+}
+
+/* CTA de representadas: botón rojo dentro del markdown de Aweta. */
+.prose a.aweta-cta {
+  @apply mt-10 inline-flex items-center justify-center gap-2 rounded-sm bg-brand-600 px-7 py-3 font-display text-sm font-semibold uppercase tracking-[0.12em] text-white no-underline shadow-brand transition hover:bg-brand-700 hover:text-white hover:shadow-lg active:translate-y-px;
+}
+.prose a.aweta-cta::after {
+  content: '→';
+}
+.text-link {
+  @apply inline-flex items-center gap-2 font-display text-sm font-semibold uppercase tracking-[0.12em] text-brand-700 transition hover:gap-3 hover:text-brand-900;
+}
+.news-year {
+  @apply rounded-full border border-slate-200 px-3 py-1 font-display text-xs font-semibold uppercase tracking-[0.1em] text-ink-600 transition hover:border-brand-300 hover:text-brand-700;
+}
+.news-year.is-active {
+  @apply border-brand-600 bg-brand-600 text-white hover:border-brand-600 hover:text-white;
+}
+
+/* Franja roja inclinada que aparece en cabeceras y bloques de cierre. */
+.diag-red {
+  clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%);
+}
+.diag-dark {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 12% 100%);
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgb(29 36 41 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(29 36 41 / 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.hero-slide {
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity 900ms ease, transform 7000ms ease;
+}
+.hero-slide.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+.hero-shade {
+  background:
+    linear-gradient(90deg, rgb(29 36 41 / 0.85) 0%, rgb(29 36 41 / 0.65) 46%, rgb(29 36 41 / 0.28) 100%),
+    linear-gradient(0deg, rgb(29 36 41 / 0.55) 0%, transparent 42%);
+}
+.hero-copy {
+  opacity: 0;
+  transform: translateX(42px);
+  transition: opacity 450ms ease, transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+[data-hero-direction='prev'] .hero-copy {
+  transform: translateX(-42px);
+}
+.hero-copy.is-active {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+.hero-copy.is-leaving {
+  opacity: 0;
+  transform: translateX(-42px);
+}
+[data-hero-direction='prev'] .hero-copy.is-leaving {
+  transform: translateX(42px);
+}
+
+.stat-number {
+  @apply font-display text-5xl font-semibold leading-none text-brand-600 sm:text-6xl;
+}
+
+.card-hover {
+  @apply transition duration-300 hover:border-brand-200 hover:shadow-xl;
+}
+
+/* Soluciones: foto apenas perceptible (velo blanco al 90 %) desde el primer acordeón hasta el footer. */
+.solutions-stage {
+  position: relative;
+  isolation: isolate;
+}
+.solutions-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0 calc(50% - 50vw);
+  background:
+    linear-gradient(rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.9)),
+    url('/images/varias/fondo-detalle-industrial.jpg') center / cover no-repeat;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Pie: misma foto casi invisible bajo el azul grisáceo oscuro del header. */
+.footer-photo {
+  background-image:
+    linear-gradient(rgb(29 36 41 / 0.93), rgb(29 36 41 / 0.93)),
+    url('/images/varias/fondo-detalle-industrial.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Soluciones: acordeones y filas de enlaces. */
+.solution-item {
+  @apply overflow-hidden rounded-sm border border-slate-200 bg-white shadow-sm;
+}
+.solution-summary {
+  @apply flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-5 sm:px-7;
+}
+.solution-summary::-webkit-details-marker {
+  display: none;
+}
+.solution-summary::marker {
+  content: '';
+}
+.solution-item[open] .solution-summary {
+  @apply border-b border-slate-100;
+}
+.solution-chevron {
+  @apply text-2xl leading-none text-brand-600 transition-transform duration-300;
+}
+.solution-item[open] .solution-chevron {
+  transform: rotate(180deg);
+}
+.solution-body {
+  @apply px-5 py-6 sm:px-7;
+}
+.solution-row {
+  @apply flex items-start gap-3 rounded-sm border border-slate-200 px-4 py-3 text-sm leading-6 text-heading;
+}
+.solution-row.is-link {
+  @apply transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700;
+}
+.solution-row.is-text {
+  @apply border-slate-100 bg-mist-50 text-ink-600;
+}
+.solution-arrow {
+  @apply mt-0.5 shrink-0 text-brand-600 transition-transform duration-200;
+}
+.solution-row.is-link:hover .solution-arrow {
+  transform: translateX(4px);
+}
+.solution-row.is-text .solution-arrow {
+  @apply text-slate-400;
+}
+
+/* Contacto: estado del envío AJAX (el texto lo ponen los datos i18n del form). */
+.contact-status[data-state='success'] {
+  color: #15803d;
+}
+.contact-status[data-state='error'] {
+  color: var(--color-brand-700);
+}
+
+.image-zoom img {
+  @apply transition duration-700 ease-out group-hover:scale-105;
+}
+
+/* Carrusel de una sola foto a la vez (galería de compañía). */
+.photo-slide {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 500ms ease;
+}
+.photo-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+.photo-nav {
+  @apply absolute top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/60 bg-ink-900/60 text-white transition hover:border-white hover:bg-brand-600;
+}
+
+/* Ocultamos los badges que ahora van en la cabecera para que no se repitan. */
+.prose-company p:has(img[src*='serfruit-hazlo']),
+.prose-company p:has(img[src*='cliam-']),
+.prose-company > p > img[src*='serfruit-hazlo'],
+.prose-company > p > img[src*='cliam-'] {
+  @apply hidden;
+}
+
+/* Desde el apartado de presencia global todo se maqueta en [page].astro. */
+.prose-company h3:nth-of-type(2),
+.prose-company h3:nth-of-type(2) ~ * {
+  @apply hidden;
+}
+
+/* Aparición escalonada de los badges sobre el banner. */
+.company-badges img {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 500ms ease, transform 500ms ease;
+}
+.company-badges.is-visible img {
+  opacity: 1;
+  transform: none;
+}
+
+/* I+D+i: la intro se maqueta en [page].astro y se oculta aquí su original. */
+.prose-idi > p:nth-of-type(-n+2) {
+  @apply hidden;
+}
+
+/* I+D+i: logos a color, sin recuadro y ligeramente más grandes. */
+.prose-idi ul:last-of-type {
+  @apply mt-10 grid list-none grid-cols-2 gap-8 p-0 sm:grid-cols-4;
+}
+.prose-idi ul:last-of-type li {
+  @apply flex items-center justify-center;
+}
+.prose-idi ul:last-of-type img {
+  @apply m-0 max-h-20 w-auto max-w-full object-contain opacity-90 transition duration-300 sm:max-h-24;
+  filter: saturate(0.85);
+}
+.prose-idi ul:last-of-type a:hover img,
+.prose-idi ul:last-of-type a:focus-visible img {
+  @apply opacity-100;
+  filter: saturate(1);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 700ms ease, transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Carrusel infinito de logos */
+.marquee {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.marquee::-webkit-scrollbar {
+  display: none;
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+}
+.marquee-nav {
+  @apply absolute top-1/2 z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-ink-700 shadow-sm transition hover:border-brand-500 hover:bg-brand-600 hover:text-white;
+}
+
+.client-logo {
+  @apply flex h-32 shrink-0 items-center justify-center px-3 transition;
+}
+.client-logo img {
+  @apply max-h-full w-auto max-w-full object-contain grayscale transition duration-300;
+}
+a.client-logo:hover img,
+a.client-logo:focus-visible img {
+  @apply grayscale-0;
+}
+a.client-logo:focus-visible {
+  @apply outline-none ring-2 ring-brand-500;
+}
+
+/* Rejilla de logos de la página Clientes: 5 columnas sin bordes ni recuadros. */
+.client-grid {
+  @apply mt-10 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 lg:grid-cols-5;
+}
+.client-grid .client-logo {
+  @apply h-24 w-full px-2 sm:h-28;
+}
+
+/* Barra de progreso de lectura */
+.scroll-progress {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  z-index: 60;
+  height: 3px;
+  width: 0;
+  background: var(--color-brand-600);
+  pointer-events: none;
+  transition: width 120ms linear;
+}
+
+/* Lightbox compartido */
+.lightbox-backdrop {
+  @apply fixed inset-0 z-[70] hidden items-center justify-center bg-ink-900/90 p-4 backdrop-blur-sm;
+}
+.lightbox-backdrop.is-open {
+  @apply flex;
+}
+.lightbox-image {
+  @apply max-h-[82vh] max-w-[92vw] rounded-sm object-contain shadow-2xl;
+}
+.lightbox-button {
+  @apply absolute flex h-11 w-11 items-center justify-center rounded-full border border-white/30 bg-ink-900/60 text-white transition hover:border-white hover:bg-brand-600;
+}
+
+/* --- Contenido de las colecciones --------------------------------------- */
+
+.prose {
+  @apply text-ink-700;
+}
+.prose p {
+  @apply leading-8;
+}
+.prose a {
+  @apply text-brand-700 underline decoration-brand-200 underline-offset-4 transition hover:decoration-brand-600;
+}
+.prose img {
+  @apply mx-auto rounded-sm;
+}
+.prose img.frame {
+  @apply border border-slate-200 shadow-sm;
+}
+
+/* Mapa de presencia internacional: ligeramente apagado hasta el hover. */
+.world-map {
+  filter: saturate(0.75);
+  transition: filter 300ms ease;
+}
+.world-map:hover {
+  filter: saturate(1);
+}
+/* Títulos del cuerpo al mismo tamaño y estilo que .section-heading (Sectores). */
+.prose h2 {
+  @apply mb-6 mt-12 font-display text-3xl font-semibold uppercase leading-none tracking-tight text-heading sm:text-4xl lg:text-[2.75rem];
+}
+.prose > h2:first-child {
+  @apply mt-0;
+}
+.prose h3,
+.prose h4 {
+  @apply mb-3 mt-8 text-heading;
+}
+/* Compañía: el primer subtitle queda pegado a la raya divisoria de la cabecera. */
+.prose-company > h3:first-of-type {
+  @apply mt-0;
+}
+.prose ul {
+  @apply list-disc;
+}
+.prose blockquote {
+  @apply my-8 border-l-4 border-brand-600 bg-brand-50 py-3 pl-6 italic text-ink-800;
+}
+.prose table {
+  @apply w-full border-collapse text-sm;
+}
+.prose th,
+.prose td {
+  @apply border border-slate-200 px-3 py-2 text-left;
+}
+.prose th {
+  @apply bg-mist-50 font-semibold text-heading;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal,
+  .reveal.is-visible,
+  .company-badges img,
+  .company-badges.is-visible img {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .hero-slide,
+  .hero-slide.is-active,
+  .hero-copy,
+  .hero-copy.is-active,
+  .hero-copy.is-leaving,
+  [data-hero-direction='prev'] .hero-copy,
+  [data-hero-direction='prev'] .hero-copy.is-leaving {
+    transform: none;
+    transition: opacity 200ms linear;
+  }
+  .card-hover:hover,
+  .image-zoom img {
+    transform: none;
+    transition: none;
+  }
+}

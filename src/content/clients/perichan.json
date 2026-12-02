@@ -1,0 +1,9 @@
+{
+  "key": "perichan",
+  "name": "Perichan",
+  "logo": "/images/logos/clientes/cliente-logo-perichan.jpg",
+  "href": "http://perichan.com/",
+  "order": 60,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

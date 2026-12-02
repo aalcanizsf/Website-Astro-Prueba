@@ -1,0 +1,9 @@
+{
+  "key": "migasa",
+  "name": "Migasa",
+  "logo": "/images/logos/clientes/cliente-logo-migasa.jpg",
+  "href": "http://www.migasa.com/",
+  "order": 51,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

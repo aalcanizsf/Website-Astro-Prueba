@@ -1,0 +1,1886 @@
+[
+    {
+        "old":  "images/banderas/en.png",
+        "new":  "images/banderas/icono-bandera-inglesa.png"
+    },
+    {
+        "old":  "images/banderas/es.png",
+        "new":  "images/banderas/icono-bandera-espanola.png"
+    },
+    {
+        "old":  "images/banderas/fr.png",
+        "new":  "images/banderas/icono-bandera-francesa.png"
+    },
+    {
+        "old":  "images/empresa/1.jpg",
+        "new":  "images/empresa/pagina-galeria-laboratorio.jpg"
+    },
+    {
+        "old":  "images/empresa/2.jpg",
+        "new":  "images/empresa/pagina-galeria-simulacion.jpg"
+    },
+    {
+        "old":  "images/empresa/banner-compania-2.jpg",
+        "new":  "images/empresa/pagina-galeria-compania.jpg"
+    },
+    {
+        "old":  "images/empresa/grafica-2026.png",
+        "new":  "images/empresa/pagina-grafica-datos-2026.png"
+    },
+    {
+        "old":  "images/empresa/imagen-video-3.jpg",
+        "new":  "images/empresa/pagina-video-turatti.jpg"
+    },
+    {
+        "old":  "images/empresa/Mapamunid-Serfruit-2026.png",
+        "new":  "images/empresa/pagina-mapa-mundial-serfruit.png"
+    },
+    {
+        "old":  "images/empresa/serfruit-banner-compania-taller-1.jpg",
+        "new":  "images/empresa/pagina-galeria-taller.jpg"
+    },
+    {
+        "old":  "images/empresa/serfruit-clientes-03.jpg",
+        "new":  "images/empresa/pagina-banner-clientes.jpg"
+    },
+    {
+        "old":  "images/empresa/serfruit-foto-de-empresa.jpg",
+        "new":  "images/empresa/pagina-galeria-equipo.jpg"
+    },
+    {
+        "old":  "images/empresa/serfruit-foto-de-empresa-nave.jpg",
+        "new":  "images/empresa/pagina-galeria-instalaciones.jpg"
+    },
+    {
+        "old":  "images/hero/banner_serfruit_home81.jpg",
+        "new":  "images/hero/portada-hero-linea-industrial-01.jpg"
+    },
+    {
+        "old":  "images/hero/banner-clientes.jpg",
+        "new":  "images/hero/portada-hero-clientes.jpg"
+    },
+    {
+        "old":  "images/hero/banner-home-hazlo-rapido-fr.jpg",
+        "new":  "images/hero/portada-hero-hazlo-rapido-frances.jpg"
+    },
+    {
+        "old":  "images/hero/banner-home-hazlo-rentable-fr.jpg",
+        "new":  "images/hero/portada-hero-hazlo-rentable-frances.jpg"
+    },
+    {
+        "old":  "images/hero/banner-home-hazlo-seguro-fr.jpg",
+        "new":  "images/hero/portada-hero-hazlo-seguro-frances.jpg"
+    },
+    {
+        "old":  "images/hero/banner-idi1.jpg",
+        "new":  "images/hero/portada-hero-idi.jpg"
+    },
+    {
+        "old":  "images/hero/banner-post-venta.jpg",
+        "new":  "images/hero/portada-hero-post-venta.jpg"
+    },
+    {
+        "old":  "images/hero/banner-sectores.jpg",
+        "new":  "images/hero/portada-hero-sectores.jpg"
+    },
+    {
+        "old":  "images/hero/banner-serfruit-home.png",
+        "new":  "images/hero/portada-hero-linea-industrial-02.png"
+    },
+    {
+        "old":  "images/hero/banner-serfruit-rojo-corporativo.jpg",
+        "new":  "images/hero/portada-hero-fondo-rojo.jpg"
+    },
+    {
+        "old":  "images/hero/banner-soluciones.jpg",
+        "new":  "images/hero/portada-hero-soluciones.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-banner-hazlo-rapido-01.jpg",
+        "new":  "images/hero/portada-hero-hazlo-rapido.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-banner-hazlo-rapido-01-eng.jpg",
+        "new":  "images/hero/portada-hero-hazlo-rapido-ingles.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-banner-hazlo-rentable-01.jpg",
+        "new":  "images/hero/portada-hero-hazlo-rentable.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-banner-hazlo-rentable-01-eng.jpg",
+        "new":  "images/hero/portada-hero-hazlo-rentable-ingles.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-banner-hazlo-seguro-01.jpg",
+        "new":  "images/hero/portada-hero-hazlo-seguro.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-banner-hazlo-seguro-01-eng.jpg",
+        "new":  "images/hero/portada-hero-hazlo-seguro-ingles.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-fresas_0008.jpg",
+        "new":  "images/hero/portada-hero-linea-fresas-02.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-melocoton-0001.jpg",
+        "new":  "images/hero/portada-hero-linea-melocoton.jpg"
+    },
+    {
+        "old":  "images/hero/serfruit-robot-paletizado_0001_1.jpg",
+        "new":  "images/hero/portada-hero-robot-paletizado.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/01-373-logo-actel-grup-vertical-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-actel-grup-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/02-451-Perichan-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-perichan.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/03-131-AGRUPAPULPI-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-agrupapulpi.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/04-213-Union-Nuevo-web-Alhondiga-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-union-alhondiga.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/05-562-logo-alnut.jpg",
+        "new":  "images/logos/clientes/cliente-logo-alnut-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/05-562-logo-alnut-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-alnut-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/06-590-ASPIL-aperitivos-y-extrusionados.jpg",
+        "new":  "images/logos/clientes/cliente-logo-aspil-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/06-590-ASPIL-aperitivos-y-extrusionados-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-aspil-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/07-1-526-1-Campofrio-logo.jpg",
+        "new":  "images/logos/clientes/cliente-logo-campofrio-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/07-1-526-1-Campofrio-logo-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-campofrio-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/07-2-526-carnes-selectas-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-carnes-selectas.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/08-483-Champinter-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-champinter.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/09-511-BonArea-corporacion-guissona-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-bonarea.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/10-435-Deilor-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-deilor.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/11-237-EJIDOMAR-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-ejidomar.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/12-240-El-Grupo.jpg",
+        "new":  "images/logos/clientes/cliente-logo-el-grupo-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/12-240-El-Grupo-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-el-grupo-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/13-151-EUROCASTELL-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-eurocastell.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/14-503-Fri-Fruit-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-fri-fruit.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/15-205-Fruit-Ponent-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-fruit-ponent.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/16-183-logo-Espax-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-espax.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/17-395-Frutas-Taberner-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-frutas-taberner.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/18-554-FRUTINTER-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-frutinter.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/19-206-y-357-Frutaria-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-frutaria.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/20-458-grefusa-Macrosnacks.jpg",
+        "new":  "images/logos/clientes/cliente-logo-grefusa-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/20-458-grefusa-Macrosnacks-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-grefusa-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/21-98-Gregal-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-gregal.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/22-420-Hortalizas-Chipiona-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-chipiona.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/23-552-logo-costa-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-costa.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/25-516-Migasa-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-migasa.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/26-534-NATURAL-SALADS-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-natural-salads.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/27-530-Granja-Rinya-ROMAR-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-granja-rinya.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/28-501-PRIMAFLOR.jpg",
+        "new":  "images/logos/clientes/cliente-logo-primaflor-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/28-501-PRIMAFLOR-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-primaflor-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/29-222-Reyes-Gutierrez-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-reyes-gutierrez.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/30-564-RNB-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-rnb.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/31-SARL-LA-MESANGE-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-la-mesange.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/32-519-Peregrin-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-peregrin.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/33-575-SAT-Botija-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-sat-botija.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/34-467-GUEDES-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-guedes.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/35-556-MOYCA.jpg",
+        "new":  "images/logos/clientes/cliente-logo-moyca-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/35-556-MOYCA-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-moyca-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/36-513-SACOJE-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-sacoje.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/37-387-SAT-San-Cayetano-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-sat-san-cayetano.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/38-58-SURINVER-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-surinver.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/39-432-Torribas-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-torribas.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/40-529-Trops.jpg",
+        "new":  "images/logos/clientes/cliente-logo-trops-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/40-529-Trops-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-trops-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/41-169-UNIFRUTTI-TRADERS-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-unifrutti.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/42-567-Verdifresh.jpg",
+        "new":  "images/logos/clientes/cliente-logo-verdifresh-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/42-567-Verdifresh-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-verdifresh-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/43-565-Aquaservice-200x129.jpg",
+        "new":  "images/logos/clientes/cliente-logo-aquaservice.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/44-casi.jpg",
+        "new":  "images/logos/clientes/cliente-logo-casi-02.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/44-casi-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-casi-01.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/45-canarisol-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-canarisol.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/46-hijolusa-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-hijolusa.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/47-cuna-de-platero-200x125.jpg",
+        "new":  "images/logos/clientes/cliente-logo-cuna-platero.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/Andpatfrut.png",
+        "new":  "images/logos/clientes/cliente-logo-andpatfrut.png"
+    },
+    {
+        "old":  "images/logos/clientes/Ardo.png",
+        "new":  "images/logos/clientes/cliente-logo-ardo-01.png"
+    },
+    {
+        "old":  "images/logos/clientes/Ardo_-400-x-250.png",
+        "new":  "images/logos/clientes/cliente-logo-ardo-02.png"
+    },
+    {
+        "old":  "images/logos/clientes/Baldifresa.png",
+        "new":  "images/logos/clientes/cliente-logo-baldifresa.png"
+    },
+    {
+        "old":  "images/logos/clientes/Cacial.png",
+        "new":  "images/logos/clientes/cliente-logo-cacial.png"
+    },
+    {
+        "old":  "images/logos/clientes/Cheste-Agraria_400-x-250.png",
+        "new":  "images/logos/clientes/cliente-logo-cheste-agraria.png"
+    },
+    {
+        "old":  "images/logos/clientes/cliam-rapido-fr.png",
+        "new":  "images/logos/clientes/marca-hazlo-rapido-frances.png"
+    },
+    {
+        "old":  "images/logos/clientes/cliam-rentable-fr.png",
+        "new":  "images/logos/clientes/marca-hazlo-rentable-frances.png"
+    },
+    {
+        "old":  "images/logos/clientes/cliam-seguro-fr.png",
+        "new":  "images/logos/clientes/marca-hazlo-seguro-frances.png"
+    },
+    {
+        "old":  "images/logos/clientes/COPEFRUT-200x125.png",
+        "new":  "images/logos/clientes/cliente-logo-copefrut.png"
+    },
+    {
+        "old":  "images/logos/clientes/DisplaFruit.png",
+        "new":  "images/logos/clientes/cliente-logo-displafruit.png"
+    },
+    {
+        "old":  "images/logos/clientes/el-Pinar.png",
+        "new":  "images/logos/clientes/cliente-logo-el-pinar.png"
+    },
+    {
+        "old":  "images/logos/clientes/EL-ZAMORANO-200x125.png",
+        "new":  "images/logos/clientes/cliente-logo-zamorano.png"
+    },
+    {
+        "old":  "images/logos/clientes/Escobar-Reyes.png",
+        "new":  "images/logos/clientes/cliente-logo-escobar-reyes.png"
+    },
+    {
+        "old":  "images/logos/clientes/FRESON-DE-PALOS-200x125.png",
+        "new":  "images/logos/clientes/cliente-logo-freson-palos.png"
+    },
+    {
+        "old":  "images/logos/clientes/Fribasa.png",
+        "new":  "images/logos/clientes/cliente-logo-fribasa.png"
+    },
+    {
+        "old":  "images/logos/clientes/Frutas-Gragon.png",
+        "new":  "images/logos/clientes/cliente-logo-frutas-gragon.png"
+    },
+    {
+        "old":  "images/logos/clientes/Giro.png",
+        "new":  "images/logos/clientes/cliente-logo-giro.png"
+    },
+    {
+        "old":  "images/logos/clientes/Horcaol.png",
+        "new":  "images/logos/clientes/cliente-logo-horcaol.png"
+    },
+    {
+        "old":  "images/logos/clientes/HUEVOS-LEON-200x125.png",
+        "new":  "images/logos/clientes/cliente-logo-huevos-leon.png"
+    },
+    {
+        "old":  "images/logos/clientes/IBERSNACKS-200x125.png",
+        "new":  "images/logos/clientes/cliente-logo-ibersnacks.png"
+    },
+    {
+        "old":  "images/logos/clientes/Igancio-Prieto.png",
+        "new":  "images/logos/clientes/cliente-logo-ignacio-prieto.png"
+    },
+    {
+        "old":  "images/logos/clientes/Jeronimo-Martins.png",
+        "new":  "images/logos/clientes/cliente-logo-jeronimo-martins-01.png"
+    },
+    {
+        "old":  "images/logos/clientes/Jeronimo-Martins_400-x-250.png",
+        "new":  "images/logos/clientes/cliente-logo-jeronimo-martins-02.png"
+    },
+    {
+        "old":  "images/logos/clientes/JMRihuete-EGiro-MHaro-02-400x250.jpg",
+        "new":  "images/logos/clientes/cliente-logo-jm-rihuete.jpg"
+    },
+    {
+        "old":  "images/logos/clientes/Masia.png",
+        "new":  "images/logos/clientes/cliente-logo-masia.png"
+    },
+    {
+        "old":  "images/logos/clientes/Mercomancha.png",
+        "new":  "images/logos/clientes/cliente-logo-mercomancha-02.png"
+    },
+    {
+        "old":  "images/logos/clientes/MercoMancha-1.png",
+        "new":  "images/logos/clientes/cliente-logo-mercomancha-01.png"
+    },
+    {
+        "old":  "images/logos/clientes/MONTE-REINA-200x125.png",
+        "new":  "images/logos/clientes/cliente-logo-monte-reina.png"
+    },
+    {
+        "old":  "images/logos/clientes/Patatas-Aguilar.png",
+        "new":  "images/logos/clientes/cliente-logo-patatas-aguilar-02.png"
+    },
+    {
+        "old":  "images/logos/clientes/Patatas-Aguilar-1.png",
+        "new":  "images/logos/clientes/cliente-logo-patatas-aguilar-01.png"
+    },
+    {
+        "old":  "images/logos/clientes/Patatas-Beltran.png",
+        "new":  "images/logos/clientes/cliente-logo-patatas-beltran.png"
+    },
+    {
+        "old":  "images/logos/clientes/PATATAS-GOMEZ-200x125.png",
+        "new":  "images/logos/clientes/cliente-logo-patatas-gomez.png"
+    },
+    {
+        "old":  "images/logos/clientes/Patatas-Melendez.png",
+        "new":  "images/logos/clientes/cliente-logo-patatas-melendez-02.png"
+    },
+    {
+        "old":  "images/logos/clientes/Patatas-Melendez-1.png",
+        "new":  "images/logos/clientes/cliente-logo-patatas-melendez-01.png"
+    },
+    {
+        "old":  "images/logos/clientes/Patricia-Pilar.png",
+        "new":  "images/logos/clientes/cliente-logo-patricia-pilar-02.png"
+    },
+    {
+        "old":  "images/logos/clientes/Patricia-Pilar-1.png",
+        "new":  "images/logos/clientes/cliente-logo-patricia-pilar-01.png"
+    },
+    {
+        "old":  "images/logos/clientes/Ribercamp.png",
+        "new":  "images/logos/clientes/cliente-logo-ribercamp.png"
+    },
+    {
+        "old":  "images/logos/clientes/SADA.png",
+        "new":  "images/logos/clientes/cliente-logo-sada.png"
+    },
+    {
+        "old":  "images/logos/clientes/serfruit-hazlo-rapido-trn.png",
+        "new":  "images/logos/clientes/marca-hazlo-rapido-espanol.png"
+    },
+    {
+        "old":  "images/logos/clientes/serfruit-hazlo-rapido-trn-eng.png",
+        "new":  "images/logos/clientes/marca-hazlo-rapido-ingles.png"
+    },
+    {
+        "old":  "images/logos/clientes/serfruit-hazlo-rentable-trn.png",
+        "new":  "images/logos/clientes/marca-hazlo-rentable-espanol.png"
+    },
+    {
+        "old":  "images/logos/clientes/serfruit-hazlo-rentable-trn-eng.png",
+        "new":  "images/logos/clientes/marca-hazlo-rentable-ingles.png"
+    },
+    {
+        "old":  "images/logos/clientes/serfruit-hazlo-seguro-trn.png",
+        "new":  "images/logos/clientes/marca-hazlo-seguro-espanol.png"
+    },
+    {
+        "old":  "images/logos/clientes/serfruit-hazlo-seguro-trn-eng.png",
+        "new":  "images/logos/clientes/marca-hazlo-seguro-ingles.png"
+    },
+    {
+        "old":  "images/logos/clientes/Solis-Produce.png",
+        "new":  "images/logos/clientes/cliente-logo-solis-produce.png"
+    },
+    {
+        "old":  "images/logos/clientes/TANY-NATURE-200x125.png",
+        "new":  "images/logos/clientes/cliente-logo-tany-nature.png"
+    },
+    {
+        "old":  "images/logos/clientes/Udapa.png",
+        "new":  "images/logos/clientes/cliente-logo-udapa.png"
+    },
+    {
+        "old":  "images/logos/clientes/Vall-Companys.png",
+        "new":  "images/logos/clientes/cliente-logo-vall-companys-02.png"
+    },
+    {
+        "old":  "images/logos/clientes/Vall-Companys-1.png",
+        "new":  "images/logos/clientes/cliente-logo-vall-companys-01.png"
+    },
+    {
+        "old":  "images/logos/clientes/Valle-del-jerte.png",
+        "new":  "images/logos/clientes/cliente-logo-valle-jerte.png"
+    },
+    {
+        "old":  "images/logos/representadas/AWETA-LOGO-WOT-Pantone199-250-1.png",
+        "new":  "images/logos/representadas/cliente-logo-aweta.png"
+    },
+    {
+        "old":  "images/logos/representadas/logo-kuka.jpg",
+        "new":  "images/logos/representadas/cliente-logo-kuka.jpg"
+    },
+    {
+        "old":  "images/logos/representadas/logo-tecnova.jpg",
+        "new":  "images/logos/representadas/cliente-logo-tecnova.jpg"
+    },
+    {
+        "old":  "images/logos/representadas/logo-turatti-s.jpg",
+        "new":  "images/logos/representadas/cliente-logo-turatti.jpg"
+    },
+    {
+        "old":  "images/logos/representadas/logo-ulma.jpg",
+        "new":  "images/logos/representadas/cliente-logo-ulma.jpg"
+    },
+    {
+        "old":  "images/logos/serfruit/logo-serfruit-ss2-2026.png",
+        "new":  "images/logos/serfruit/marca-logo-serfruit.png"
+    },
+    {
+        "old":  "images/logos/serfruit/Serfruit_35-anos-eng-blanco.png",
+        "new":  "images/logos/serfruit/marca-logo-35-anos-ingles.png"
+    },
+    {
+        "old":  "images/logos/serfruit/Serfruit_35-anos-fra-blanco.png",
+        "new":  "images/logos/serfruit/marca-logo-35-anos-frances.png"
+    },
+    {
+        "old":  "images/logos/serfruit/serfruit-logo-mas-25-anyos.png",
+        "new":  "images/logos/serfruit/marca-logo-25-anos.png"
+    },
+    {
+        "old":  "images/logos/serfruit/serfruit-logo-mas-30-anyos2.png",
+        "new":  "images/logos/serfruit/marca-logo-35-anos-02.png"
+    },
+    {
+        "old":  "images/logos/serfruit/serfruit-logo-mas-30-anyos2-600x137-1.png",
+        "new":  "images/logos/serfruit/marca-logo-35-anos.png"
+    },
+    {
+        "old":  "images/noticias/25-aniversario-serfruit.jpg",
+        "new":  "images/noticias/noticia-aniversario-nueva-web.jpg"
+    },
+    {
+        "old":  "images/noticias/CDTI.jpg",
+        "new":  "images/noticias/noticia-cdti-financiacion-02.jpg"
+    },
+    {
+        "old":  "images/noticias/CDTI-1024x132.jpg",
+        "new":  "images/noticias/noticia-cdti-financiacion-01.jpg"
+    },
+    {
+        "old":  "images/noticias/CIMG8443.jpg",
+        "new":  "images/noticias/noticia-proyecto-agronauta-instalacion-02.jpg"
+    },
+    {
+        "old":  "images/noticias/CIMG8443-1024x768.jpg",
+        "new":  "images/noticias/noticia-proyecto-agronauta-instalacion-01.jpg"
+    },
+    {
+        "old":  "images/noticias/fruit.jpg-1.gif",
+        "new":  "images/noticias/noticia-fruit-attraction-2017-01.gif"
+    },
+    {
+        "old":  "images/noticias/fruit.jpg-1-400x250.gif",
+        "new":  "images/noticias/noticia-fruit-attraction-2017-02.gif"
+    },
+    {
+        "old":  "images/noticias/fruit_attraction-3.jpg",
+        "new":  "images/noticias/noticia-fruit-attraction-feria.jpg"
+    },
+    {
+        "old":  "images/noticias/Fruit-attraction-20161-e1472487559133.jpg",
+        "new":  "images/noticias/noticia-fruit-attraction-2016.jpg"
+    },
+    {
+        "old":  "images/noticias/image12-1.jpg",
+        "new":  "images/noticias/noticia-rajoy-visita-casi-01.jpg"
+    },
+    {
+        "old":  "images/noticias/image8.jpg",
+        "new":  "images/noticias/noticia-rajoy-visita-casi-03.jpg"
+    },
+    {
+        "old":  "images/noticias/image8-600x450.jpg",
+        "new":  "images/noticias/noticia-rajoy-visita-casi-02.jpg"
+    },
+    {
+        "old":  "images/noticias/JMRihuete-EGiro-MHaro-02-scaled.jpg",
+        "new":  "images/noticias/noticia-grupo-giro-integracion.jpg"
+    },
+    {
+        "old":  "images/noticias/logo-fruit-attraction.png",
+        "new":  "images/noticias/noticia-fruit-attraction-2018-01.png"
+    },
+    {
+        "old":  "images/noticias/logo-fruit-attraction-400x250.png",
+        "new":  "images/noticias/noticia-fruit-attraction-2018-02.png"
+    },
+    {
+        "old":  "images/noticias/Melendez-Serfruit-Def-1.jpg",
+        "new":  "images/noticias/noticia-patatas-melendez-digitalizacion-01.jpg"
+    },
+    {
+        "old":  "images/noticias/Melendez-Serfruit-Def-1-400x250.jpg",
+        "new":  "images/noticias/noticia-patatas-melendez-digitalizacion-02.jpg"
+    },
+    {
+        "old":  "images/noticias/Obras-ampliacion-2.jpg",
+        "new":  "images/noticias/noticia-obras-ampliacion-02.jpg"
+    },
+    {
+        "old":  "images/noticias/Obras-ampliacion-2-1024x768.jpg",
+        "new":  "images/noticias/noticia-obras-ampliacion-01.jpg"
+    },
+    {
+        "old":  "images/noticias/proyecto-agronauta-300x272.png",
+        "new":  "images/noticias/noticia-proyecto-agronauta-01.png"
+    },
+    {
+        "old":  "images/noticias/Serf.-Udapa-Copiar.jpg",
+        "new":  "images/noticias/noticia-serfruit-udapa-patata.jpg"
+    },
+    {
+        "old":  "images/noticias/Serf-Hijolusa-OK.jpg",
+        "new":  "images/noticias/noticia-patatas-hijolusa-ampliacion-02.jpg"
+    },
+    {
+        "old":  "images/noticias/Serf-Hijolusa-OK-1.jpg",
+        "new":  "images/noticias/noticia-patatas-hijolusa-ampliacion-01.jpg"
+    },
+    {
+        "old":  "images/noticias/Serf-Hijolusa-OK-1-400x250.jpg",
+        "new":  "images/noticias/noticia-patatas-hijolusa-ampliacion-03.jpg"
+    },
+    {
+        "old":  "images/noticias/serfruit-aniversario-eng-post.jpg",
+        "new":  "images/noticias/noticia-aniversario-nueva-web-ingles.jpg"
+    },
+    {
+        "old":  "images/portada/imagen-provisioanal-1.jpg",
+        "new":  "images/portada/portada-tarjeta-sectores.jpg"
+    },
+    {
+        "old":  "images/portada/mundo.jpg",
+        "new":  "images/portada/portada-tarjeta-mundo.jpg"
+    },
+    {
+        "old":  "images/portada/serfruit-grafica-aa1.jpg",
+        "new":  "images/portada/portada-tarjeta-grafica.jpg"
+    },
+    {
+        "old":  "images/portada/serfruit-manos-aa1.jpg",
+        "new":  "images/portada/portada-tarjeta-manos.jpg"
+    },
+    {
+        "old":  "images/portada/serfruit-puzle-aa1.jpg",
+        "new":  "images/portada/portada-tarjeta-puzle.jpg"
+    },
+    {
+        "old":  "images/portada/serfruit-ruedas-aa1.jpg",
+        "new":  "images/portada/portada-tarjeta-ruedas.jpg"
+    },
+    {
+        "old":  "images/portada/serfruit-teclas-aa1.jpg",
+        "new":  "images/portada/portada-tarjeta-teclas.jpg"
+    },
+    {
+        "old":  "images/portada/serfruit-telefonos-aa1.jpg",
+        "new":  "images/portada/portada-tarjeta-telefonos.jpg"
+    },
+    {
+        "old":  "images/portada/simiente-2.jpg",
+        "new":  "images/portada/portada-tarjeta-simiente.jpg"
+    },
+    {
+        "old":  "images/proyectos/Baby-Leaf-Max-Pro-1.jpg",
+        "new":  "images/proyectos/proyecto-baby-leaf-max-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/Baby-Leaf-Max-Pro-2.jpg",
+        "new":  "images/proyectos/proyecto-baby-leaf-max-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/Baby-Leaf-Max-Pro-3.jpg",
+        "new":  "images/proyectos/proyecto-baby-leaf-max-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/Baby-Leaf-Max-Pro-4.jpg",
+        "new":  "images/proyectos/proyecto-baby-leaf-max-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/celda-de-alimentacion-1.jpg",
+        "new":  "images/proyectos/proyecto-celda-alimentacion-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/celda-de-alimentacion-2.jpg",
+        "new":  "images/proyectos/proyecto-celda-alimentacion-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/celda-de-alimentacion-3.jpg",
+        "new":  "images/proyectos/proyecto-celda-alimentacion-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/celda-de-alimentacion-4.jpg",
+        "new":  "images/proyectos/proyecto-celda-alimentacion-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/Leaf-Max-Pro-1.jpg",
+        "new":  "images/proyectos/proyecto-leaf-max-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/Leaf-Max-Pro-2.jpg",
+        "new":  "images/proyectos/proyecto-leaf-max-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/Leaf-Max-Pro-3.jpg",
+        "new":  "images/proyectos/proyecto-leaf-max-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/Leaf-Max-Pro-4.jpg",
+        "new":  "images/proyectos/proyecto-leaf-max-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-aceite_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-aceite-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-aceite_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-aceite-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-aceite_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-aceite-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-aceite_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-aceite-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apiladora-desapiladora-de-cajas_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-apiladora-cajas-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apiladora-desapiladora-de-cajas_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-apiladora-cajas-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apiladora-desapiladora-de-cajas_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-apiladora-cajas-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apiladora-desapiladora-de-cajas_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-apiladora-cajas-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apilador-desapilador-palets_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-apilador-palets-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apilador-desapilador-palets_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-apilador-palets-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apilador-desapilador-palets_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-apilador-palets-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apilador-desapilador-palets_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-apilador-palets-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apio-puerro_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-apio-puerro-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-apio-puerro_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-apio-puerro-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-bebida_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-bebidas-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-bebida_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-bebidas-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-bebida_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-bebidas-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-bebida_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-bebidas-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-brocoli-0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-brocoli-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-brocoli-1_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-brocoli-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-brocoli-1_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-brocoli-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-brocoli-1_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-brocoli-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-carnico_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-carnica-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-carnico_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-carnica-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-carnico_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-carnica-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-carnico_0005.jpg",
+        "new":  "images/proyectos/proyecto-linea-carnica-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-celulosa_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-celulosa-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-celulosa_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-celulosa-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-celulosa_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-celulosa-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-celulosa_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-celulosa-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-champinon_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-champinon-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-champinon_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-champinon-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-champinon_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-champinon-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-champinon_0005.jpg",
+        "new":  "images/proyectos/proyecto-linea-champinon-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-ciruela_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-ciruela-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-ciruela_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-ciruela-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-ciruela_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-ciruela-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-ciruela_0005.jpg",
+        "new":  "images/proyectos/proyecto-linea-ciruela-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-conservas_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-conservas-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-conservas_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-conservas-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-conservas_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-conservas-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-conservas_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-conservas-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-cuarta-gama_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-cuarta-gama-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-cuarta-gama_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-cuarta-gama-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-cuarta-gama_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-cuarta-gama-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-cuarta-gama_0005.jpg",
+        "new":  "images/proyectos/proyecto-linea-cuarta-gama-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-despaletizador_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-maquina-despaletizador-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-despaletizador_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-maquina-despaletizador-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-despaletizador_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-maquina-despaletizador-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-despaletizador_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-maquina-despaletizador-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-enfardadora-automatica_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-enfardadora-automatica-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-enfardadora-automatica_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-enfardadora-automatica-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-enfardadora-automatica_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-enfardadora-automatica-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-enfardadora-automatica_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-enfardadora-automatica-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-farmacia_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-farmacia-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-farmacia_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-farmacia-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-farmacia_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-farmacia-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-farmacia_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-farmacia-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-ferreteria_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-ferreteria-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-ferreteria_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-ferreteria-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-ferreteria_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-ferreteria-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-ferreteria_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-ferreteria-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-fresas_0005.jpg",
+        "new":  "images/proyectos/proyecto-linea-fresas-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-fresas_0006.jpg",
+        "new":  "images/proyectos/proyecto-linea-fresas-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-fresas_0007.jpg",
+        "new":  "images/proyectos/proyecto-linea-fresas-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-fruta-tropical_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-fruta-tropical-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-fruta-tropical_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-fruta-tropical-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-fruta-tropical_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-fruta-tropical-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-fruta-tropical_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-fruta-tropical-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-lacteos_0000-2.jpg",
+        "new":  "images/proyectos/proyecto-linea-lacteos-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-lacteos_0001-2.jpg",
+        "new":  "images/proyectos/proyecto-linea-lacteos-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-lacteos_0002-2.jpg",
+        "new":  "images/proyectos/proyecto-linea-lacteos-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-lacteos_0003-2.jpg",
+        "new":  "images/proyectos/proyecto-linea-lacteos-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-lechuga_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-lechuga-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-lechuga_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-lechuga-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-lechuga_0005.jpg",
+        "new":  "images/proyectos/proyecto-linea-lechuga-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-lechuga_0007.jpg",
+        "new":  "images/proyectos/proyecto-linea-lechuga-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-limon_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-limon-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-limon_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-limon-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-de-proceso_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-proceso-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-de-proceso_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-proceso-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-de-proceso_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-proceso-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-de-proceso_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-proceso-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-transporte_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-transporte-palets-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-transporte_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-transporte-palets-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-transporte_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-transporte-palets-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-transporte_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-transporte-palets-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-transporte-cajas_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-transporte-cajas-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-transporte-cajas_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-transporte-cajas-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-transporte-cajas_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-transporte-cajas-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-linea-transporte-cajas_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-transporte-cajas-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-mandarina_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-mandarina-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-mandarina_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-mandarina-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-mandarina_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-mandarina-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-mandarina-1_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-mandarina-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-manzana-1_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-manzana-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-manzana-1_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-manzana-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-manzana-1_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-manzana-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-manzana-1_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-manzana-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-melocoton-1_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-melocoton-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-melocoton-1_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-melocoton-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-melon-sandia_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-melon-sandia-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-melon-sandia_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-melon-sandia-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-melon-sandia_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-melon-sandia-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-montadora-de-cajas_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-montadora-cajas-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-montadora-de-cajas_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-montadora-cajas-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-montadora-de-cajas_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-montadora-cajas-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-montadora-de-cajas_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-montadora-cajas-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-naranja_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-naranja-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-naranja-1_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-naranja-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-naranja-1_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-naranja-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-naranja-1_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-naranja-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-nectarina_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-nectarina-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-nectarina_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-nectarina-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-nectarina_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-nectarina-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-nectarina_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-nectarina-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-paletizador_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-maquina-paletizador-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-paletizador_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-maquina-paletizador-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-paletizador_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-maquina-paletizador-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-paletizador_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-maquina-paletizador-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-panaderia_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-panaderia-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-panaderia_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-panaderia-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-panaderia_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-panaderia-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-panaderia_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-panaderia-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-patata_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-patata-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-patata_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-patata-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-patata_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-patata-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-patata_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-patata-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-pepino_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-pepino-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-pepino_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-pepino-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-pepino_0005.jpg",
+        "new":  "images/proyectos/proyecto-linea-pepino-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-pepino_0006.jpg",
+        "new":  "images/proyectos/proyecto-linea-pepino-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-perfumeria-cosmeticos_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-perfumeria-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-perfumeria-cosmeticos_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-perfumeria-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-perfumeria-cosmeticos_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-perfumeria-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-perfumeria-cosmeticos_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-perfumeria-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-pimiento_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-pimiento-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-pimiento_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-pimiento-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-pimiento_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-pimiento-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-pimiento_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-pimiento-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-puerro-apio_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-apio-puerro-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-puerro-apio_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-apio-puerro-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-quimicos-detergentes_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-quimicos-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-quimicos-detergentes_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-quimicos-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-quimicos-detergentes_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-quimicos-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-quimicos-detergentes_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-quimicos-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-quinta-gama_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-quinta-gama-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-quinta-gama_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-quinta-gama-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-quinta-gama_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-quinta-gama-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-quinta-gama_0005.jpg",
+        "new":  "images/proyectos/proyecto-linea-quinta-gama-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-despaletizado_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-despaletizado-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-despaletizado_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-despaletizado-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-despaletizado_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-despaletizado-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-despaletizado_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-despaletizado-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-encajado_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-encajado-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-encajado_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-encajado-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-encajado_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-encajado-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-encajado_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-encajado-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-envasado_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-envasado-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-envasado_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-envasado-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-envasado_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-envasado-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-envasado_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-envasado-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-paletizado_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-paletizado-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-paletizado_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-paletizado-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-paletizado_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-paletizado-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-paletizado-despaletizado_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-paletizado-despaletizado-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-paletizado-despaletizado_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-paletizado-despaletizado-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-paletizado-despaletizado_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-paletizado-despaletizado-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-paletizado-despaletizado_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-paletizado-despaletizado-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-volcador-palots_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-volcador-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-volcador-palots_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-volcador-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-volcador-palots_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-volcador-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-robot-volcador-palots_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-robot-volcador-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-snacks_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-snacks-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-snacks_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-snacks-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-snacks_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-snacks-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-snacks_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-snacks-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-software-a-medida-0001.jpg",
+        "new":  "images/proyectos/proyecto-software-medida-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-software-a-medida-0001-1.jpg",
+        "new":  "images/proyectos/proyecto-software-medida-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-software-a-medida-0002.jpg",
+        "new":  "images/proyectos/proyecto-software-medida-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-software-a-medida-0003.jpg",
+        "new":  "images/proyectos/proyecto-software-medida-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-software-a-medida-0004.jpg",
+        "new":  "images/proyectos/proyecto-software-medida-05.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-tomate_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-tomate-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-tomate_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-tomate-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-tomate-1_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-tomate-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-tomate-1_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-linea-tomate-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-uva_0000.jpg",
+        "new":  "images/proyectos/proyecto-linea-uva-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-uva_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-uva-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-uva_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-uva-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-uva_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-uva-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-volcador-cajas_0000_1.jpg",
+        "new":  "images/proyectos/proyecto-volcador-cajas-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-volcador-cajas_0001_1.jpg",
+        "new":  "images/proyectos/proyecto-volcador-cajas-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-volcador-cajas_0002_1.jpg",
+        "new":  "images/proyectos/proyecto-volcador-cajas-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-volcador-cajas_0003_1.jpg",
+        "new":  "images/proyectos/proyecto-volcador-cajas-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-volcador-palots_0000.jpg",
+        "new":  "images/proyectos/proyecto-volcador-palots-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-volcador-palots_0001.jpg",
+        "new":  "images/proyectos/proyecto-volcador-palots-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-volcador-palots_0002.jpg",
+        "new":  "images/proyectos/proyecto-volcador-palots-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-volcador-palots_0003.jpg",
+        "new":  "images/proyectos/proyecto-volcador-palots-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-zanahoria_0001.jpg",
+        "new":  "images/proyectos/proyecto-linea-zanahoria-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-zanahoria_0002.jpg",
+        "new":  "images/proyectos/proyecto-linea-zanahoria-02.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-zanahoria_0003.jpg",
+        "new":  "images/proyectos/proyecto-linea-zanahoria-03.jpg"
+    },
+    {
+        "old":  "images/proyectos/serfruit-zanahoria_0004.jpg",
+        "new":  "images/proyectos/proyecto-linea-zanahoria-04.jpg"
+    },
+    {
+        "old":  "images/proyectos/Volcador-palots-1-hortofruticola.jpg",
+        "new":  "images/proyectos/proyecto-volcador-hortofruticola-01.jpg"
+    },
+    {
+        "old":  "images/proyectos/Volcador-palots-2-hortofruticola.jpg",
+        "new":  "images/proyectos/proyecto-volcador-hortofruticola-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-aceite.jpg",
+        "new":  "images/sectores/pagina-portada-sector-aceite-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-aceite-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-aceite-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-apio-puerro.jpg",
+        "new":  "images/sectores/pagina-portada-sector-apio-puerro-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-apio-puerro-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-apio-puerro-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-bebidas.jpg",
+        "new":  "images/sectores/pagina-portada-sector-bebidas-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-bebidas-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-bebidas-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-brocoli.jpg",
+        "new":  "images/sectores/pagina-portada-sector-brocoli-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-brocoli-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-brocoli-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-carne.jpg",
+        "new":  "images/sectores/pagina-portada-sector-carne-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-carne-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-carne-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-celulosa.jpg",
+        "new":  "images/sectores/pagina-portada-sector-celulosa-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-celulosa-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-celulosa-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-champinon.jpg",
+        "new":  "images/sectores/pagina-portada-sector-champinon-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-champinon-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-champinon-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-ciruela.jpg",
+        "new":  "images/sectores/pagina-portada-sector-ciruela-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-ciruela-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-ciruela-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-conservas.jpg",
+        "new":  "images/sectores/pagina-portada-sector-conservas-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-conservas-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-conservas-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-cuarta-gama.jpg",
+        "new":  "images/sectores/pagina-portada-sector-cuarta-gama-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-cuarta-gama-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-cuarta-gama-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-farmacia.jpg",
+        "new":  "images/sectores/pagina-portada-sector-farmacia-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-farmacia-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-farmacia-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-ferreteria.jpg",
+        "new":  "images/sectores/pagina-portada-sector-ferreteria-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-ferreteria-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-ferreteria-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-fresas.jpg",
+        "new":  "images/sectores/pagina-portada-sector-fresas-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-fresas-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-fresas-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-fruta-tropical.jpg",
+        "new":  "images/sectores/pagina-portada-sector-fruta-tropical-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-fruta-tropical-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-fruta-tropical-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-lacteos.jpg",
+        "new":  "images/sectores/pagina-portada-sector-lacteos-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-lacteos-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-lacteos-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-lechuga.jpg",
+        "new":  "images/sectores/pagina-portada-sector-lechuga-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-lechuga-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-lechuga-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-limon.jpg",
+        "new":  "images/sectores/pagina-portada-sector-limon-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-limon-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-limon-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-mandarina.jpg",
+        "new":  "images/sectores/pagina-portada-sector-mandarina-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-mandarina-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-mandarina-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-manzana.jpg",
+        "new":  "images/sectores/pagina-portada-sector-manzana-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-manzana-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-manzana-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-melocoton.jpg",
+        "new":  "images/sectores/pagina-portada-sector-melocoton-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-melocoton-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-melocoton-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-naranja.jpg",
+        "new":  "images/sectores/pagina-portada-sector-naranja-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-naranja-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-naranja-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-nectarina.jpg",
+        "new":  "images/sectores/pagina-portada-sector-nectarina-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-nectarina-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-nectarina-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-panaderia.jpg",
+        "new":  "images/sectores/pagina-portada-sector-panaderia-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-panaderia-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-panaderia-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-patatas.jpg",
+        "new":  "images/sectores/pagina-portada-sector-patatas-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-patatas-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-patatas-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-pepino.jpg",
+        "new":  "images/sectores/pagina-portada-sector-pepino-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-pepino-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-pepino-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-perfumeria.jpg",
+        "new":  "images/sectores/pagina-portada-sector-perfumeria-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-perfumeria-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-perfumeria-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-pimientos.jpg",
+        "new":  "images/sectores/pagina-portada-sector-pimientos-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-pimientos-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-pimientos-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-productos-quimicos.jpg",
+        "new":  "images/sectores/pagina-portada-sector-productos-quimicos-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-productos-quimicos-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-productos-quimicos-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-quinta-gama.jpg",
+        "new":  "images/sectores/pagina-portada-sector-quinta-gama-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-quinta-gama-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-quinta-gama-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-sandia.jpg",
+        "new":  "images/sectores/pagina-portada-sector-sandia-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-sandia-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-sandia-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-snacks.jpg",
+        "new":  "images/sectores/pagina-portada-sector-snacks-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-snacks-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-snacks-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-tomate.jpg",
+        "new":  "images/sectores/pagina-portada-sector-tomate-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-tomate-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-tomate-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-uva.jpg",
+        "new":  "images/sectores/pagina-portada-sector-uva-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-uva-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-uva-02.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-zanahoria.jpg",
+        "new":  "images/sectores/pagina-portada-sector-zanahoria-01.jpg"
+    },
+    {
+        "old":  "images/sectores/serfruit-sectores-zanahoria-400x284.jpg",
+        "new":  "images/sectores/pagina-tarjeta-sector-zanahoria-02.jpg"
+    },
+    {
+        "old":  "images/varias/foto-prueba-03.jpg",
+        "new":  "images/varias/fondo-detalle-industrial.jpg"
+    }
+]

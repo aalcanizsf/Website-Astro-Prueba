@@ -1,0 +1,9 @@
+{
+  "key": "el-grupo",
+  "name": "El GRUPO",
+  "logo": "/images/logos/clientes/cliente-logo-el-grupo-01.jpg",
+  "href": "http://elgrupo-sca.com/",
+  "order": 21,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}

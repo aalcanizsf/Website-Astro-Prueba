@@ -1,0 +1,225 @@
+---
+import { getEntry } from 'astro:content';
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HeroCarousel from '../../components/HeroCarousel.astro';
+import LogoMarquee from '../../components/LogoMarquee.astro';
+import { clientsForCarousel, clientsForPage, getClients } from '../../lib/clients';
+import { companyBadgeImages, DEFAULT_PAGE_BANNER } from '../../site';
+import { langs } from '../../i18n/ui';
+import { localePath, navPath, useTranslations } from '../../i18n/utils';
+
+export function getStaticPaths() {
+  return langs.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const entry = await getEntry('home', lang);
+if (!entry) throw new Error(`Falta src/content/home/${lang}.json`);
+const home = entry.data;
+
+const hrefFor = (group?: string, fallback?: string) =>
+  group ? navPath(lang, group, fallback) : fallback || localePath(lang);
+
+const allClients = await getClients();
+const clients = clientsForCarousel(allClients);
+const stats = [
+  { value: '35+', label: t('stats.years'), href: hrefFor('empresa') },
+  { value: '5', label: t('stats.continents'), href: hrefFor('empresa') },
+  { value: String(clientsForPage(allClients).length), label: t('stats.clients'), href: hrefFor('clientes') },
+];
+const badgeImages = companyBadgeImages[lang];
+---
+<!--
+  QUÉ PINTES: portada completa: hero, cifras, badges y secciones de inicio.
+  CONFIG CLAVE: textos en content/home/<idioma>.json; aquí se decide el orden de los bloques.
+  DÓNDE SE USA: ruta /<idioma>/.
+-->
+
+<BaseLayout lang={lang} title={home.metaTitle} description={home.metaDescription}>
+  <HeroCarousel
+    lang={lang}
+    slides={home.heroSlides}
+    badge={{ image: home.hero.image, alt: home.hero.alt, href: hrefFor(home.hero.hrefGroup) }}
+  />
+
+  <!-- Cifras: se mantienen los datos esenciales del sitio original -->
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto grid max-w-[1200px] grid-cols-1 divide-y divide-slate-200 px-4 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-6">
+      {
+        stats.map((stat) => (
+          <a
+            href={stat.href}
+            class="reveal group flex items-center justify-center gap-5 px-4 py-8 text-center transition hover:bg-brand-50 sm:flex-col sm:gap-2"
+          >
+            <span class="stat-number transition group-hover:text-brand-800">{stat.value}</span>
+            <span class="font-display text-base font-semibold uppercase tracking-[0.14em] text-ink-600 transition group-hover:text-heading sm:text-lg">
+              {stat.label}
+            </span>
+            <span class="text-brand-500 opacity-0 transition group-hover:opacity-100" aria-hidden="true">→</span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Franja compacta con los tres compromisos "make it ..." -->
+  <section
+    class="flex h-[120px] items-center justify-center bg-mist-50 px-4"
+    aria-label={home.commitmentsTitle}
+  >
+    <div class="flex w-full max-w-[900px] flex-wrap items-center justify-center gap-x-10 gap-y-2 sm:gap-x-16">
+      {
+        badgeImages.map((image, index) => (
+          <img
+            src={image}
+            alt={t(`company.badge.${index + 1}` as Parameters<typeof t>[0])}
+            class="h-12 w-auto object-contain sm:h-16"
+          />
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Sectores / capacidades -->
+  <section class="mx-auto max-w-[1200px] px-4 pb-20 pt-10 sm:px-6 sm:pb-24 sm:pt-12">
+    <div class="reveal max-w-2xl">
+      <p class="eyebrow mb-4">{t('site.tagline')}</p>
+      <h2 class="section-heading">{home.columnsTitle}</h2>
+      <div class="mt-6 h-px w-full bg-gradient-to-r from-brand-600 to-transparent"></div>
+    </div>
+
+    <div class="mt-12 grid gap-7 md:grid-cols-3">
+      {
+        home.columns.map((column) => (
+          <a
+            href={hrefFor(column.hrefGroup, column.href)}
+            class="card-hover image-zoom reveal group block border-t-[3px] border-brand-600 bg-white pb-6"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-mist-50">
+              {column.image && <img src={column.image} alt={column.title} loading="lazy" class="h-full w-full object-cover" />}
+            </div>
+            <h3 class="mt-6 px-5 font-display text-2xl font-semibold uppercase leading-tight text-heading group-hover:text-brand-700">
+              {column.title}
+            </h3>
+            {column.text && <p class="mt-3 px-5 text-sm leading-7 text-ink-600">{column.text}</p>}
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Compromisos -->
+  <section class="relative overflow-hidden border-y border-slate-200 bg-mist-50 py-20 sm:py-24">
+    <div class="pointer-events-none absolute inset-0 bg-grid-dark" aria-hidden="true"></div>
+    <div class="relative mx-auto max-w-[1200px] px-4 sm:px-6">
+      <div class="reveal mx-auto max-w-3xl text-center">
+        <p class="eyebrow justify-center">{t('nav.empresa')}</p>
+        <h2 class="section-heading mt-4">{home.commitmentsTitle}</h2>
+        {home.commitmentsText && <p class="section-copy">{home.commitmentsText}</p>}
+      </div>
+
+      <div class="mt-14 grid gap-7 md:grid-cols-3">
+        {
+          home.commitments.map((card, index) => (
+            <a
+              href={hrefFor(card.hrefGroup, card.href)}
+              class="card-hover image-zoom reveal group relative overflow-hidden bg-white shadow-sm"
+            >
+              <div class="aspect-[16/10] overflow-hidden">
+                {card.image && <img src={card.image} alt={card.title} loading="lazy" class="h-full w-full object-cover" />}
+              </div>
+              <span class="absolute right-4 top-4 flex h-10 w-10 items-center justify-center bg-brand-600 font-display text-lg font-semibold text-white shadow-brand">
+                0{index + 1}
+              </span>
+              <div class="border-b-4 border-brand-600 px-6 py-6">
+                <h3 class="font-display text-xl font-semibold uppercase leading-tight text-heading group-hover:text-brand-700">
+                  {card.title}
+                </h3>
+                {card.text && <p class="mt-2 text-sm text-ink-600">{card.text}</p>}
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Valores -->
+  <section class="mx-auto max-w-[1200px] px-4 py-20 sm:px-6 sm:py-24">
+    <div class="reveal max-w-2xl">
+      <p class="eyebrow mb-4">{t('nav.empresa')}</p>
+      <h2 class="section-heading">{home.valuesTitle}</h2>
+      <div class="mt-6 h-px w-full bg-gradient-to-r from-brand-600 to-transparent"></div>
+      {home.valuesText && <p class="mt-7 max-w-3xl leading-8 text-ink-600">{home.valuesText}</p>}
+    </div>
+
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        home.values.map((card, index) => (
+          <a
+            href={hrefFor(card.hrefGroup, card.href)}
+            class="image-zoom reveal group flex items-center gap-5 border border-slate-200 bg-white p-4"
+          >
+            <div class="h-24 w-24 shrink-0 overflow-hidden bg-mist-50 sm:h-28 sm:w-28">
+              {card.image && <img src={card.image} alt={card.title} loading="lazy" class="h-full w-full object-cover" />}
+            </div>
+            <div>
+              <span class="font-display text-xs font-semibold tracking-[0.18em] text-brand-600">0{index + 1}</span>
+              <h3 class="mt-1 font-display text-xl font-semibold uppercase leading-tight text-heading group-hover:text-brand-700">
+                {card.title}
+              </h3>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Clientes -->
+  <section class="border-t border-slate-200 bg-white py-20 sm:py-24">
+    <div class="mx-auto max-w-[1200px] px-4 sm:px-6">
+      <div class="reveal flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="eyebrow mb-4">{t('nav.clientes')}</p>
+          <h2 class="section-heading">{home.clientsTitle}</h2>
+        </div>
+        <a href={hrefFor('clientes')} class="text-link">
+          {t('nav.clientes')} <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <LogoMarquee
+        logos={clients}
+        label={home.clientsTitle}
+        prevLabel={t('clients.prev')}
+        nextLabel={t('clients.next')}
+      />
+    </div>
+  </section>
+
+  <!-- Llamada a la acción -->
+  <section class="mx-auto max-w-[1200px] px-4 pb-8 sm:px-6">
+    <div class="reveal relative isolate overflow-hidden px-8 py-16 text-center text-white sm:px-16 sm:py-20">
+      <img
+        src={DEFAULT_PAGE_BANNER}
+        alt=""
+        aria-hidden="true"
+        class="absolute inset-0 h-full w-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-ink-900/90 via-ink-900/80 to-ink-900/60" aria-hidden="true"></div>
+      <div class="relative">
+        <p class="eyebrow eyebrow-light mb-5 justify-center">{t('nav.contact')}</p>
+        <h2 class="mx-auto max-w-3xl font-display text-4xl font-semibold uppercase leading-[1.02] text-white sm:text-5xl">
+          {home.ctaTitle}
+        </h2>
+        <p class="mx-auto mt-5 max-w-2xl text-white/80">{home.ctaText}</p>
+        <a href={localePath(lang, 'contact')} class="btn-primary mt-9">
+          {t('nav.contact')} <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

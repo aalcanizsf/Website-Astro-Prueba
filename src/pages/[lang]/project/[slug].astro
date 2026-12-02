@@ -1,0 +1,154 @@
+---
+import { getCollection, render } from 'astro:content';
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { isLang, localePath, navPath, useTranslations } from '../../../i18n/utils';
+
+export async function getStaticPaths() {
+  const [projects, sectors] = await Promise.all([
+    getCollection('projects'),
+    getCollection('sectors'),
+  ]);
+  const entries = [
+    ...projects.map((entry) => ({ entry, kind: 'project' as const })),
+    ...sectors.map((entry) => ({ entry, kind: 'sector' as const })),
+  ];
+
+  return entries.flatMap(({ entry, kind }) => {
+    const [lang, slug] = entry.id.split('/');
+    return isLang(lang) ? [{ params: { lang, slug }, props: { entry, kind, lang } }] : [];
+  });
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { entry, kind, lang } = Astro.props;
+const project = entry;
+const t = useTranslations(lang);
+const { Content } = await render(entry);
+
+const galleryImages = [...new Set(
+  [...(project.body || '').matchAll(/\]\((\/images\/[^)]+)\)/g)].map((match) => match[1]),
+)].slice(0, 7);
+if (project.data.image && !galleryImages.includes(project.data.image)) galleryImages.unshift(project.data.image);
+
+const relatedEntries =
+  kind === 'sector'
+    ? await getCollection('sectors', ({ id }) => id.startsWith(`${lang}/`))
+    : await getCollection('projects', ({ id }) => id.startsWith(`${lang}/`));
+const related = relatedEntries
+  .filter((entry) => entry.data.groupId && entry.data.groupId !== project.data.groupId)
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, lang))
+  .slice(0, 6);
+---
+<!--
+  QUÉ PINTES: detalle de un proyecto o sector con cabecera, imagen y markdown.
+  CONFIG CLAVE: entradas en content/projects/ o content/sectors/<idioma>/<slug>.md.
+  DÓNDE SE USA: ruta /<idioma>/project/<slug>/ (fase 1: sectores conservan esta URL).
+-->
+
+<BaseLayout
+  lang={lang}
+  title={project.data.title}
+  description={project.data.description}
+  image={project.data.image}
+>
+  <section class="page-header relative isolate overflow-hidden text-white">
+    <div class="relative mx-auto w-full max-w-[1100px] px-4 py-8 sm:px-6">
+      <nav class="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-mist-300" aria-label="Breadcrumb">
+        <a href={localePath(lang)} class="hover:text-white">Serfruit</a>
+        <span aria-hidden="true">/</span>
+        <a
+          href={kind === 'sector' ? navPath(lang, 'sectores') : localePath(lang, 'project')}
+          class="hover:text-white"
+        >
+          {kind === 'sector' ? t('nav.sectores') : t('project.all')}
+        </a>
+        <span aria-hidden="true">/</span>
+        <span class="text-brand-200" aria-current="page">{project.data.title}</span>
+      </nav>
+      <h1 class="mt-8 max-w-3xl font-display text-4xl font-semibold uppercase leading-[1.02] text-white sm:text-6xl">
+        {project.data.title}
+      </h1>
+      {project.data.description && (
+        <p class="mt-6 max-w-2xl text-base leading-8 text-white/80 sm:text-lg">{project.data.description}</p>
+      )}
+    </div>
+  </section>
+
+  {
+    galleryImages.length > 0 && (
+      <section class="mx-auto max-w-[1100px] px-4 pt-10 sm:px-6 sm:pt-14" aria-label={project.data.title}>
+        <div class="grid auto-rows-[150px] grid-cols-2 gap-3 sm:auto-rows-[220px] sm:grid-cols-4">
+          {galleryImages.map((src, index) => (
+            <a
+              href={src}
+              data-lightbox
+              class:list={[
+                'group relative overflow-hidden bg-mist-50',
+                index === 0 ? 'col-span-2 row-span-2' : '',
+              ]}
+            >
+              <img
+                src={src}
+                alt={`${project.data.title} ${index + 1}`}
+                loading={index === 0 ? 'eager' : 'lazy'}
+                class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+              <span class="absolute inset-0 bg-ink-900/0 transition group-hover:bg-ink-900/20" aria-hidden="true"></span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <div class="mx-auto max-w-[1000px] px-4 py-14 sm:px-6 sm:py-20">
+    <article class="prose prose-slate project-article reveal max-w-none prose-headings:tracking-tight prose-a:text-brand-700">
+      <Content />
+    </article>
+
+    <div class="mt-16 border-t border-slate-200 pt-8">
+      <a
+        href={kind === 'sector' ? navPath(lang, 'sectores') : localePath(lang, 'project')}
+        class="text-link"
+      >
+        <span aria-hidden="true">←</span>
+        {kind === 'sector' ? t('nav.sectores') : t('project.back')}
+      </a>
+    </div>
+
+    {
+      related.length > 0 && (
+        <nav class="mt-14" aria-label={t('project.all')}>
+          <p class="eyebrow mb-6">{kind === 'sector' ? t('nav.sectores') : t('project.all')}</p>
+          <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map((entry) => (
+              <li>
+                <a
+                  href={localePath(lang, `project/${entry.id.split('/')[1]}`)}
+                  class="card-hover image-zoom group flex h-full items-center gap-4 border border-slate-200 bg-white p-3"
+                >
+                  <div class="h-20 w-24 shrink-0 overflow-hidden bg-mist-50">
+                    {entry.data.image && <img src={entry.data.image} alt="" loading="lazy" class="h-full w-full object-cover" />}
+                  </div>
+                  <span class="font-display text-base font-semibold uppercase leading-tight text-heading group-hover:text-brand-700">
+                    {entry.data.title}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  /* Las imágenes del Markdown ya se muestran en la galería superior. */
+  .project-article :global(img),
+  .project-article :global(p:has(img)),
+  .project-article :global(a:has(img)) {
+    display: none;
+  }
+</style>

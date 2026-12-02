@@ -1,0 +1,9 @@
+{
+  "key": "frutinter",
+  "name": "Frutinter",
+  "logo": "/images/logos/clientes/cliente-logo-frutinter.jpg",
+  "href": "http://www.frutinter.com/",
+  "order": 35,
+  "showOnClientsPage": true,
+  "showInCarousel": true
+}
