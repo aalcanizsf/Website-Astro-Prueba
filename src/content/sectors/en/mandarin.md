@@ -1,10 +1,10 @@
 ---
-title: "Mandarin - Serfruit"
-description: "Mandarin - Serfruit"
-groupId: "mandarina"
-image: "/images/sectores/pagina-portada-sector-mandarina-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-mandarina-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: mandarina
+title: Mandarin - Serfruit
+description: Mandarin - Serfruit
+image: /images/sectores/pagina-portada-sector-mandarina-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-mandarina-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 19
 ---
 

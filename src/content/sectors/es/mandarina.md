@@ -1,10 +1,10 @@
 ---
-title: "Mandarina. Soluciones de automatización"
-description: "Los proyectos de confección robotizada para mandarina han sido diseñados por Serfruit conjuntamente con nuestros clientes, escuchando y atendiendo sus necesidades."
-groupId: "mandarina"
-image: "/images/sectores/pagina-portada-sector-mandarina-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-mandarina-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: mandarina
+title: Mandarina
+description: Los proyectos de confección robotizada para mandarina han sido diseñados por Serfruit conjuntamente con nuestros clientes, escuchando y atendiendo sus necesidades.
+image: /images/sectores/pagina-portada-sector-mandarina-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-mandarina-02.jpg
+sectorGroup: Hortofrutícola
 order: 18
 ---
 
