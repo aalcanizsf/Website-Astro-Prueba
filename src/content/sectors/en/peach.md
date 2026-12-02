@@ -1,10 +1,10 @@
 ---
-title: "Peach - Serfruit"
-description: "Peach - Serfruit"
-groupId: "melocoton"
-image: "/images/sectores/pagina-portada-sector-melocoton-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-melocoton-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: melocoton
+title: Peach - Serfruit
+description: Peach - Serfruit
+image: /images/sectores/pagina-portada-sector-melocoton-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-melocoton-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 16
 ---
 

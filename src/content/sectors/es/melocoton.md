@@ -1,10 +1,10 @@
 ---
-title: "Melocotón. Soluciones de automatización"
-description: "Las frutas de hueso, en especial el melocotón, son de vida efímera y requieren de un riguroso proceso de automatización que optimice los tiempos de procesado"
-groupId: "melocoton"
-image: "/images/sectores/pagina-portada-sector-melocoton-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-melocoton-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: melocoton
+title: Melocotón
+description: Las frutas de hueso, en especial el melocotón, son de vida efímera y requieren de un riguroso proceso de automatización que optimice los tiempos de procesado
+image: /images/sectores/pagina-portada-sector-melocoton-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-melocoton-02.jpg
+sectorGroup: Hortofrutícola
 order: 16
 ---
 

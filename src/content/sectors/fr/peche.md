@@ -1,10 +1,10 @@
 ---
-title: "Pêche - Serfruit"
-description: "Pêche - Serfruit"
-groupId: "melocoton"
-image: "/images/sectores/pagina-portada-sector-melocoton-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-melocoton-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: melocoton
+title: Pêche - Serfruit
+description: Pêche - Serfruit
+image: /images/sectores/pagina-portada-sector-melocoton-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-melocoton-02.jpg
+sectorGroup: Fruits et légumes
 order: 16
 ---
 
