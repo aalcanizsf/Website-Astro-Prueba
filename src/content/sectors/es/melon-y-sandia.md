@@ -1,10 +1,10 @@
 ---
-title: "Melón y sandía. Soluciones de automatización"
-description: "Serfruit es líder en la fabricación de volcadores de palots para automatizar los procesos productivos de la fruta de gran tamaño como el melón y sandía."
-groupId: "melon-y-sandia"
-image: "/images/sectores/pagina-portada-sector-sandia-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-sandia-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: melon-y-sandia
+title: Melón y sandía
+description: Serfruit es líder en la fabricación de volcadores de palots para automatizar los procesos productivos de la fruta de gran tamaño como el melón y sandía.
+image: /images/sectores/pagina-portada-sector-sandia-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-sandia-02.jpg
+sectorGroup: Hortofrutícola
 order: 13
 ---
 

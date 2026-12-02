@@ -1,10 +1,10 @@
 ---
-title: "Melon et pastèque - Serfruit"
-description: "Melon et pastèque - Serfruit"
-groupId: "melon-y-sandia"
-image: "/images/sectores/pagina-portada-sector-sandia-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-sandia-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: melon-y-sandia
+title: Melon et pastèque - Serfruit
+description: Melon et pastèque - Serfruit
+image: /images/sectores/pagina-portada-sector-sandia-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-sandia-02.jpg
+sectorGroup: Fruits et légumes
 order: 12
 ---
 

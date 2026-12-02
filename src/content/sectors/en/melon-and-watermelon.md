@@ -1,10 +1,10 @@
 ---
-title: "Melon and watermelon - Serfruit"
-description: "Melon and watermelon - Serfruit"
-groupId: "melon-y-sandia"
-image: "/images/sectores/pagina-portada-sector-sandia-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-sandia-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: melon-y-sandia
+title: Melon and watermelon - Serfruit
+description: Melon and watermelon - Serfruit
+image: /images/sectores/pagina-portada-sector-sandia-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-sandia-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 12
 ---
 
