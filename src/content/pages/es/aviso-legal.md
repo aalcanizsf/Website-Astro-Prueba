@@ -101,6 +101,6 @@ El Titular ha contratado para su sitio web un certificado **SSL** («_Secure Soc
 
 Un certificado SSL permite proteger toda la información personal y confidencial que se pueda manejar en un sitio web, independientemente de la información que se esté transmitiendo, como por ejemplo, desde cualquiera de los formularios de contacto del sitio web hasta el servidor, o los datos introducidos para la suscripción de boletines de noticias o accesos a las áreas protegidas, etc.
 
-La dirección del sitio web aparecerá en color verde, activándose el protocolo “https” que permite conexiones seguras desde un servidor web al navegador del usuario.
+La dirección del sitio web aparecerá en color verde, activándose el protocolo «https» que permite conexiones seguras desde un servidor web al navegador del usuario.
 
 Última revisión: 07 de Octubre de 2026
