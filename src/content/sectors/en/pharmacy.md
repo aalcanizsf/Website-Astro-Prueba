@@ -1,10 +1,10 @@
 ---
-title: "Pharmacy - Serfruit"
-description: "Pharmacy - Serfruit"
-groupId: "farmacia"
-image: "/images/sectores/pagina-portada-sector-farmacia-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-farmacia-02.jpg"
-sectorGroup: "Non-Food"
+groupId: farmacia
+title: Pharmacy - Serfruit
+description: Pharmacy - Serfruit
+image: /images/sectores/pagina-portada-sector-farmacia-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-farmacia-02.jpg
+sectorGroup: Non-Food
 order: 31
 ---
 

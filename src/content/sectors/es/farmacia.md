@@ -1,10 +1,10 @@
 ---
-title: "Farmacia. Soluciones de automatización"
-description: "La experiencia en producto fresco con una estricta legislación, capacita a Serfruit para afrontar proyectos de automatización en el sector de farmacia."
-groupId: "farmacia"
-image: "/images/sectores/pagina-portada-sector-farmacia-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-farmacia-02.jpg"
-sectorGroup: "No alimentario"
+groupId: farmacia
+title: Farmacia
+description: La experiencia en producto fresco con una estricta legislación, capacita a Serfruit para afrontar proyectos de automatización en el sector de farmacia.
+image: /images/sectores/pagina-portada-sector-farmacia-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-farmacia-02.jpg
+sectorGroup: No alimentario
 order: 30
 ---
 
