@@ -1,10 +1,10 @@
 ---
-title: "Conserves - Serfruit"
-description: "Conserves - Serfruit"
-groupId: "conservas"
-image: "/images/sectores/pagina-portada-sector-conservas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-conservas-02.jpg"
-sectorGroup: "Food"
+groupId: conservas
+title: Conserves - Serfruit
+description: Conserves - Serfruit
+image: /images/sectores/pagina-portada-sector-conservas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-conservas-02.jpg
+sectorGroup: Food
 order: 28
 ---
 

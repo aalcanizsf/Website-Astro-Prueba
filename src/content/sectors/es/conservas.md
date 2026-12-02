@@ -1,10 +1,10 @@
 ---
-title: "Conservas. Soluciones de automatización"
-description: "Serfruit cuenta con gran experiencia de automatización de conservas y ha desarrollo una solución robótica propia para el paletizado de tri-packs de latas."
-groupId: "conservas"
-image: "/images/sectores/pagina-portada-sector-conservas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-conservas-02.jpg"
-sectorGroup: "Alimentario"
+groupId: conservas
+title: Conservas
+description: Serfruit cuenta con gran experiencia de automatización de conservas y ha desarrollo una solución robótica propia para el paletizado de tri-packs de latas.
+image: /images/sectores/pagina-portada-sector-conservas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-conservas-02.jpg
+sectorGroup: Alimentario
 order: 26
 ---
 
