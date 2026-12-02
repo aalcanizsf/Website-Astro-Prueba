@@ -1,10 +1,10 @@
 ---
-title: "Cellulose - Serfruit"
-description: "Cellulose - Serfruit"
-groupId: "celulosa"
-image: "/images/sectores/pagina-portada-sector-celulosa-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-celulosa-02.jpg"
-sectorGroup: "Non-Food"
+groupId: celulosa
+title: Cellulose - Serfruit
+description: Cellulose - Serfruit
+image: /images/sectores/pagina-portada-sector-celulosa-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-celulosa-02.jpg
+sectorGroup: Non-Food
 order: 33
 ---
 

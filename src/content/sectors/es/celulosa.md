@@ -1,10 +1,10 @@
 ---
-title: "Celulosa. Soluciones de automatización"
-description: "Serfruit ha estudiado diversos proyectos dando soluciones llave en mano para diferentes productos de celulosa como servilletas, toallas, etc."
-groupId: "celulosa"
-image: "/images/sectores/pagina-portada-sector-celulosa-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-celulosa-02.jpg"
-sectorGroup: "No alimentario"
+groupId: celulosa
+title: Celulosa
+description: Serfruit ha estudiado diversos proyectos dando soluciones llave en mano para diferentes productos de celulosa como servilletas, toallas, etc.
+image: /images/sectores/pagina-portada-sector-celulosa-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-celulosa-02.jpg
+sectorGroup: No alimentario
 order: 32
 ---
 
