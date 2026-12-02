@@ -1,10 +1,10 @@
 ---
-title: "Broccoli and cauliflower - Serfruit"
-description: "Broccoli and cauliflower - Serfruit"
-groupId: "brocoli"
-image: "/images/sectores/pagina-portada-sector-brocoli-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-brocoli-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: brocoli
+title: Broccoli and cauliflower - Serfruit
+description: Broccoli and cauliflower - Serfruit
+image: /images/sectores/pagina-portada-sector-brocoli-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-brocoli-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 5
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Brócoli y coliflor. Soluciones de automatización"
-description: "En Serfruit nos sentimos muy orgullosos de gestionar el 99% de los procesos de automatización del sector del brócoli y coliflor, ofreciendo soluciones integrales."
-groupId: "brocoli"
-image: "/images/sectores/pagina-portada-sector-brocoli-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-brocoli-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: brocoli
+title: Brócoli y coliflor
+description: En Serfruit nos sentimos muy orgullosos de gestionar el 99% de los procesos de automatización del sector del brócoli y coliflor, ofreciendo soluciones integrales.
+image: /images/sectores/pagina-portada-sector-brocoli-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-brocoli-02.jpg
+sectorGroup: Hortofrutícola
 order: 7
 ---
 

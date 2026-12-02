@@ -1,10 +1,10 @@
 ---
-title: "Brocolis et chou-fleur - Serfruit"
-description: "Brocolis et chou-fleur - Serfruit"
-groupId: "brocoli"
-image: "/images/sectores/pagina-portada-sector-brocoli-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-brocoli-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: brocoli
+title: Brocolis et chou-fleur - Serfruit
+description: Brocolis et chou-fleur - Serfruit
+image: /images/sectores/pagina-portada-sector-brocoli-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-brocoli-02.jpg
+sectorGroup: Fruits et légumes
 order: 5
 ---
 
