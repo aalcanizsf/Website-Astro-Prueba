@@ -1,10 +1,10 @@
 ---
-title: "Ferretería. Soluciones de automatización"
-description: "Serfruit ha diseñado soluciones de automatización para el paletizado de diferentes productos de ferretería una vez encajados como martillos, tornillos, etc."
-groupId: "ferreteria"
-image: "/images/sectores/pagina-portada-sector-ferreteria-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-ferreteria-02.jpg"
-sectorGroup: "No alimentario"
+groupId: ferreteria
+title: Ferretería
+description: Serfruit ha diseñado soluciones de automatización para el paletizado de diferentes productos de ferretería una vez encajados como martillos, tornillos, etc.
+image: /images/sectores/pagina-portada-sector-ferreteria-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-ferreteria-02.jpg
+sectorGroup: No alimentario
 order: 34
 ---
 

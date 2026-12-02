@@ -1,10 +1,10 @@
 ---
-title: "Hardware - Serfruit"
-description: "Hardware - Serfruit"
-groupId: "ferreteria"
-image: "/images/sectores/pagina-portada-sector-ferreteria-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-ferreteria-02.jpg"
-sectorGroup: "Non-Food"
+groupId: ferreteria
+title: Hardware - Serfruit
+description: Hardware - Serfruit
+image: /images/sectores/pagina-portada-sector-ferreteria-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-ferreteria-02.jpg
+sectorGroup: Non-Food
 order: 30
 ---
 

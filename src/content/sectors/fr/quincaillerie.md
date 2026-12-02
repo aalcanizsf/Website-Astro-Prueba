@@ -1,10 +1,10 @@
 ---
-title: "Quincaillerie - Serfruit"
-description: "Quincaillerie - Serfruit"
-groupId: "ferreteria"
-image: "/images/sectores/pagina-portada-sector-ferreteria-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-ferreteria-02.jpg"
-sectorGroup: "Secteur non alimentaire"
+groupId: ferreteria
+title: Quincaillerie - Serfruit
+description: Quincaillerie - Serfruit
+image: /images/sectores/pagina-portada-sector-ferreteria-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-ferreteria-02.jpg
+sectorGroup: Secteur non alimentaire
 order: 30
 ---
 
