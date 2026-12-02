@@ -1,10 +1,10 @@
 ---
-title: "Raisin - Serfruit"
-description: "Raisin - Serfruit"
-groupId: "uva"
-image: "/images/sectores/pagina-portada-sector-uva-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-uva-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: uva
+title: Raisin - Serfruit
+description: Raisin - Serfruit
+image: /images/sectores/pagina-portada-sector-uva-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-uva-02.jpg
+sectorGroup: Fruits et légumes
 order: 11
 ---
 

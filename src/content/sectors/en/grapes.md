@@ -1,10 +1,10 @@
 ---
-title: "Grapes - Serfruit"
-description: "Grapes - Serfruit"
-groupId: "uva"
-image: "/images/sectores/pagina-portada-sector-uva-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-uva-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: uva
+title: Grapes - Serfruit
+description: Grapes - Serfruit
+image: /images/sectores/pagina-portada-sector-uva-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-uva-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 11
 ---
 

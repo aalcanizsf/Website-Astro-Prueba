@@ -1,10 +1,10 @@
 ---
-title: "Uva. Soluciones de automatización"
-description: "Contamos con la confianza del mayor productor europeo de uva. La desencajadora de tarrinas es una de las máquinas más innovadoras para el procesado de uva."
-groupId: "uva"
-image: "/images/sectores/pagina-portada-sector-uva-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-uva-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: uva
+title: Uva
+description: Contamos con la confianza del mayor productor europeo de uva. La desencajadora de tarrinas es una de las máquinas más innovadoras para el procesado de uva.
+image: /images/sectores/pagina-portada-sector-uva-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-uva-02.jpg
+sectorGroup: Hortofrutícola
 order: 12
 ---
 
