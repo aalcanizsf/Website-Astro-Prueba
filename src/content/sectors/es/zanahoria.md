@@ -1,10 +1,10 @@
 ---
-title: "Zanahoria. Soluciones de automatización"
-description: "Serfruit ha automatizado los procesos de los mayores productores nacionales de zanahoria, desde la recepción de la zanahoria hasta la confección de palets"
-groupId: "zanahoria"
-image: "/images/sectores/pagina-portada-sector-zanahoria-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-zanahoria-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: zanahoria
+title: Zanahoria
+description: Serfruit ha automatizado los procesos de los mayores productores nacionales de zanahoria, desde la recepción de la zanahoria hasta la confección de palets
+image: /images/sectores/pagina-portada-sector-zanahoria-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-zanahoria-02.jpg
+sectorGroup: Hortofrutícola
 order: 6
 ---
 

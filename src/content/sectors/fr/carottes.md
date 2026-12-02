@@ -1,10 +1,10 @@
 ---
-title: "Carottes - Serfruit"
-description: "Carottes - Serfruit"
-groupId: "zanahoria"
-image: "/images/sectores/pagina-portada-sector-zanahoria-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-zanahoria-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: zanahoria
+title: Carottes - Serfruit
+description: Carottes - Serfruit
+image: /images/sectores/pagina-portada-sector-zanahoria-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-zanahoria-02.jpg
+sectorGroup: Fruits et légumes
 order: 4
 ---
 
