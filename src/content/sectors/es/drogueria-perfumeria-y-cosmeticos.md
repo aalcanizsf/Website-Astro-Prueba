@@ -1,10 +1,10 @@
 ---
-title: "Droguería, perfumería y cosméticos. Automatización"
-description: "Serfruit cuenta con experiencia de automatización de procesos con productos de droguería, perfumería y cosméticos de empresas referente en este sector"
-groupId: "drogueria-perfumeria-y-cosmeticos"
-image: "/images/sectores/pagina-portada-sector-perfumeria-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-perfumeria-02.jpg"
-sectorGroup: "No alimentario"
+groupId: drogueria-perfumeria-y-cosmeticos
+title: Droguería, perfumería y cosméticos
+description: Serfruit cuenta con experiencia de automatización de procesos con productos de droguería, perfumería y cosméticos de empresas referente en este sector
+image: /images/sectores/pagina-portada-sector-perfumeria-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-perfumeria-02.jpg
+sectorGroup: No alimentario
 order: 33
 ---
 

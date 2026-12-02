@@ -1,10 +1,10 @@
 ---
-title: "Pharmaceuticals, perfumery and cosmetics - Serfruit"
-description: "Pharmaceuticals, perfumery and cosmetics - Serfruit"
-groupId: "drogueria-perfumeria-y-cosmeticos"
-image: "/images/sectores/pagina-portada-sector-perfumeria-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-perfumeria-02.jpg"
-sectorGroup: "Non-Food"
+groupId: drogueria-perfumeria-y-cosmeticos
+title: Pharmaceuticals, perfumery and cosmetics - Serfruit
+description: Pharmaceuticals, perfumery and cosmetics - Serfruit
+image: /images/sectores/pagina-portada-sector-perfumeria-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-perfumeria-02.jpg
+sectorGroup: Non-Food
 order: 34
 ---
 

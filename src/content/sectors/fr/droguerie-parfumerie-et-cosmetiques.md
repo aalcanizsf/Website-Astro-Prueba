@@ -1,10 +1,10 @@
 ---
-title: "Droguerie, parfumerie et cosmétiques - Serfruit"
-description: "Droguerie, parfumerie et cosmétiques - Serfruit"
-groupId: "drogueria-perfumeria-y-cosmeticos"
-image: "/images/sectores/pagina-portada-sector-perfumeria-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-perfumeria-02.jpg"
-sectorGroup: "Secteur non alimentaire"
+groupId: drogueria-perfumeria-y-cosmeticos
+title: Droguerie, parfumerie et cosmétiques - Serfruit
+description: Droguerie, parfumerie et cosmétiques - Serfruit
+image: /images/sectores/pagina-portada-sector-perfumeria-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-perfumeria-02.jpg
+sectorGroup: Secteur non alimentaire
 order: 34
 ---
 
