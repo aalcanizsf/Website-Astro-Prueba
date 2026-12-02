@@ -1,10 +1,10 @@
 ---
-title: "Manzana. Soluciones de automatización"
-description: "Serfruit realiza instalaciones integrales totalmente automatizadas, para el óptimo procesado de la manzana, incluyendo el volcado de palots en agua."
-groupId: "manzana"
-image: "/images/sectores/pagina-portada-sector-manzana-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-manzana-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: manzana
+title: Manzana
+description: Serfruit realiza instalaciones integrales totalmente automatizadas, para el óptimo procesado de la manzana, incluyendo el volcado de palots en agua.
+image: /images/sectores/pagina-portada-sector-manzana-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-manzana-02.jpg
+sectorGroup: Hortofrutícola
 order: 14
 ---
 

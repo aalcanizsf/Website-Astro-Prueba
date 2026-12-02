@@ -1,10 +1,10 @@
 ---
-title: "Pomme - Serfruit"
-description: "Pomme - Serfruit"
-groupId: "manzana"
-image: "/images/sectores/pagina-portada-sector-manzana-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-manzana-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: manzana
+title: Pomme - Serfruit
+description: Pomme - Serfruit
+image: /images/sectores/pagina-portada-sector-manzana-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-manzana-02.jpg
+sectorGroup: Fruits et légumes
 order: 13
 ---
 

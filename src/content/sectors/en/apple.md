@@ -1,10 +1,10 @@
 ---
-title: "Apple - Serfruit"
-description: "Apple - Serfruit"
-groupId: "manzana"
-image: "/images/sectores/pagina-portada-sector-manzana-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-manzana-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: manzana
+title: Apple - Serfruit
+description: Apple - Serfruit
+image: /images/sectores/pagina-portada-sector-manzana-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-manzana-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 13
 ---
 
