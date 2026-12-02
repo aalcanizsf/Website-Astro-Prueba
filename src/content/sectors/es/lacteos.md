@@ -1,10 +1,10 @@
 ---
-title: "Lácteos. Soluciones de automatización"
-description: "Serfruit ha diseñado proyectos integrales de automatización para empresas líderes del mercado nacional que fabrican y procesan productos lácteos."
-groupId: "lacteos"
-image: "/images/sectores/pagina-portada-sector-lacteos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-lacteos-02.jpg"
-sectorGroup: "Alimentario"
+groupId: lacteos
+title: Lácteos
+description: Serfruit ha diseñado proyectos integrales de automatización para empresas líderes del mercado nacional que fabrican y procesan productos lácteos.
+image: /images/sectores/pagina-portada-sector-lacteos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-lacteos-02.jpg
+sectorGroup: Alimentario
 order: 27
 ---
 

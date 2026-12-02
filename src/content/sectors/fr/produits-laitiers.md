@@ -1,10 +1,10 @@
 ---
-title: "Produits laitiers - Serfruit"
-description: "Produits laitiers - Serfruit"
-groupId: "lacteos"
-image: "/images/sectores/pagina-portada-sector-lacteos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-lacteos-02.jpg"
-sectorGroup: "Secteur agroalimentaire"
+groupId: lacteos
+title: Produits laitiers - Serfruit
+description: Produits laitiers - Serfruit
+image: /images/sectores/pagina-portada-sector-lacteos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-lacteos-02.jpg
+sectorGroup: Secteur agroalimentaire
 order: 25
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Dairy - Serfruit"
-description: "Dairy - Serfruit"
-groupId: "lacteos"
-image: "/images/sectores/pagina-portada-sector-lacteos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-lacteos-02.jpg"
-sectorGroup: "Food"
+groupId: lacteos
+title: Dairy - Serfruit
+description: Dairy - Serfruit
+image: /images/sectores/pagina-portada-sector-lacteos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-lacteos-02.jpg
+sectorGroup: Food
 order: 25
 ---
 
