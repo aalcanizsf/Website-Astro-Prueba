@@ -1,10 +1,10 @@
 ---
-title: "Potato - Serfruit"
-description: "Potato - Serfruit"
-groupId: "patatas"
-image: "/images/sectores/pagina-portada-sector-patatas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-patatas-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: patatas
+title: Potato - Serfruit
+description: Potato - Serfruit
+image: /images/sectores/pagina-portada-sector-patatas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-patatas-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 2
 ---
 

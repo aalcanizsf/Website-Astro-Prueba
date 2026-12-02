@@ -1,10 +1,10 @@
 ---
-title: "Patatas. Soluciones de automatización"
-description: "Serfruit desarrolla soluciones de automatización para los mayores productores nacionales de patata, con robot de paletizado de sacos de patatas de 5 a 25 kg"
-groupId: "patatas"
-image: "/images/sectores/pagina-portada-sector-patatas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-patatas-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: patatas
+title: Patatas
+description: Serfruit desarrolla soluciones de automatización para los mayores productores nacionales de patata, con robot de paletizado de sacos de patatas de 5 a 25 kg
+image: /images/sectores/pagina-portada-sector-patatas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-patatas-02.jpg
+sectorGroup: Hortofrutícola
 order: 1
 ---
 

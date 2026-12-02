@@ -1,10 +1,10 @@
 ---
-title: "Pomme de terre - Serfruit"
-description: "Pomme de terre - Serfruit"
-groupId: "patatas"
-image: "/images/sectores/pagina-portada-sector-patatas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-patatas-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: patatas
+title: Pomme de terre - Serfruit
+description: Pomme de terre - Serfruit
+image: /images/sectores/pagina-portada-sector-patatas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-patatas-02.jpg
+sectorGroup: Fruits et légumes
 order: 1
 ---
 
