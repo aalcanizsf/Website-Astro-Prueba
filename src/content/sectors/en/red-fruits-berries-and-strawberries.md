@@ -1,10 +1,10 @@
 ---
-title: "Red fruits, berries and strawberries - Serfruit"
-description: "Red fruits, berries and strawberries - Serfruit"
-groupId: "frutos-rojos-berries-y-fresas-2"
-image: "/images/sectores/pagina-portada-sector-fresas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-fresas-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: frutos-rojos-berries-y-fresas-2
+title: Red fruits, berries and strawberries - Serfruit
+description: Red fruits, berries and strawberries - Serfruit
+image: /images/sectores/pagina-portada-sector-fresas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-fresas-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 10
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Fruits rouges, baies et fraises - Serfruit"
-description: "Fruits rouges, baies et fraises - Serfruit"
-groupId: "frutos-rojos-berries-y-fresas-2"
-image: "/images/sectores/pagina-portada-sector-fresas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-fresas-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: frutos-rojos-berries-y-fresas-2
+title: Fruits rouges, baies et fraises - Serfruit
+description: Fruits rouges, baies et fraises - Serfruit
+image: /images/sectores/pagina-portada-sector-fresas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-fresas-02.jpg
+sectorGroup: Fruits et légumes
 order: 10
 ---
 

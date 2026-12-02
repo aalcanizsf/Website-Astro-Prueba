@@ -1,10 +1,10 @@
 ---
-title: "Frutos rojos, berries y fresas. Automatización"
-description: "En Serfruit hemos desarrollado soluciones propias para la automatización de procesos aplicados a los frutos rojos, berries y fresas."
-groupId: "frutos-rojos-berries-y-fresas-2"
-image: "/images/sectores/pagina-portada-sector-fresas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-fresas-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: frutos-rojos-berries-y-fresas-2
+title: Frutos rojos, berries y fresas
+description: En Serfruit hemos desarrollado soluciones propias para la automatización de procesos aplicados a los frutos rojos, berries y fresas.
+image: /images/sectores/pagina-portada-sector-fresas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-fresas-02.jpg
+sectorGroup: Hortofrutícola
 order: 3
 ---
 
