@@ -1,10 +1,10 @@
 ---
-title: "Orange - Serfruit"
-description: "Orange - Serfruit"
-groupId: "naranja"
-image: "/images/sectores/pagina-portada-sector-naranja-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-naranja-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: naranja
+title: Orange - Serfruit
+description: Orange - Serfruit
+image: /images/sectores/pagina-portada-sector-naranja-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-naranja-02.jpg
+sectorGroup: Fruits et légumes
 order: 18
 ---
 

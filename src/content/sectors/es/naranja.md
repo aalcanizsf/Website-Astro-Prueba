@@ -1,10 +1,10 @@
 ---
-title: "Naranja. Soluciones de automatización"
-description: "Entre nuestras soluciones de automatización para la naranja destaca la encajadora de mallas con robot, con una capacidad de producción de 240 cajas/hora."
-groupId: "naranja"
-image: "/images/sectores/pagina-portada-sector-naranja-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-naranja-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: naranja
+title: Naranja
+description: Entre nuestras soluciones de automatización para la naranja destaca la encajadora de mallas con robot, con una capacidad de producción de 240 cajas/hora.
+image: /images/sectores/pagina-portada-sector-naranja-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-naranja-02.jpg
+sectorGroup: Hortofrutícola
 order: 19
 ---
 
