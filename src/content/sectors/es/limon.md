@@ -1,10 +1,10 @@
 ---
-title: "Limón. Soluciones de automatización"
-description: "Serfruit fue la empresa pionera en el diseño de una máquina encajadora de mallas para el limón, los robot actuales cuentan las celdas de encajado."
-groupId: "limon"
-image: "/images/sectores/pagina-portada-sector-limon-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-limon-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: limon
+title: Limón
+description: Serfruit fue la empresa pionera en el diseño de una máquina encajadora de mallas para el limón, los robot actuales cuentan las celdas de encajado.
+image: /images/sectores/pagina-portada-sector-limon-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-limon-02.jpg
+sectorGroup: Hortofrutícola
 order: 20
 ---
 

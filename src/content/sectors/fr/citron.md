@@ -1,10 +1,10 @@
 ---
-title: "Citron - Serfruit"
-description: "Citron - Serfruit"
-groupId: "limon"
-image: "/images/sectores/pagina-portada-sector-limon-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-limon-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: limon
+title: Citron - Serfruit
+description: Citron - Serfruit
+image: /images/sectores/pagina-portada-sector-limon-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-limon-02.jpg
+sectorGroup: Fruits et légumes
 order: 20
 ---
 

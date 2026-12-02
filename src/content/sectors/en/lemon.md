@@ -1,10 +1,10 @@
 ---
-title: "Lemon - Serfruit"
-description: "Lemon - Serfruit"
-groupId: "limon"
-image: "/images/sectores/pagina-portada-sector-limon-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-limon-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: limon
+title: Lemon - Serfruit
+description: Lemon - Serfruit
+image: /images/sectores/pagina-portada-sector-limon-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-limon-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 18
 ---
 
