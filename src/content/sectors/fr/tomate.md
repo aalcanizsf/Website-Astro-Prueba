@@ -1,10 +1,10 @@
 ---
-title: "Tomate - Serfruit"
-description: "Tomate - Serfruit"
-groupId: "tomate"
-image: "/images/sectores/pagina-portada-sector-tomate-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-tomate-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: tomate
+title: Tomate - Serfruit
+description: Tomate - Serfruit
+image: /images/sectores/pagina-portada-sector-tomate-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-tomate-02.jpg
+sectorGroup: Fruits et légumes
 order: 8
 ---
 

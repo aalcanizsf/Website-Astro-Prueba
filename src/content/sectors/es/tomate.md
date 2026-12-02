@@ -1,10 +1,10 @@
 ---
-title: "Tomate. Soluciones de automatización"
-description: "Los mayores productores europeos y el líder mundial de tomate cherry han optado por nuestras soluciones de automatización, con un sistema de calidad interna"
-groupId: "tomate"
-image: "/images/sectores/pagina-portada-sector-tomate-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-tomate-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: tomate
+title: Tomate
+description: Los mayores productores europeos y el líder mundial de tomate cherry han optado por nuestras soluciones de automatización, con un sistema de calidad interna
+image: /images/sectores/pagina-portada-sector-tomate-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-tomate-02.jpg
+sectorGroup: Hortofrutícola
 order: 10
 ---
 
