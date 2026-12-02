@@ -1,10 +1,10 @@
 ---
-title: "Prune - Serfruit"
-description: "Prune - Serfruit"
-groupId: "ciruela"
-image: "/images/sectores/pagina-portada-sector-ciruela-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-ciruela-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: ciruela
+title: Prune - Serfruit
+description: Prune - Serfruit
+image: /images/sectores/pagina-portada-sector-ciruela-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-ciruela-02.jpg
+sectorGroup: Fruits et légumes
 order: 15
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Plum - Serfruit"
-description: "Plum - Serfruit"
-groupId: "ciruela"
-image: "/images/sectores/pagina-portada-sector-ciruela-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-ciruela-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: ciruela
+title: Plum - Serfruit
+description: Plum - Serfruit
+image: /images/sectores/pagina-portada-sector-ciruela-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-ciruela-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 15
 ---
 

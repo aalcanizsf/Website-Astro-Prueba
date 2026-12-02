@@ -1,10 +1,10 @@
 ---
-title: "Ciruela. Soluciones de automatización"
-description: "Nuestras soluciones de automatización tienen en cuenta la óptima conversación de la ciruela, fruta que tiene una vida muy corta, para evitar mermas."
-groupId: "ciruela"
-image: "/images/sectores/pagina-portada-sector-ciruela-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-ciruela-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: ciruela
+title: Ciruela
+description: Nuestras soluciones de automatización tienen en cuenta la óptima conversación de la ciruela, fruta que tiene una vida muy corta, para evitar mermas.
+image: /images/sectores/pagina-portada-sector-ciruela-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-ciruela-02.jpg
+sectorGroup: Hortofrutícola
 order: 15
 ---
 
