@@ -1,10 +1,10 @@
 ---
-title: "4e Gamme - Serfruit"
-description: "4e Gamme - Serfruit"
-groupId: "cuarta-gama"
-image: "/images/sectores/pagina-portada-sector-cuarta-gama-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-cuarta-gama-02.jpg"
-sectorGroup: "Secteur agroalimentaire"
+groupId: cuarta-gama
+title: 4e Gamme - Serfruit
+description: 4e Gamme - Serfruit
+image: /images/sectores/pagina-portada-sector-cuarta-gama-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-cuarta-gama-02.jpg
+sectorGroup: Secteur agroalimentaire
 order: 22
 ---
 

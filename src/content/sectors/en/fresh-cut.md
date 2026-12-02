@@ -1,10 +1,10 @@
 ---
-title: "Fresh-cut - Serfruit"
-description: "Fresh-cut - Serfruit"
-groupId: "cuarta-gama"
-image: "/images/sectores/pagina-portada-sector-cuarta-gama-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-cuarta-gama-02.jpg"
-sectorGroup: "Food"
+groupId: cuarta-gama
+title: Fresh-cut - Serfruit
+description: Fresh-cut - Serfruit
+image: /images/sectores/pagina-portada-sector-cuarta-gama-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-cuarta-gama-02.jpg
+sectorGroup: Food
 order: 22
 ---
 
