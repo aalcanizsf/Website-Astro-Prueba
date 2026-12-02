@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import LogoMarquee from '../../../components/LogoMarquee.astro';
+import FeaturedClients from '../../../components/FeaturedClients.astro';
 import { clientsFromKeys, getClients } from '../../../lib/clients';
 import { isLang, localePath, navPath, useTranslations } from '../../../i18n/utils';
 
@@ -113,6 +113,10 @@ const related = relatedEntries
       <Content />
     </article>
 
+    {kind === 'sector' && featuredClients.length > 0 && (
+      <FeaturedClients clients={featuredClients} title={clientsTitle} lang={lang} class="mt-16" />
+    )}
+
     <div class="mt-16 border-t border-slate-200 pt-8">
       <a
         href={kind === 'sector' ? navPath(lang, 'sectores') : localePath(lang, 'project')}
@@ -148,14 +152,10 @@ const related = relatedEntries
       )
     }
   </div>
-  {featuredClients.length > 0 && (
-    <section class="border-t border-slate-200 bg-white py-20 sm:py-24" aria-labelledby="featured-clients-title">
-      <div class="mx-auto max-w-[1200px] px-4 sm:px-6">
-        <p class="eyebrow mb-4">{t('nav.clientes')}</p>
-        <h2 id="featured-clients-title" class="section-heading">{clientsTitle}</h2>
-        <LogoMarquee logos={featuredClients} label={clientsTitle} prevLabel={t('clients.prev')} nextLabel={t('clients.next')} />
-      </div>
-    </section>
+  {kind === 'project' && featuredClients.length > 0 && (
+    <div class="border-t border-slate-200 bg-white py-20 sm:py-24">
+      <FeaturedClients clients={featuredClients} title={clientsTitle} lang={lang} class="mx-auto max-w-[1200px] px-4 sm:px-6" />
+    </div>
   )}
 </BaseLayout>
 
