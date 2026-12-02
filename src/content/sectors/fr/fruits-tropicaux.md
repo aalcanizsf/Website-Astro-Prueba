@@ -1,10 +1,10 @@
 ---
-title: "Fruits tropicaux - Serfruit"
-description: "Fruits tropicaux - Serfruit"
-groupId: "fruta-tropical"
-image: "/images/sectores/pagina-portada-sector-fruta-tropical-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-fruta-tropical-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: fruta-tropical
+title: Fruits tropicaux - Serfruit
+description: Fruits tropicaux - Serfruit
+image: /images/sectores/pagina-portada-sector-fruta-tropical-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-fruta-tropical-02.jpg
+sectorGroup: Fruits et légumes
 order: 14
 ---
 

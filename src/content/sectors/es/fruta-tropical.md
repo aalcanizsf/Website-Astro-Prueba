@@ -1,10 +1,10 @@
 ---
-title: "Fruta tropical. Soluciones de automatización"
-description: "Serfruit cuenta un novedoso sistema de calibración para la fruta tropical que se ha aplicado con éxito al mango, aguacate, kiwi o papaya, entre otros"
-groupId: "fruta-tropical"
-image: "/images/sectores/pagina-portada-sector-fruta-tropical-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-fruta-tropical-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: fruta-tropical
+title: Fruta tropical
+description: Serfruit cuenta un novedoso sistema de calibración para la fruta tropical que se ha aplicado con éxito al mango, aguacate, kiwi o papaya, entre otros
+image: /images/sectores/pagina-portada-sector-fruta-tropical-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-fruta-tropical-02.jpg
+sectorGroup: Hortofrutícola
 order: 4
 ---
 
