@@ -1,10 +1,10 @@
 ---
-title: "Cucumber - Serfruit"
-description: "Cucumber - Serfruit"
-groupId: "pepino"
-image: "/images/sectores/pagina-portada-sector-pepino-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-pepino-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: pepino
+title: Cucumber - Serfruit
+description: Cucumber - Serfruit
+image: /images/sectores/pagina-portada-sector-pepino-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-pepino-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 7
 ---
 

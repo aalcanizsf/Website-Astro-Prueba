@@ -1,10 +1,10 @@
 ---
-title: "Pepino. Soluciones de automatización"
-description: "Nuestras soluciones de automatización en el procesado de pepino permiten a nuestros clientes maximizar su producción, gracias a innovadoras soluciones."
-groupId: "pepino"
-image: "/images/sectores/pagina-portada-sector-pepino-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-pepino-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: pepino
+title: Pepino
+description: Nuestras soluciones de automatización en el procesado de pepino permiten a nuestros clientes maximizar su producción, gracias a innovadoras soluciones.
+image: /images/sectores/pagina-portada-sector-pepino-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-pepino-02.jpg
+sectorGroup: Hortofrutícola
 order: 9
 ---
 

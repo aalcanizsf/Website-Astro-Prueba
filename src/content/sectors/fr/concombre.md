@@ -1,10 +1,10 @@
 ---
-title: "Concombre - Serfruit"
-description: "Concombre - Serfruit"
-groupId: "pepino"
-image: "/images/sectores/pagina-portada-sector-pepino-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-pepino-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: pepino
+title: Concombre - Serfruit
+description: Concombre - Serfruit
+image: /images/sectores/pagina-portada-sector-pepino-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-pepino-02.jpg
+sectorGroup: Fruits et légumes
 order: 7
 ---
 
