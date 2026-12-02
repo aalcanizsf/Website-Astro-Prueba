@@ -1,10 +1,10 @@
 ---
-title: "Procesos automatizados para el sector de bebidas"
-description: "Serfruit cuenta con soluciones para el procesado de bebidas; además de botes y botellas de pequeña capacidad, también da respuesta a grandes recipientes."
-groupId: "bebidas"
-image: "/images/sectores/pagina-portada-sector-bebidas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-bebidas-02.jpg"
-sectorGroup: "Alimentario"
+groupId: bebidas
+title: Sector de bebidas
+description: Serfruit cuenta con soluciones para el procesado de bebidas; además de botes y botellas de pequeña capacidad, también da respuesta a grandes recipientes.
+image: /images/sectores/pagina-portada-sector-bebidas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-bebidas-02.jpg
+sectorGroup: Alimentario
 order: 21
 ---
 

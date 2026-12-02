@@ -1,10 +1,10 @@
 ---
-title: "Boissons - Serfruit"
-description: "Boissons - Serfruit"
-groupId: "bebidas"
-image: "/images/sectores/pagina-portada-sector-bebidas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-bebidas-02.jpg"
-sectorGroup: "Secteur agroalimentaire"
+groupId: bebidas
+title: Boissons - Serfruit
+description: Boissons - Serfruit
+image: /images/sectores/pagina-portada-sector-bebidas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-bebidas-02.jpg
+sectorGroup: Secteur agroalimentaire
 order: 27
 ---
 

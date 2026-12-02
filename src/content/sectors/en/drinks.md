@@ -1,10 +1,10 @@
 ---
-title: "Drinks - Serfruit"
-description: "Drinks - Serfruit"
-groupId: "bebidas"
-image: "/images/sectores/pagina-portada-sector-bebidas-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-bebidas-02.jpg"
-sectorGroup: "Food"
+groupId: bebidas
+title: Drinks - Serfruit
+description: Drinks - Serfruit
+image: /images/sectores/pagina-portada-sector-bebidas-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-bebidas-02.jpg
+sectorGroup: Food
 order: 27
 ---
 
