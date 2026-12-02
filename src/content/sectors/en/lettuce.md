@@ -1,10 +1,10 @@
 ---
-title: "Lettuce - Serfruit"
-description: "Lettuce - Serfruit"
-groupId: "lechuga"
-image: "/images/sectores/pagina-portada-sector-lechuga-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-lechuga-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: lechuga
+title: Lettuce - Serfruit
+description: Lettuce - Serfruit
+image: /images/sectores/pagina-portada-sector-lechuga-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-lechuga-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 9
 ---
 

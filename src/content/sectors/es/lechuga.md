@@ -1,10 +1,10 @@
 ---
-title: "Lechuga. Soluciones de automatización"
-description: "Serfruit es líder absoluto en la automatización del procesado integral de la lechuga. El 99% de las empresas de lechuga utiliza nuestras soluciones."
-groupId: "lechuga"
-image: "/images/sectores/pagina-portada-sector-lechuga-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-lechuga-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: lechuga
+title: Lechuga
+description: Serfruit es líder absoluto en la automatización del procesado integral de la lechuga. El 99% de las empresas de lechuga utiliza nuestras soluciones.
+image: /images/sectores/pagina-portada-sector-lechuga-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-lechuga-02.jpg
+sectorGroup: Hortofrutícola
 order: 11
 ---
 

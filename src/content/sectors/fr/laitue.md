@@ -1,10 +1,10 @@
 ---
-title: "Laitue - Serfruit"
-description: "Laitue - Serfruit"
-groupId: "lechuga"
-image: "/images/sectores/pagina-portada-sector-lechuga-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-lechuga-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: lechuga
+title: Laitue - Serfruit
+description: Laitue - Serfruit
+image: /images/sectores/pagina-portada-sector-lechuga-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-lechuga-02.jpg
+sectorGroup: Fruits et légumes
 order: 9
 ---
 
