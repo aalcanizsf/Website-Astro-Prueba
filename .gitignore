@@ -5,5 +5,5 @@ dist/
 .env.*
 !.env.example
 .DS_Store
-prototipos/
+/documentos-referencia/
 scripts/migration-report.json

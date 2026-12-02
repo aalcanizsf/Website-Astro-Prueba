@@ -8,6 +8,16 @@ No hay tests, lint ni CI: `npm run check` y `npm run build` son la única
 verificación. El despliegue de producción (Gitea + servidor alquilado) está
 pendiente; mientras tanto se trabaja con GitHub y Netlify.
 
+## Material de referencia
+
+- `documentos-referencia/` es una carpeta local ignorada por Git. Consulta sus
+  documentos (por ejemplo, `POLITICA DE COOKIES.docx`) para redactar o revisar
+  textos legales y similares. No subas los originales al repositorio ni a
+  `public/`. En un clon o worktree nuevo, consulta la copia local si la necesitas.
+- `prototipos/` sí se versiona. Guarda ahí capturas, fotos y bocetos de diseño;
+  al modificar la UI de una sección, consulta sus prototipos como referencia.
+  Los prototipos no se publican como imágenes de la web.
+
 ## Modo de trabajo actual (temporal): GitHub + Netlify
 
 Sirve para probar Sveltia de punta a punta antes del go-live. **No es la
