@@ -1,10 +1,10 @@
 ---
-title: "Céleri/poireau - Serfruit"
-description: "Céleri/poireau - Serfruit"
-groupId: "apio-y-puerro"
-image: "/images/sectores/pagina-portada-sector-apio-puerro-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-apio-puerro-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: apio-y-puerro
+title: Céleri/poireau - Serfruit
+description: Céleri/poireau - Serfruit
+image: /images/sectores/pagina-portada-sector-apio-puerro-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-apio-puerro-02.jpg
+sectorGroup: Fruits et légumes
 order: 3
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Apio y puerro. Soluciones de automatización"
-description: "Serfruit ha automatizado las instalaciones de los mayores productores nacionales de apio y puerro, desarrollando proyectos para producto en flow-pack y bandejas de confección de mix de verduras."
-groupId: "apio-y-puerro"
-image: "/images/sectores/pagina-portada-sector-apio-puerro-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-apio-puerro-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: apio-y-puerro
+title: Apio y puerro
+description: Serfruit ha automatizado las instalaciones de los mayores productores nacionales de apio y puerro, desarrollando proyectos para producto en flow-pack y bandejas de confección de mix de verduras.
+image: /images/sectores/pagina-portada-sector-apio-puerro-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-apio-puerro-02.jpg
+sectorGroup: Hortofrutícola
 order: 5
 ---
 

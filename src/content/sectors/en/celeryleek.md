@@ -1,10 +1,10 @@
 ---
-title: "Celery/leek - Serfruit"
-description: "Celery/leek - Serfruit"
-groupId: "apio-y-puerro"
-image: "/images/sectores/pagina-portada-sector-apio-puerro-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-apio-puerro-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: apio-y-puerro
+title: Celery/leek - Serfruit
+description: Celery/leek - Serfruit
+image: /images/sectores/pagina-portada-sector-apio-puerro-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-apio-puerro-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 3
 ---
 
