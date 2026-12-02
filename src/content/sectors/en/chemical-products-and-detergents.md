@@ -1,10 +1,10 @@
 ---
-title: "Chemical products and detergents - Serfruit"
-description: "Chemical products and detergents - Serfruit"
-groupId: "productos-quimicos-y-detergentes"
-image: "/images/sectores/pagina-portada-sector-productos-quimicos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-productos-quimicos-02.jpg"
-sectorGroup: "Non-Food"
+groupId: productos-quimicos-y-detergentes
+title: Chemical products and detergents - Serfruit
+description: Chemical products and detergents - Serfruit
+image: /images/sectores/pagina-portada-sector-productos-quimicos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-productos-quimicos-02.jpg
+sectorGroup: Non-Food
 order: 32
 ---
 

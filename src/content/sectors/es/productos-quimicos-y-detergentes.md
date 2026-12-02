@@ -1,10 +1,10 @@
 ---
-title: "Productos químicos y detergentes. Automatización"
-description: "Nuestra experiencia en automatización de producto fresco envasado, conservas, aceites o bebidas se aplicar perfectamente a productos químicos y detergentes."
-groupId: "productos-quimicos-y-detergentes"
-image: "/images/sectores/pagina-portada-sector-productos-quimicos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-productos-quimicos-02.jpg"
-sectorGroup: "No alimentario"
+groupId: productos-quimicos-y-detergentes
+title: Productos químicos y detergentes
+description: Nuestra experiencia en automatización de producto fresco envasado, conservas, aceites o bebidas se aplicar perfectamente a productos químicos y detergentes.
+image: /images/sectores/pagina-portada-sector-productos-quimicos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-productos-quimicos-02.jpg
+sectorGroup: No alimentario
 order: 31
 ---
 

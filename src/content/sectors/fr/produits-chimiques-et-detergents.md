@@ -1,10 +1,10 @@
 ---
-title: "Produits chimiques et détergents - Serfruit"
-description: "Produits chimiques et détergents - Serfruit"
-groupId: "productos-quimicos-y-detergentes"
-image: "/images/sectores/pagina-portada-sector-productos-quimicos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-productos-quimicos-02.jpg"
-sectorGroup: "Secteur non alimentaire"
+groupId: productos-quimicos-y-detergentes
+title: Produits chimiques et détergents - Serfruit
+description: Produits chimiques et détergents - Serfruit
+image: /images/sectores/pagina-portada-sector-productos-quimicos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-productos-quimicos-02.jpg
+sectorGroup: Secteur non alimentaire
 order: 32
 ---
 
