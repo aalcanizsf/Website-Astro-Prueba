@@ -1,10 +1,10 @@
 ---
-title: "Cárnico y avícola. Soluciones de automatización"
-description: "Serfruit ha aplicado su amplia experiencia en automatización de procesos a la logística interna de cajas de instalaciones de producto cárnico y avícola."
-groupId: "carnico-y-avicola"
-image: "/images/sectores/pagina-portada-sector-carne-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-carne-02.jpg"
-sectorGroup: "Alimentario"
+groupId: carnico-y-avicola
+title: Cárnico y avícola
+description: Serfruit ha aplicado su amplia experiencia en automatización de procesos a la logística interna de cajas de instalaciones de producto cárnico y avícola.
+image: /images/sectores/pagina-portada-sector-carne-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-carne-02.jpg
+sectorGroup: Alimentario
 order: 25
 ---
 

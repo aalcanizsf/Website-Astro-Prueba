@@ -1,10 +1,10 @@
 ---
-title: "Meat and Poultry - Serfruit"
-description: "Meat and Poultry - Serfruit"
-groupId: "carnico-y-avicola"
-image: "/images/sectores/pagina-portada-sector-carne-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-carne-02.jpg"
-sectorGroup: "Food"
+groupId: carnico-y-avicola
+title: Meat and Poultry - Serfruit
+description: Meat and Poultry - Serfruit
+image: /images/sectores/pagina-portada-sector-carne-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-carne-02.jpg
+sectorGroup: Food
 order: 29
 ---
 

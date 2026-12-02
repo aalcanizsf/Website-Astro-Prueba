@@ -1,10 +1,10 @@
 ---
-title: "Viande et volaille - Serfruit"
-description: "Viande et volaille - Serfruit"
-groupId: "carnico-y-avicola"
-image: "/images/sectores/pagina-portada-sector-carne-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-carne-02.jpg"
-sectorGroup: "Secteur agroalimentaire"
+groupId: carnico-y-avicola
+title: Viande et volaille - Serfruit
+description: Viande et volaille - Serfruit
+image: /images/sectores/pagina-portada-sector-carne-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-carne-02.jpg
+sectorGroup: Secteur agroalimentaire
 order: 29
 ---
 
