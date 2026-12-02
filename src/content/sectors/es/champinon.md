@@ -1,10 +1,10 @@
 ---
-title: "Champiñón. Soluciones de automatización"
-description: "Serfruit ha desarrollado los procesos de automatización, para producto fresco como en cuarta gama, de las empresas líderes del sector del champiñón."
-groupId: "champinon"
-image: "/images/sectores/pagina-portada-sector-champinon-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-champinon-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: champinon
+title: Champiñón
+description: Serfruit ha desarrollado los procesos de automatización, para producto fresco como en cuarta gama, de las empresas líderes del sector del champiñón.
+image: /images/sectores/pagina-portada-sector-champinon-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-champinon-02.jpg
+sectorGroup: Hortofrutícola
 order: 2
 ---
 

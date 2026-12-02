@@ -1,10 +1,10 @@
 ---
-title: "Champignons - Serfruit"
-description: "Champignons - Serfruit"
-groupId: "champinon"
-image: "/images/sectores/pagina-portada-sector-champinon-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-champinon-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: champinon
+title: Champignons - Serfruit
+description: Champignons - Serfruit
+image: /images/sectores/pagina-portada-sector-champinon-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-champinon-02.jpg
+sectorGroup: Fruits et légumes
 order: 2
 ---
 

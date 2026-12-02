@@ -1,10 +1,10 @@
 ---
-title: "Mushrooms - Serfruit"
-description: "Mushrooms - Serfruit"
-groupId: "champinon"
-image: "/images/sectores/pagina-portada-sector-champinon-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-champinon-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: champinon
+title: Mushrooms - Serfruit
+description: Mushrooms - Serfruit
+image: /images/sectores/pagina-portada-sector-champinon-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-champinon-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 1
 ---
 
