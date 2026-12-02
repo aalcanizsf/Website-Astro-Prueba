@@ -1,12 +1,12 @@
 ---
-title: "Legal notice - Serfruit"
-description: "Legal notice - Serfruit"
-groupId: "aviso-legal"
+groupId: aviso-legal
+title: Legal notice - Serfruit
+description: Legal notice - Serfruit
 ---
 
 ## Legal notice
 
-*In accordance with the provisions of Spanish Law 34/2002 of 11 July on Information Society Services and Electronic Commerce, the following information is provided:*
+_In accordance with the provisions of Spanish Law 34/2002 of 11 July on Information Society Services and Electronic Commerce, the following information is provided:_
 
 **IDENTIFYING DETAILS**
 
@@ -16,13 +16,13 @@ You may contact the Owner through any of the following means:
 
 **Telephone**: 963901314
 
-**Contact email:** contabilidad@serfruit.com
+**Contact email:** protecciondedatos@serfruit.com
 
 **USERS**
 
 By means of this document, we make you aware of the terms and conditions governing access to and use of the websites and mobile applications owned by the Owner, as well as the services and content associated with such websites and applications (hereinafter also the site(s) or the websites and mobile applications).
 
-Access to or use of any website and/or application of the Owner by any interested party implies that the interested party acquires the status of “*user*” and, with that status, a series of rights and obligations.
+Access to or use of any website and/or application of the Owner by any interested party implies that the interested party acquires the status of “_user_” and, with that status, a series of rights and obligations.
 
 **It is your responsibility to access the legal terms published on this website and read them carefully, as well as the privacy policy, cookies policy, or, where applicable, the terms of sale. We recommend:**
 
@@ -31,7 +31,7 @@ Access to or use of any website and/or application of the Owner by any intereste
 
 **USE OF THE PORTAL**
 
-This website provides access to a wide range of information, services, programmes or data (hereinafter, the “*content*”) on the Internet belonging to the Owner or its licensors, to which the User may have access.
+This website provides access to a wide range of information, services, programmes or data (hereinafter, the “_content_”) on the Internet belonging to the Owner or its licensors, to which the User may have access.
 
 The User assumes responsibility for the use of the portal. Such responsibility extends to any registration that may be required to access certain services or content. In such registration, the User will be responsible for providing truthful and lawful information. As a result of this registration, the User may be provided with a password, for which they will be responsible, undertaking to use it diligently and confidentially.
 
@@ -97,10 +97,10 @@ This website directs its services to users over 18 years of age. Minors under th
 
 **SECURITY MEASURES – SSL**
 
-The Owner has contracted an **SSL** (“*Secure Sockets Layer*”) certificate for its website.
+The Owner has contracted an **SSL** (“_Secure Sockets Layer_”) certificate for its website.
 
 An SSL certificate helps protect all personal and confidential information that may be handled on a website, regardless of the information being transmitted, for example from any contact forms on the website to the server, or data entered to subscribe to newsletters or access protected areas, etc.
 
 The website address will appear in green, activating the “https” protocol, which enables secure connections from a web server to the user’s browser.
 
-Last reviewed: 7 October 2021
+Last reviewed: 7 October 2026
