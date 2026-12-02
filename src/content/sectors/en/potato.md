@@ -5,6 +5,7 @@ description: Potato - Serfruit
 image: /images/sectores/pagina-portada-sector-patatas-01.jpg
 cardImage: /images/sectores/pagina-tarjeta-sector-patatas-02.jpg
 sectorGroup: Fruit and vegetable sector
+featuredClients: [patatas-melendez, patatas-gomez, patatas-beltran, patatas-aguilar]
 order: 2
 ---
 

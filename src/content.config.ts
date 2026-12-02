@@ -21,10 +21,16 @@ const pages = defineCollection({
   }),
 });
 
+const clientCarousel = {
+  featuredClients: z.array(z.string()).default([]),
+  clientsTitle: z.string().optional(),
+};
+
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
   schema: z.object({
     ...shared,
+    ...clientCarousel,
     category: z.string().optional(),
   }),
 });
@@ -41,6 +47,7 @@ const sectors = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/sectors' }),
   schema: z.object({
     ...shared,
+    ...clientCarousel,
     groupId: z.string(),
     /** Miniatura de la rejilla de sectores; `image` es la cabecera de la ficha. */
     cardImage: z.string(),

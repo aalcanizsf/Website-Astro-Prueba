@@ -2,6 +2,8 @@
 import { getCollection, render } from 'astro:content';
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LogoMarquee from '../../../components/LogoMarquee.astro';
+import { clientsFromKeys, getClients } from '../../../lib/clients';
 import { isLang, localePath, navPath, useTranslations } from '../../../i18n/utils';
 
 export async function getStaticPaths() {
@@ -24,6 +26,10 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { entry, kind, lang } = Astro.props;
 const project = entry;
 const t = useTranslations(lang);
+const featuredClients = entry.data.featuredClients.length
+  ? clientsFromKeys(await getClients(), entry.data.featuredClients)
+  : [];
+const clientsTitle = entry.data.clientsTitle?.trim() || t('clients.featuredTitle');
 const { Content } = await render(entry);
 
 const galleryImages = [...new Set(
@@ -142,6 +148,15 @@ const related = relatedEntries
       )
     }
   </div>
+  {featuredClients.length > 0 && (
+    <section class="border-t border-slate-200 bg-white py-20 sm:py-24" aria-labelledby="featured-clients-title">
+      <div class="mx-auto max-w-[1200px] px-4 sm:px-6">
+        <p class="eyebrow mb-4">{t('nav.clientes')}</p>
+        <h2 id="featured-clients-title" class="section-heading">{clientsTitle}</h2>
+        <LogoMarquee logos={featuredClients} label={clientsTitle} prevLabel={t('clients.prev')} nextLabel={t('clients.next')} />
+      </div>
+    </section>
+  )}
 </BaseLayout>
 
 <style>

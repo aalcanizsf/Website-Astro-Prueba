@@ -117,9 +117,11 @@ collections:
     table_columns:
       - _summary
       - '{{locales}}'
+      - featuredClients
     sortable_fields: [title]
     view_filters:
       - { label: Sin imagen, field: image, empty: true }
+      - { label: Sin clientes destacados, field: featuredClients, empty: true }
     bulk_edit:
       fields: [title]
     fields:
@@ -127,6 +129,8 @@ collections:
       - { label: Título, name: title, widget: string, i18n: true, required: true }
       - { label: Descripción, name: description, widget: text, i18n: true, required: true }
       - { label: Imagen, name: image, widget: image, i18n: duplicate, required: false }
+      - { label: 'Título del bloque de clientes', name: clientsTitle, widget: string, required: false, i18n: true, hint: 'Si lo dejas vacío se muestra «Algunos de nuestros clientes» en el idioma de la ficha.' }
+      - { label: 'Clientes destacados', name: featuredClients, widget: relation, collection: clients, value_field: key, display_fields: [name], search_fields: [name], multiple: true, required: false, i18n: sync, hint: 'Elige los clientes en el orden del carrusel. La selección se comparte entre idiomas.' }
       - { label: Contenido, name: body, widget: markdown, i18n: true }
 
   - name: sectors
@@ -146,10 +150,12 @@ collections:
       - _summary
       - sectorGroup
       - order
+      - featuredClients
       - '{{locales}}'
     sortable_fields: [title, order, sectorGroup]
     view_filters:
       - { label: Sin miniatura, field: cardImage, empty: true }
+      - { label: Sin clientes destacados, field: featuredClients, empty: true }
     bulk_edit:
       fields: [order, sectorGroup]
     fields:
@@ -168,12 +174,15 @@ collections:
           - { label: Alimentario, value: 'Alimentario' }
           - { label: 'No alimentario', value: 'No alimentario' }
       - { label: Orden, name: order, widget: number, value_type: int, i18n: duplicate, required: true }
+      - { label: 'Título del bloque de clientes', name: clientsTitle, widget: string, required: false, i18n: true, hint: 'Si lo dejas vacío se muestra «Algunos de nuestros clientes» en el idioma de la ficha.' }
+      - { label: 'Clientes destacados', name: featuredClients, widget: relation, collection: clients, value_field: key, display_fields: [name], search_fields: [name], multiple: true, required: false, i18n: sync, hint: 'Elige los clientes en el orden del carrusel. La selección se comparte entre idiomas.' }
       - { label: Contenido, name: body, widget: markdown, i18n: true }
 
   - name: clients
     label: Clientes
     label_singular: Cliente
     folder: src/content/clients
+    identifier_field: name
     create: true
     # Sveltia busca .md por defecto: sin esto la colección aparece vacía.
     format: json

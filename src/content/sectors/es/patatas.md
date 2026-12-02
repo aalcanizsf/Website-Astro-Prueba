@@ -5,6 +5,7 @@ description: Serfruit desarrolla soluciones de automatización para los mayores 
 image: /images/sectores/pagina-portada-sector-patatas-01.jpg
 cardImage: /images/sectores/pagina-tarjeta-sector-patatas-02.jpg
 sectorGroup: Hortofrutícola
+featuredClients: [patatas-melendez, patatas-gomez, patatas-beltran, patatas-aguilar]
 order: 1
 ---
 

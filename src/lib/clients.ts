@@ -19,3 +19,14 @@ export function clientsForPage(clients: Client[]): Client[] {
 export function clientsForCarousel(clients: Client[]): Client[] {
   return clients.filter((client) => client.showInCarousel);
 }
+
+export function clientsFromKeys(clients: Client[], keys: string[]): Client[] {
+  const byKey = new Map(clients.map((client) => [client.key, client]));
+  const selected: Client[] = [];
+  for (const key of new Set(keys)) {
+    const client = byKey.get(key);
+    if (client) selected.push(client);
+    else console.warn(`Cliente destacado desconocido: ${key}`);
+  }
+  return selected;
+}
