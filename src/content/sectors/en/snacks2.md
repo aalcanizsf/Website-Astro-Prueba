@@ -1,10 +1,10 @@
 ---
-title: "Snacks - Serfruit"
-description: "Snacks - Serfruit"
-groupId: "snacks"
-image: "/images/sectores/pagina-portada-sector-snacks-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-snacks-02.jpg"
-sectorGroup: "Food"
+groupId: snacks
+title: Snacks - Serfruit
+description: Snacks - Serfruit
+image: /images/sectores/pagina-portada-sector-snacks-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-snacks-02.jpg
+sectorGroup: Food
 order: 24
 ---
 

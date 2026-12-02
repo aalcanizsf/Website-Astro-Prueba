@@ -1,10 +1,10 @@
 ---
-title: "Snacks. Soluciones de automatización"
-description: "Serfruit cuenta entre sus clientes con varias empresas en el top 5 de fabricantes de snacks para los que diseñamos soluciones de automatización específicas."
-groupId: "snacks"
-image: "/images/sectores/pagina-portada-sector-snacks-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-snacks-02.jpg"
-sectorGroup: "Alimentario"
+groupId: snacks
+title: Snacks
+description: Serfruit cuenta entre sus clientes con varias empresas en el top 5 de fabricantes de snacks para los que diseñamos soluciones de automatización específicas.
+image: /images/sectores/pagina-portada-sector-snacks-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-snacks-02.jpg
+sectorGroup: Alimentario
 order: 29
 ---
 
