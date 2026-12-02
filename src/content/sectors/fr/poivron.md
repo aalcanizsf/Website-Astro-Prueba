@@ -1,10 +1,10 @@
 ---
-title: "Poivron - Serfruit"
-description: "Poivron - Serfruit"
-groupId: "pimiento"
-image: "/images/sectores/pagina-portada-sector-pimientos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-pimientos-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: pimiento
+title: Poivron - Serfruit
+description: Poivron - Serfruit
+image: /images/sectores/pagina-portada-sector-pimientos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-pimientos-02.jpg
+sectorGroup: Fruits et légumes
 order: 6
 ---
 

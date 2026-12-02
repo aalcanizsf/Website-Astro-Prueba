@@ -1,10 +1,10 @@
 ---
-title: "Pimiento. Soluciones de automatización"
-description: "Nuestra experiencia en la automatización en el pimiento nos ha llevado a desarrollar un sistema de preparación de bandejas flow-pack de pimiento tricolor."
-groupId: "pimiento"
-image: "/images/sectores/pagina-portada-sector-pimientos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-pimientos-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: pimiento
+title: Pimiento
+description: Nuestra experiencia en la automatización en el pimiento nos ha llevado a desarrollar un sistema de preparación de bandejas flow-pack de pimiento tricolor.
+image: /images/sectores/pagina-portada-sector-pimientos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-pimientos-02.jpg
+sectorGroup: Hortofrutícola
 order: 8
 ---
 

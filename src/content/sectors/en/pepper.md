@@ -1,10 +1,10 @@
 ---
-title: "Pepper - Serfruit"
-description: "Pepper - Serfruit"
-groupId: "pimiento"
-image: "/images/sectores/pagina-portada-sector-pimientos-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-pimientos-02.jpg"
-sectorGroup: "Fruit and vegetable sector"
+groupId: pimiento
+title: Pepper - Serfruit
+description: Pepper - Serfruit
+image: /images/sectores/pagina-portada-sector-pimientos-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-pimientos-02.jpg
+sectorGroup: Fruit and vegetable sector
 order: 6
 ---
 
