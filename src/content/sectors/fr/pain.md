@@ -1,10 +1,10 @@
 ---
-title: "Pain - Serfruit"
-description: "Pain - Serfruit"
-groupId: "panaderia"
-image: "/images/sectores/pagina-portada-sector-panaderia-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-panaderia-02.jpg"
-sectorGroup: "Secteur agroalimentaire"
+groupId: panaderia
+title: Pain - Serfruit
+description: Pain - Serfruit
+image: /images/sectores/pagina-portada-sector-panaderia-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-panaderia-02.jpg
+sectorGroup: Secteur agroalimentaire
 order: 23
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Panadería. Soluciones de automatización"
-description: "La capacidad innovadora de Serfruit ha resultado crucial para que clientes referentes en el sector de la panadería nos confiaran sus proyectos de automatización."
-groupId: "panaderia"
-image: "/images/sectores/pagina-portada-sector-panaderia-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-panaderia-02.jpg"
-sectorGroup: "Alimentario"
+groupId: panaderia
+title: Panadería
+description: La capacidad innovadora de Serfruit ha resultado crucial para que clientes referentes en el sector de la panadería nos confiaran sus proyectos de automatización.
+image: /images/sectores/pagina-portada-sector-panaderia-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-panaderia-02.jpg
+sectorGroup: Alimentario
 order: 28
 ---
 

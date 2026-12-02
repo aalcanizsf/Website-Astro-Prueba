@@ -1,10 +1,10 @@
 ---
-title: "Bakery - Serfruit"
-description: "Bakery - Serfruit"
-groupId: "panaderia"
-image: "/images/sectores/pagina-portada-sector-panaderia-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-panaderia-02.jpg"
-sectorGroup: "Food"
+groupId: panaderia
+title: Bakery - Serfruit
+description: Bakery - Serfruit
+image: /images/sectores/pagina-portada-sector-panaderia-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-panaderia-02.jpg
+sectorGroup: Food
 order: 23
 ---
 
