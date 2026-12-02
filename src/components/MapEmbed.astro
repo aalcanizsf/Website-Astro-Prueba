@@ -33,6 +33,11 @@ const openUrl = `https://www.google.com/maps/search/?api=1&query=${lat}%2C${lng}
   </div>
 
   <div class="overflow-hidden border border-slate-200 bg-mist-50 shadow-sm">
+    <div id="map-notice" class="p-6">
+      <p>{t('contact.map.notice')}</p>
+      <button hidden id="load-map" class="btn-primary mt-3">{t('contact.map.load')}</button>
+    </div>
+    <template id="map-template">
     <iframe
       src={embedUrl}
       title={t('contact.map.title')}
@@ -43,5 +48,15 @@ const openUrl = `https://www.google.com/maps/search/?api=1&query=${lat}%2C${lng}
       allowfullscreen
       class="block h-[340px] w-full sm:h-[420px]"
     ></iframe>
+    </template>
   </div>
 </section>
+<script>
+  const button = document.querySelector<HTMLButtonElement>('#load-map')!;
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    const template = document.querySelector<HTMLTemplateElement>('#map-template')!;
+    document.querySelector('#map-notice')!.replaceWith(template.content);
+    template.parentElement?.querySelector('iframe')?.focus();
+  }, { once: true });
+</script>
