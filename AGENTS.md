@@ -2,11 +2,38 @@
 
 Clon estático de serfruit.com en Astro 7 + Tailwind 4 (es/en/fr), con mejoras
 (CMS, clientes y sectores separados, ajustes editables, 404 propia). Estado actual:
-la web pública sigue siendo la de WordPress; esta web nueva está construida pero
-**no se ha publicado nunca**. No hay tests, lint ni CI: `npm run check` y
-`npm run build` son la única verificación. Está previsto añadir Gitea Actions para
-publicar el sitio desde el panel de edición (ver «Panel de edición (CMS)»); hasta
-entonces esa automatización no existe.
+la web pública sigue siendo la de WordPress; esta web nueva está construida y
+**solo se ha publicado una versión de pruebas en Netlify**, para validar el CMS.
+No hay tests, lint ni CI: `npm run check` y `npm run build` son la única
+verificación. El despliegue de producción (Gitea + servidor alquilado) está
+pendiente; mientras tanto se trabaja con GitHub y Netlify.
+
+## Modo de trabajo actual (temporal): GitHub + Netlify
+
+Sirve para probar Sveltia de punta a punta antes del go-live. **No es la
+arquitectura final**: Gitea sigue siendo el destino (ver «Panel de edición»).
+
+- Repositorio: `github.com/aalcanizsf/Website-Astro-Prueba`, rama `main`.
+- Web de pruebas: `https://dev-serfruit.netlify.app` (redirige `/` a `/es/`).
+- Netlify está conectado al repo y **reconstruye en cada push a `main`**. Guardar
+  en `/admin/` → commit → deploy automático en ~1-2 min. No hay que copiar `dist/`
+  a mano ni hay Gitea Actions todavía.
+- Backend del CMS: `github` + OAuth de Netlify, con token personal como plan B.
+  `public/admin/config.yml` no lleva `base_url` (así usa `api.netlify.com/auth`).
+- La configuración OAuth vive en GitHub y Netlify, **nunca en el repo**:
+  1. GitHub → Settings → Developer settings → OAuth Apps: callback
+     `https://api.netlify.com/auth/done`; se copian Client ID y Client Secret.
+  2. Netlify → Project configuration → Security → OAuth → Install provider →
+     GitHub, y se pegan esas dos credenciales. No se guardan en el repositorio.
+  3. Netlify → Environment variables: `SITE_URL=https://dev-serfruit.netlify.app`
+     (si falta, el build usa `https://www.serfruit.com` para canonical/hreflang).
+- El OAuth de Netlify solo funciona en el dominio del sitio: en `localhost` se usa
+  «Work with Local Repository» o el token de GitHub. El token también permite
+  probar contra el repo real desde local.
+- Volver a Gitea es descomentar el bloque `backend` de Gitea en
+  `public/admin/config.yml`, borrar el de GitHub y restaurar `site_url`/
+  `display_url` a `https://www.serfruit.com`. Después, `npm run build`.
+
 
 ## Trabajo en paralelo (agentes)
 
@@ -37,11 +64,11 @@ integrarse. No ejecutes `npm run clone:serfruit` salvo que se pida explícitamen
   y enlaza a `https://formspree.io/login/`; no guarda la URL ni credenciales.
 - `dist/` es una carpeta generada por `npm run build` (no se edita ni se versiona).
   `npm run preview` sirve esa carpeta: tras cambiar `public/admin/**` hay que
-  reconstruir y recargar con Ctrl+Shift+R. Publicar la web = copiar `dist/` al
-  servidor; es una definición, no una rutina actual.
-- Estado actual: **sin despliegue de esta web**. El primer despliegue es el corte
-  que sustituye a WordPress. Después, el flujo normal es Guardar en `/admin/` →
-  commit → **Gitea Actions** (Node 22: `npm ci` → `npm run check` → `npm run build`)
+  reconstruir y recargar con Ctrl+Shift+R. En producción se publicará `dist/` en el
+  servidor alquilado; hoy Netlify lo genera y lo sirve por su cuenta.
+- Estado actual: **pruebas en Netlify** (`https://dev-serfruit.netlify.app`) sobre
+  el repo de GitHub. El despliegue definitivo sigue pendiente: Guardar en `/admin/`
+  → commit → **Gitea Actions** (Node 22: `npm ci` → `npm run check` → `npm run build`)
   → publicar `dist/` en el servidor alquilado (por FTP/SFTP o en local si el runner
   está ahí). `/` redirige a `/es/`.
 
@@ -92,18 +119,24 @@ integrarse. No ejecutes `npm run clone:serfruit` salvo que se pida explícitamen
 - **Sveltia CMS** (sucesor open source y gratuito de Netlify/Decap CMS), servido como
   SPA estática **dentro del mismo proyecto**, en `/admin/`.
 - No es un proyecto aparte, no es subdominio, no requiere servidor de aplicación ni BD.
-- Guardar = commit a **Gitea** (repo `serfruit/web-serfruit` en el servidor alquilado)
-  → (planificado) **Gitea Actions** con Node 22: `npm ci` → `npm run check` →
-  `npm run build` → publicar `dist/`. El sitio público sigue siendo 100% estático.
-- Sveltia autentica con **Gitea mediante PKCE** en el navegador: no hay servicio de
-  autenticación que mantener. Config compatible con Decap (`config.yml`). GitHub no
-  tiene PKCE implementado, por eso no se usa.
+- En el modo actual de pruebas, Guardar = commit a **GitHub**
+  (`aalcanizsf/Website-Astro-Prueba`) y Netlify reconstruye la web de pruebas.
+- Fase final: Guardar = commit a **Gitea** (repo `serfruit/web-serfruit` en el
+  servidor alquilado) → **Gitea Actions** con Node 22: `npm ci` →
+  `npm run check` → `npm run build` → publicar `dist/`. El sitio público sigue
+  siendo 100% estático.
+- En la fase final, Sveltia autentica con **Gitea mediante PKCE** en el navegador:
+  no hay servicio de autenticación que mantener. Config compatible con Decap
+  (`config.yml`). GitHub no tiene PKCE implementado; por eso en pruebas se usa el
+  OAuth de Netlify (authorization code flow), que exige Client Secret en Netlify.
 
 ### Cuentas, idiomas y publicación (decidido)
 
 - **Una cuenta de Gitea por editor**, con permiso *Write* en el repo. El
   administrador las crea y entrega las credenciales. No compartir una sola cuenta:
   se pierde la trazabilidad y un cambio de contraseña/2FA deja fuera a todos.
+  En el modo de pruebas se entra con la cuenta de GitHub de cada uno; el repo de
+  pruebas es `aalcanizsf/Website-Astro-Prueba`.
 - **Todos los editores publican directamente**: sin flujo editorial, sin borradores
   ni aprobación. Cualquier guardado se publica en ~1-2 min. Git es el historial y
   permite deshacer.
@@ -114,22 +147,26 @@ integrarse. No ejecutes `npm run clone:serfruit` salvo que se pida explícitamen
   mantiene sincronizada solo por compatibilidad con clones antiguos; no dispara
   el deploy.
 
-### ⚠️ Acceso al panel: OAuth real antes de publicar
+### ⚠️ Acceso al panel
 
-No hay ningún login falso ni contraseña de prueba en el repo: `public/admin/config.yml`
-usa `backend: gitea`, `auth_methods: [oauth]` y `app_id: EL_CLIENT_ID` (marcador, no
-una credencial). La demo local (`npm run demo`) usa la opción de Sveltia
-«Work with Local Repository»: el navegador edita un clon local que tú eliges, sin
-contactar con ningún servidor ni pedir login. Al ser una SPA estática, cualquier
-protección hecha solo en el navegador se puede saltar: **no publicar `/admin/`
-hasta sustituir `EL_CLIENT_ID` por el Client ID real y comprobar que Gitea pide
-login**. Ese paso sigue pendiente.
+No hay ningún login falso ni contraseña de prueba en el repo. `public/admin/config.yml`
+usa ahora `backend: github` con `auth_methods: [oauth, token]`:
+`oauth` es el botón de GitHub a través del OAuth de Netlify (Client ID y Secret se
+configuran en Netlify, no en el repo) y `token` permite pegar un token personal de
+GitHub como plan B. La demo local (`npm run demo`) usa «Work with Local Repository»:
+el navegador edita un clon local sin contactar con ningún servidor.
 
-El Client ID es el identificador público de la aplicación OAuth2 creada en Gitea;
-no es una credencial. La app se registra como *public client* (PKCE, sin Client
-Secret) con Redirect URI `https://www.serfruit.com/admin/` y su ID se copia en
-`backend.app_id` de `public/admin/config.yml`. No guardar Client Secret ni tokens
-en el repo. Tras cambiarlo: `npm run build` y Ctrl+Shift+R para probar el demo.
+Al ser una SPA estática, cualquier protección hecha solo en el navegador se puede
+saltar. En la web de pruebas `/admin/` lleva `noindex` y solo edita el repo de
+pruebas. **No abrir el CMS a editores reales hasta tener el OAuth de producción
+verificado** (GitHub/Netlify ahora, Gitea después).
+
+Fase final (Gitea): el bloque de `backend` está comentado en `config.yml`. Hay que
+crear en Gitea una aplicación OAuth2 **pública** (PKCE, sin Client Secret) con
+Redirect URI `https://www.serfruit.com/admin/` y copiar su Client ID —un
+identificador público, no una credencial— en `backend.app_id`. El Client Secret y
+los tokens nunca se guardan en el repositorio. Tras cambiarlo: `npm run build` y
+Ctrl+Shift+R.
 
 ### Experiencia de edición
 
@@ -137,7 +174,7 @@ en el repo. Tras cambiarlo: `npm run build` y Ctrl+Shift+R para probar el demo.
   Noticias, Ajustes del sitio, Guía rápida, Contacto · Formspree y Medios. Pestañas
   ES/EN/FR por entrada con aviso de traducción incompleta.
 - La vista previa se desactiva en clientes, páginas legales y ajustes: no aportaba
-  información. `admin.js?v=4` registra las dos páginas propias del panel.
+  información. `admin.js?v=5` registra las dos páginas propias del panel.
 - Texto enriquecido con vista previa (Markdown con barra de herramientas; sin sintaxis
   visible), biblioteca de imágenes con arrastrar y campo `alt`, campos SEO
   `metaTitle`/`metaDescription` por idioma.
@@ -242,9 +279,11 @@ Proceso obligatorio:
 - [ ] Todas las rutas `/images/...` del HTML generado existen en `dist/images/`.
 - [ ] No se ha ejecutado `clone:serfruit` sobre contenido editado.
 - [ ] No se han editado a mano archivos generados (`slug-map.ts`).
-- [ ] No hay credenciales en el repo (usar secretos de Gitea Actions / `.env`, ignorado).
-- [ ] `/admin/` no se publica hasta configurar y verificar el OAuth real de Gitea
-      (no hay login de prueba en el repo; `app_id` sigue siendo un marcador).
+- [ ] No hay credenciales en el repo: el OAuth de GitHub/Netlify se configura en
+      sus paneles; los secretos de Gitea Actions irán en Gitea; `.env` está ignorado.
+- [ ] En producción, `/admin/` no se publica hasta configurar y verificar el OAuth
+      real de Gitea (el bloque `backend` de Gitea sigue comentado y `app_id` es un
+      marcador). En la web de pruebas de Netlify ya hay OAuth de GitHub y `noindex`.
 - [ ] Se trabajó en worktree propio y se integró en `main`, la rama única.
 
 ## Pendiente / decisiones abiertas
@@ -259,3 +298,6 @@ Proceso obligatorio:
    Después del go-live la fuente de verdad es Gitea. `master` se conserva como
    espejo de `main` solo por compatibilidad; no se usa para trabajar ni publicar.
    Tras cada push a `main`, sincronízalo con `git push origin main:master`.
+   Mientras tanto, el repo de pruebas es `aalcanizsf/Website-Astro-Prueba` en
+   GitHub + Netlify (ver «Modo de trabajo actual»); GitHub no soporta PKCE, así
+   que el login usa el OAuth de Netlify y no se reutilizará en producción.

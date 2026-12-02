@@ -12,11 +12,13 @@
     <!--
       Panel de edición. Para la demostración local: npm run demo y abrir
       http://127.0.0.1:4323/admin/ , elegir "Work with Local Repository" y
-      seleccionar la carpeta raíz del proyecto. En producción se servirá en
+      seleccionar la carpeta raíz del proyecto. Ahora se publica en
+      https://dev-serfruit.netlify.app/admin/ con OAuth de GitHub vía Netlify
+      (modo de pruebas). En producción se servirá en
       https://www.serfruit.com/admin/ con autenticación de Gitea.
-      No publicar este panel sin configurar antes la autenticación real.
+      No abrir este panel a editores reales sin verificar antes el OAuth.
     -->
     <script src="https://unpkg.com/@sveltia/cms@5/dist/sveltia-cms.js"></script>
-    <script src="/admin/admin.js?v=4"></script>
+    <script src="/admin/admin.js?v=5"></script>
   </body>
 </html>

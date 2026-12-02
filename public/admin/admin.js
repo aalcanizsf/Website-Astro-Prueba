@@ -7,7 +7,7 @@
  * - páginas "Guía rápida" y "Contacto · Formspree" para editores.
  *
  * No incluye credenciales ni lógica de publicación. Sveltia sigue gestionando
- * OAuth contra Gitea y el commit en la rama configurada.
+ * el acceso contra el backend configurado y el commit en la rama elegida.
  */
 (function () {
   'use strict';
@@ -335,7 +335,7 @@
           el('li', null, 'El botón «Enviar» y los dos consentimientos forman parte del formulario; no se cambian desde el panel.')
         )),
         box('Acceso a Formspree', el('ul', null,
-          el('li', null, 'Para entrar al panel usas tu cuenta de Gitea: cada editor tiene la suya.'),
+          el('li', null, 'Para entrar al panel usas tu cuenta del repositorio: cada editor tiene la suya.'),
           el('li', null, 'Para ver o gestionar los mensajes en Formspree, el responsable debe invitarte con tu propio usuario. No compartas contraseñas.'),
           el('li', null, 'No guardes tokens ni credenciales de Formspree en el repositorio ni en este panel.'),
           el('li', null, link('https://formspree.io/login/', 'Abrir Formspree'))
@@ -354,7 +354,7 @@
       return el('div', { className: 'sf-guide' },
         el('h1', null, 'Guía rápida de edición'),
         el('p', { className: 'sf-guide__lead' },
-          'Publicar es directo: al guardar se crea un commit en Gitea y el sitio se reconstruye. ' +
+          'Publicar es directo: al guardar se crea un commit en el repositorio y el sitio se reconstruye. ' +
           'En las páginas con texto, revisa la vista previa del panel derecho antes de guardar.'
         ),
         el('nav', { className: 'sf-guide__nav' },
@@ -396,10 +396,10 @@
           el('li', null, 'Haz clic en un elemento de la vista previa para ir a su campo.'),
           el('li', null, 'Clientes, páginas legales y ajustes del sitio no tienen vista previa: no aportaba información.'),
           el('li', null, 'El tema del panel se cambia en Ajustes de usuario → Apariencia.'),
-          el('li', null, 'La vista previa con URL pública llegará cuando esté Gitea Actions; aún no está activa.')
+          el('li', null, 'La web se reconstruye sola al guardar: los cambios aparecen en uno o dos minutos.')
         )),
         box('Si algo sale mal', el('ul', null,
-          el('li', null, 'Git guarda cada cambio: se puede deshacer desde el historial de Gitea.'),
+          el('li', null, 'Git guarda cada cambio: se puede deshacer desde el historial del repositorio.'),
           el('li', null, 'No ejecutes la migración desde este panel; borra contenido editado.'),
           el('li', null, 'Ante cualquier duda, deja la entrada sin guardar y avisa al responsable.')
         ))

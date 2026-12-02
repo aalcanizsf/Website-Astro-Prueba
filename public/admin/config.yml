@@ -1,14 +1,23 @@
 # yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
 # Panel de edición de Serfruit (Sveltia CMS v5).
-# El backend ya apunta a Gitea para que la pantalla de acceso sea idéntica a
-# producción: botón de Gitea y sin opción de token.
-# Gitea todavía no está instalado: ese botón no funcionará hasta el go-live.
+#
+# MODO ACTUAL (temporal, pruebas): GitHub + Netlify.
+# Guardar crea un commit en github.com/aalcanizsf/Website-Astro-Prueba (rama
+# main) y Netlify reconstruye https://dev-serfruit.netlify.app automáticamente.
+# El acceso usa el OAuth de Netlify (botón "Sign in with GitHub") y, como plan
+# B, un token personal de GitHub. No hay credenciales en el repositorio.
+#
+# FASE FINAL: volver a Gitea. El bloque está comentado más abajo, listo para
+# descomentar cuando Gitea esté instalado. Ver AGENTS.md.
+#
 # Demo local: http://127.0.0.1:4323/admin/ -> "Work with Local Repository" y
 # seleccionar la raíz del proyecto. Ese modo no contacta con el remoto.
+# El OAuth de Netlify está atado al dominio del sitio, así que en localhost no
+# funciona: allí se usa "Work with Local Repository" o el token de GitHub.
 
-site_url: https://www.serfruit.com
-display_url: https://www.serfruit.com/es/
-logout_redirect_url: https://www.serfruit.com/es/
+site_url: https://dev-serfruit.netlify.app
+display_url: https://dev-serfruit.netlify.app/es/
+logout_redirect_url: https://dev-serfruit.netlify.app/es/
 app_title: Serfruit · Panel de contenido
 
 # Marca corporativa en login, cabecera, favicon e icono de app instalable.
@@ -17,15 +26,24 @@ logo:
   show_in_header: true
 
 backend:
-  name: gitea
-  repo: serfruit/web-serfruit
-  base_url: https://gitea.serfruit.com
-  api_root: https://gitea.serfruit.com/api/v1
-  # Client ID de la app OAuth de Gitea. Hasta crearla, queda este marcador.
-  app_id: EL_CLIENT_ID
+  name: github
+  repo: aalcanizsf/Website-Astro-Prueba
   branch: main
-  # Solo OAuth: ocultar "Sign in with token" para los editores.
-  auth_methods: [oauth]
+  # "oauth" = botón de GitHub con el OAuth de Netlify; "token" = plan B con un
+  # token personal. Sin base_url: Sveltia usa api.netlify.com/auth por defecto.
+  auth_methods: [oauth, token]
+
+# --- Fase final: Gitea (descomentar y borrar el bloque de GitHub de arriba) ---
+# backend:
+#   name: gitea
+#   repo: serfruit/web-serfruit
+#   base_url: https://gitea.serfruit.com
+#   api_root: https://gitea.serfruit.com/api/v1
+#   # Client ID de la app OAuth de Gitea. Hasta crearla, queda este marcador.
+#   app_id: EL_CLIENT_ID
+#   branch: main
+#   # Solo OAuth: ocultar "Sign in with token" para los editores.
+#   auth_methods: [oauth]
 
 media_folder: public/images
 public_folder: /images

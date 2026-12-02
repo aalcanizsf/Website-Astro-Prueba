@@ -64,16 +64,14 @@ public/images/
 
 El panel está en `/admin/` y se genera junto con la web. `public/admin/config.yml` es la configuración de Sveltia y `public/admin/admin.js` añade la guía y la página «Contacto · Formspree».
 
-`dist/` es la web ya generada: no se edita a mano, no se versiona y se obtiene con `npm run build`. `npm run preview` sirve esa carpeta, no los archivos fuente. Por eso, después de tocar `public/admin/**` hay que ejecutar `npm run build` y recargar con **Ctrl+Shift+R** para ver el cambio en el demo. Publicar la web significa copiar el contenido de `dist/`. Esta web todavía no está publicada: la pública sigue siendo WordPress. Ese copiado es el despliegue del corte; después lo hará Gitea Actions.
+`dist/` es la web ya generada: no se edita a mano, no se versiona y se obtiene con `npm run build`. `npm run preview` sirve esa carpeta, no los archivos fuente. Por eso, después de tocar `public/admin/**` hay que ejecutar `npm run build` y recargar con **Ctrl+Shift+R** para ver el cambio en el demo. La web pública sigue siendo WordPress; la versión nueva solo está publicada como **prueba en Netlify** (<https://dev-serfruit.netlify.app>), conectada al repo de GitHub y reconstruida automáticamente en cada push a `main`. El despliegue definitivo (Gitea + servidor alquilado) sigue pendiente.
 
-El acceso usa OAuth de Gitea con PKCE. En producción hay que crear en Gitea una aplicación OAuth2 **pública** (sin `client_secret`) con Redirect URI `https://www.serfruit.com/admin/` y copiar su **Client ID** —un identificador público, no una credencial— en `public/admin/config.yml`:
+El acceso del panel está en **modo de pruebas con GitHub + Netlify**. `public/admin/config.yml` usa `backend: github` (repo `aalcanizsf/Website-Astro-Prueba`) y `auth_methods: [oauth, token]`:
 
-```yaml
-backend:
-  app_id: EL_CLIENT_ID   # sustituir por el Client ID real
-```
+- **OAuth**: el botón «Sign in with GitHub» usa el servicio OAuth de Netlify. Hay que registrar una OAuth App en GitHub con callback `https://api.netlify.com/auth/done` y pegar su Client ID y Client Secret en **Netlify → Project configuration → Security → OAuth**. Esas credenciales no se guardan en el repositorio.
+- **Token**: como plan B se puede pegar un token personal de GitHub (permiso `repo`, o Contents Read/Write en uno fine-grained). Funciona también en local.
 
-Hasta que se sustituya ese marcador y se compruebe que Gitea pide login, `/admin/` no se publica. El Client Secret ni los tokens nunca se guardan en el repositorio. El paso a paso está en `migracion-pasos.md`.
+El OAuth de Netlify está atado al dominio del sitio, así que en `localhost` se usa «Work with Local Repository» o el token. La fase final volverá a Gitea con PKCE: el bloque `backend` de Gitea está comentado en `config.yml`, listo para descomentar. El Client Secret, los tokens y el `app_id` real de Gitea no se guardan en el repositorio.
 
 ## Formulario de contacto
 
@@ -85,8 +83,8 @@ El sitio es estático, así que el formulario envía los datos a Formspree:
 
 El componente envía `name`, `email`, `phone`, `company`, `message` y los dos consentimientos RGPD, más un asunto con el idioma y un honeypot anti-spam. Con JavaScript el envío se hace por `fetch` y el resultado ("enviando / ok / error", traducido en `ui.ts`) aparece bajo el botón; sin JavaScript el formulario hace un `POST` normal a Formspree. Formspree ya incluye protección anti-spam, por lo que no hace falta captcha propio. Mientras la variable esté vacía, la página de contacto muestra el teléfono de Serfruit.
 
-**En el panel:** la página propia «Contacto · Formspree» explica el flujo a los editores, pero no muestra ni permite cambiar la URL de envío: ese dato vive solo en `.env`. No hay credenciales ni tokens de Formspree en el repositorio. Cada editor entra al panel con su cuenta de Gitea y, para consultar los mensajes en Formspree, el responsable debe invitarlo con su propio usuario en <https://formspree.io/login/>.
+**En el panel:** la página propia «Contacto · Formspree» explica el flujo a los editores, pero no muestra ni permite cambiar la URL de envío: ese dato vive solo en `.env`. No hay credenciales ni tokens de Formspree en el repositorio. Cada editor entra al panel con su propia cuenta del repositorio y, para consultar los mensajes en Formspree, el responsable debe invitarlo con su propio usuario en <https://formspree.io/login/>.
 
 ## Despliegue
 
-Define `SITE_URL` con la URL pública (se usa en canonical, hreflang, sitemap y robots) y publica el contenido de `dist/` en cualquier hosting estático. La raíz `/` redirige a `/es/`.
+En el modo de pruebas, Netlify construye y publica el sitio en cada push a `main` (<https://dev-serfruit.netlify.app>). Define `SITE_URL` en las variables de entorno de Netlify con la URL pública (se usa en canonical, hreflang, sitemap y robots). En producción, la web se publicará como sitio estático (contenido de `dist/`) en el servidor alquilado; la raíz `/` redirige a `/es/`.
