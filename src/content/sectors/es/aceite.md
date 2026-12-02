@@ -1,10 +1,10 @@
 ---
-title: "Serfruit: soluciones de automatización para el sector del aceite"
-description: "Serfruit ha buscado soluciones específicas para los productores de aceite. Dispone de robots capaces de despaletizar latas desde 100 ml hasta 5 litros."
-groupId: "aceite"
-image: "/images/sectores/pagina-portada-sector-aceite-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-aceite-02.jpg"
-sectorGroup: "Alimentario"
+groupId: aceite
+title: Sector del aceite
+description: Serfruit ha buscado soluciones específicas para los productores de aceite. Dispone de robots capaces de despaletizar latas desde 100 ml hasta 5 litros.
+image: /images/sectores/pagina-portada-sector-aceite-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-aceite-02.jpg
+sectorGroup: Alimentario
 order: 22
 ---
 

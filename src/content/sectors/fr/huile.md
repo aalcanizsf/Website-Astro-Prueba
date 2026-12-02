@@ -1,10 +1,10 @@
 ---
-title: "Huile - Serfruit"
-description: "Huile - Serfruit"
-groupId: "aceite"
-image: "/images/sectores/pagina-portada-sector-aceite-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-aceite-02.jpg"
-sectorGroup: "Secteur agroalimentaire"
+groupId: aceite
+title: Huile - Serfruit
+description: Huile - Serfruit
+image: /images/sectores/pagina-portada-sector-aceite-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-aceite-02.jpg
+sectorGroup: Secteur agroalimentaire
 order: 26
 ---
 
