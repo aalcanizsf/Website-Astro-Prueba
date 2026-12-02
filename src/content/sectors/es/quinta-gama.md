@@ -1,10 +1,10 @@
 ---
-title: "Quinta gama. Soluciones de automatización"
-description: "Serfruit dispone de efectivas soluciones de automatización para alimentos de quinta gama ya preparados para su consumo inmediato."
-groupId: "quinta-gama"
-image: "/images/sectores/pagina-portada-sector-quinta-gama-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-quinta-gama-02.jpg"
-sectorGroup: "Alimentario"
+groupId: quinta-gama
+title: Quinta gama
+description: Serfruit dispone de efectivas soluciones de automatización para alimentos de quinta gama ya preparados para su consumo inmediato.
+image: /images/sectores/pagina-portada-sector-quinta-gama-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-quinta-gama-02.jpg
+sectorGroup: Alimentario
 order: 24
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Convenience Food - Serfruit"
-description: "Convenience Food - Serfruit"
-groupId: "quinta-gama"
-image: "/images/sectores/pagina-portada-sector-quinta-gama-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-quinta-gama-02.jpg"
-sectorGroup: "Food"
+groupId: quinta-gama
+title: Convenience Food - Serfruit
+description: Convenience Food - Serfruit
+image: /images/sectores/pagina-portada-sector-quinta-gama-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-quinta-gama-02.jpg
+sectorGroup: Food
 order: 21
 ---
 

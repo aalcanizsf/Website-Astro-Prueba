@@ -1,10 +1,10 @@
 ---
-title: "5e Gamme - Serfruit"
-description: "5e Gamme - Serfruit"
-groupId: "quinta-gama"
-image: "/images/sectores/pagina-portada-sector-quinta-gama-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-quinta-gama-02.jpg"
-sectorGroup: "Secteur agroalimentaire"
+groupId: quinta-gama
+title: 5e Gamme - Serfruit
+description: 5e Gamme - Serfruit
+image: /images/sectores/pagina-portada-sector-quinta-gama-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-quinta-gama-02.jpg
+sectorGroup: Secteur agroalimentaire
 order: 21
 ---
 
