@@ -1,10 +1,10 @@
 ---
-title: "Nectarina. Soluciones de automatización"
-description: "Serfruit destaca por innovar y ofrecer soluciones de automatización específicas para la nectarina como el robot de volcado de palots en balsas de agua."
-groupId: "nectarina"
-image: "/images/sectores/pagina-portada-sector-nectarina-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-nectarina-02.jpg"
-sectorGroup: "Hortofrutícola"
+groupId: nectarina
+title: Nectarina
+description: Serfruit destaca por innovar y ofrecer soluciones de automatización específicas para la nectarina como el robot de volcado de palots en balsas de agua.
+image: /images/sectores/pagina-portada-sector-nectarina-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-nectarina-02.jpg
+sectorGroup: Hortofrutícola
 order: 17
 ---
 

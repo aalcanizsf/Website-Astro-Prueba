@@ -1,10 +1,10 @@
 ---
-title: "Nectarine - Serfruit"
-description: "Nectarine - Serfruit"
-groupId: "nectarina"
-image: "/images/sectores/pagina-portada-sector-nectarina-01.jpg"
-cardImage: "/images/sectores/pagina-tarjeta-sector-nectarina-02.jpg"
-sectorGroup: "Fruits et légumes"
+groupId: nectarina
+title: Nectarine - Serfruit
+description: Nectarine - Serfruit
+image: /images/sectores/pagina-portada-sector-nectarina-01.jpg
+cardImage: /images/sectores/pagina-tarjeta-sector-nectarina-02.jpg
+sectorGroup: Fruits et légumes
 order: 17
 ---
 
